@@ -1,0 +1,93 @@
+{
+  "id": "itax2025-s042",
+  "section": "42",
+  "title": "Section 42",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-04",
+  "commentary": "Section 42 provides an overriding mechanism to adjust the capital value of an imported asset when foreign exchange rates fluctuate. It applies when an assessee acquires an asset from outside India for a business or profession, and the liability expressed in Indian currency varies at the time of payment during the tax year.\n\nThe variation in liability is computed using the formula A = B - C. Here, B is the rupee equivalent paid towards the asset's cost or towards repaying specific foreign currency borrowings (including foreign currency interest), while C is the original rupee liability at the date of acquisition. Any liability met directly or indirectly by another person or authority is excluded.\n\nThe resulting variation (A) is added to or reduced from the actual cost under section 39, capital expenditure under section 32(i) or 45(1)(a)(i), or the cost of acquisition under section 72 (excluding assets under section 74). Furthermore, where the assessee enters into a forward contract with an authorised dealer under FEMA, 1999, the adjustment for the covered amount is determined using the exchange rate specified in that contract.\n\nInterpretation: The section operates strictly on a cash or payment basis ('at the time of making payment during the tax year') rather than on year-end accrued or notional book valuations.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions. A firm acquired specialized equipment from overseas for 10,000 foreign currency units (FC). Exchange rate at acquisition: 1 FC = ₹80. Exchange rate at payment: 1 FC = ₹86. No part of liability is met by any third party.",
+    "scenario": "Z Enterprises imports manufacturing equipment from abroad for its factory. It incurs a liability of 10,000 FC when 1 FC is ₹80. During the tax year, Z Enterprises settles the full liability of 10,000 FC when the exchange rate has risen to 1 FC = ₹86.",
+    "walkthrough": "Under sub-section (1), Section 42 governs this transaction since payment during the tax year resulted in a variation in liability due to exchange rate changes for an imported business asset. Under sub-section (2), payment 'B' in rupees is ₹8,60,000 (10,000 FC × ₹86), and acquisition liability 'C' in rupees is ₹8,00,000 (10,000 FC × ₹80). The variation in liability A = B - C = ₹8,60,000 - ₹8,00,000 = ₹60,000. Under sub-section (3)(a), this variation of ₹60,000 must be added to the actual cost of the asset under section 39, increasing the actual cost to ₹8,60,000.",
+    "takeaway": "Foreign exchange rate fluctuations realized at the time of payment are added to or deducted from the asset's actual cost or capital expenditure rather than being treated as revenue income or loss."
+  },
+  "mcqs": [
+    {
+      "question": "Under Section 42(2), which of the following is specifically included in variable 'B' when money is borrowed specifically for acquiring the asset?",
+      "options": [
+        "Penal interest levied under domestic credit laws",
+        "Interest in foreign currency",
+        "Processing fees charged by an Indian authorised dealer",
+        "Underwriting commission paid in Indian currency"
+      ],
+      "answer": 1,
+      "explanation": "Section 42(2)(b) specifies that 'B' covers payment towards repayment of whole or part of moneys borrowed, directly or indirectly, 'along with interest in foreign currency, specifically for acquiring such asset'. The other options are not mentioned in the provision."
+    },
+    {
+      "question": "Under Section 42(2), how is the term 'C' defined in the formula A = B - C?",
+      "options": [
+        "Payment expressed in Indian currency at the time when it is made",
+        "Actual cost of the asset as determined under section 39",
+        "Liability, corresponding to the amount referred in B, in Indian currency at the time of acquisition of such asset",
+        "Amount of liability met directly or indirectly by another authority"
+      ],
+      "answer": 2,
+      "explanation": "Under Section 42(2), C is defined as the 'liability, corresponding to the amount referred in B, in Indian currency at the time of acquisition of such asset'. Option A defines B, Option B refers to section 42(3)(a), and Option D describes an excluded component under section 42(2)."
+    },
+    {
+      "question": "Under Section 42(4), where an assessee enters into a contract with an authorised dealer under FEMA, 1999 to provide foreign currency at a specified rate to meet the liability, how is the variation computed for that sum?",
+      "options": [
+        "With reference to the average exchange rate prevailing at the end of the tax year",
+        "With reference to the rate of exchange specified in the contract",
+        "With reference to the spot exchange rate on the date of acquisition of the asset",
+        "With reference to the exchange rate determined under section 39"
+      ],
+      "answer": 1,
+      "explanation": "Section 42(4) explicitly provides that the amount added to or deducted from the actual cost/expenditure/cost of acquisition shall, in respect of the sum specified in the contract, 'be computed with reference to the rate of exchange specified therein'."
+    },
+    {
+      "question": "Which of the following is expressly excluded from the liability under Section 42(2)?",
+      "options": [
+        "Any part met directly or indirectly by any other person or authority",
+        "Any moneys borrowed directly for acquiring the asset",
+        "Any liability arising from a change in the rate of exchange",
+        "Any payment made towards the whole or part of the cost of the asset"
+      ],
+      "answer": 0,
+      "explanation": "Section 42(2) expressly states that 'the liability shall exclude any part met directly or indirectly by any other person or authority'. Options B and D are expressly included in variable B, and Option C is the condition triggering the section under Section 42(1)."
+    },
+    {
+      "question": "Under Section 42(3)(c), the variation in liability may be added to or reduced from the cost of acquisition of a capital asset for the purpose of section 72, EXCEPT for which of the following?",
+      "options": [
+        "A capital asset acquired from outside India",
+        "A capital asset used in business or profession",
+        "A capital asset financed through foreign currency borrowing",
+        "A capital asset referred to in section 74"
+      ],
+      "answer": 3,
+      "explanation": "Section 42(3)(c) applies to the cost of acquisition of a capital asset for the purpose of section 72 with the explicit exception: '(not being a capital asset referred to in section 74)'."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "AEC",
+      "stands_for": [
+        {
+          "letter": "A",
+          "meaning": "Actual cost of the asset as referred in section 39"
+        },
+        {
+          "letter": "E",
+          "meaning": "Expenditure of capital nature referred to in section 32(i) or 45(1)(a)(i)"
+        },
+        {
+          "letter": "C",
+          "meaning": "Cost of acquisition of a capital asset (not being a capital asset referred to in section 74) for the purpose of section 72"
+        }
+      ],
+      "tip": "Use AEC to remember the three statutory figures under Section 42(3) to which exchange variations are added or reduced."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}
