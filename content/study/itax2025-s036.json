@@ -1,0 +1,93 @@
+{
+  "id": "itax2025-s036",
+  "section": "36",
+  "title": "“person so represented”, respectively),—",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-05",
+  "commentary": "Section 36 overrides other computation rules under the head \"Profits and gains of business or profession\" to disallow specific types of deductions. Under sub-section (2), the Assessing Officer can disallow expenditure paid or payable to a \"specified person\" to the extent it is excessive or unreasonable having regard to fair market value, legitimate business needs, or benefits derived. Sub-section (3) details specified persons—including relatives, partners, directors, members, and entities holding a substantial interest (defined as at least 20% voting power in a company or at least 20% profit share in other cases) at any time during the tax year.\n\nSub-sections (4) through (8) curb non-banking expenditure. Any payment or aggregate of payments exceeding ₹10,000 made to a person in a single day other than through specified banking or online modes is completely disallowed. Where a deduction was allowed on an accrual basis in an earlier tax year and is subsequently discharged in violation of this mode requirement, the payment is deemed taxable business income in the subsequent year. For plying, hiring, or leasing goods carriages, this threshold is elevated to ₹35,000. Lastly, sub-section (9) bars deductions for marked to market or expected losses, barring those allowable under section 32(1)(h).\n\nInterpretation: The section serves as an anti-avoidance and cash-curbing mechanism, preventing the shifting of profits to associated persons at inflated rates and enforcing an audit trail through electronic banking channels.",
+  "example": {
+    "assumptions": "All monetary figures are illustrative assumptions: Firm X pays ₹50,000 to a partner's relative for services, ₹15,000 in cash to a supplier on a single day, and ₹25,000 in cash to a goods transport operator on a single day.",
+    "scenario": "Firm X, an assessee, incurs three distinct business expenditures during the tax year: (1) fees paid to a partner's relative where the fair market value of services is ₹30,000; (2) ₹15,000 cash paid in a single day to an unrelated vendor for office supplies; and (3) ₹25,000 cash paid in a single day for hiring a goods carriage.",
+    "walkthrough": "Under sub-section (2) read with sub-section (3)(a)(i), the partner's relative is a specified person; the Assessing Officer evaluates the fair market value (₹30,000) and disallows the excessive ₹20,000. Under sub-section (4), the ₹15,000 cash payment exceeds the ₹10,000 single-day limit and is entirely disallowed. Under sub-section (6), the payment of ₹25,000 for hiring a goods carriage is within the extended limit of ₹35,000, so sub-section (4) does not disallow it on cash payment grounds.",
+    "takeaway": "Expenditure is disallowed to the extent it is excessive when paid to specified persons, or fully disallowed if daily single-person cash payments exceed ₹10,000 (or ₹35,000 for goods carriages)."
+  },
+  "mcqs": [
+    {
+      "question": "Under Section 36(3)(b), what minimum voting power or profit share constitutes a 'substantial interest in the business or profession' at any time during the tax year?",
+      "options": [
+        "Not less than 10%",
+        "Not less than 20%",
+        "Not less than 25%",
+        "Not less than 51%"
+      ],
+      "answer": 1,
+      "explanation": "Section 36(3)(b) defines substantial interest as beneficial ownership of shares carrying not less than 20% of the voting power in a company, or entitlement to not less than 20% of the profits in any other case. Other percentage thresholds are incorrect."
+    },
+    {
+      "question": "What is the monetary limit per person per day under Section 36(6) above which non-banking payments are disallowed when made for plying, hiring, or leasing of goods carriages?",
+      "options": [
+        "₹10,000",
+        "₹20,000",
+        "₹35,000",
+        "₹50,000"
+      ],
+      "answer": 2,
+      "explanation": "Section 36(6) explicitly specifies that the figure '₹10000' shall be read as '₹35000' in case the payment is made for plying, hiring or leasing of goods carriages. The other amounts are not mentioned in this context."
+    },
+    {
+      "question": "If a liability for an expenditure allowed as a deduction in an earlier tax year is paid in a subsequent tax year in cash exceeding ₹10,000 in a day, how is it treated under Section 36(5)?",
+      "options": [
+        "It is deemed to be business income in the subsequent tax year",
+        "It is disallowed retrospectively by rectifying the earlier year's assessment",
+        "It attracts a flat penalty but remains an allowed deduction",
+        "It is ignored if business expediency is proved without rules"
+      ],
+      "answer": 0,
+      "explanation": "Under Section 36(5), such payment shall be deemed to be the income under the head 'Profits and gains of business or profession' in the subsequent tax year. It is not rectified retrospectively or subjected only to a penalty."
+    },
+    {
+      "question": "Which of the following is NOT one of the statutory factors listed in Section 36(2) for determining whether a payment to a specified person is excessive or unreasonable?",
+      "options": [
+        "Fair market value of the goods, services or facilities",
+        "Legitimate needs of the business or profession of the assessee",
+        "Benefit derived by or accruing to the assessee therefrom",
+        "Global turnover of the specified person"
+      ],
+      "answer": 3,
+      "explanation": "Section 36(2) lists three criteria: fair market value (clause a), legitimate needs of the business (clause b), and benefit derived or accruing (clause c). The global turnover of the specified person is not a criterion in the text."
+    },
+    {
+      "question": "Under Section 36(9), marked to market loss or other expected loss is not deductible except as allowable under which section?",
+      "options": [
+        "Section 32(1)(h)",
+        "Section 30",
+        "Section 36(1)",
+        "Section 35(1)(a)"
+      ],
+      "answer": 0,
+      "explanation": "Section 36(9) provides that no deduction or allowance shall be allowed in respect of marked to market loss or other expected loss, except as allowable under section 32(1)(h). The other cited sections are incorrect."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "FLB",
+      "stands_for": [
+        {
+          "letter": "F",
+          "meaning": "Fair market value of the goods, services or facilities"
+        },
+        {
+          "letter": "L",
+          "meaning": "Legitimate needs of the business or profession of the assessee"
+        },
+        {
+          "letter": "B",
+          "meaning": "Benefit derived by or accruing to the assessee therefrom"
+        }
+      ],
+      "tip": "Use 'FLB' to recall the three benchmarks under Section 36(2) that the Assessing Officer considers when judging whether an expense paid to a specified person is excessive."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}

@@ -1,0 +1,97 @@
+{
+  "id": "itax2025-s035",
+  "section": "35",
+  "title": "Section 35",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-05",
+  "commentary": "Section 35 specifies amounts that are not allowed as deductions in computing income chargeable under 'Profits and gains of business or profession', overriding other provisions of Chapter IV-D. These disallowances cover: taxes on income, employer-paid taxes, foreign taxes eligible for relief, along with any surcharge or cess; exclusive State Government levies on State Government undertakings; and defaults regarding tax deduction at source under Chapter XIX-B.\n\nWhere tax is deductible at source on sums payable to residents, failure to deduct or pay by the section 263(1) due date leads to disallowance of 30% of the sum. For sums payable outside India or to non-residents, failure to deduct or pay results in the sum not being allowed. Such amounts are allowed in the tax year the tax is paid. Deductions are denied for payments to employee welfare funds lacking deduction arrangements on salaries, and for salaries payable abroad or to non-residents without tax compliance. For firms, deductions are disallowed for remuneration to non-working partners, unauthorised payments, remuneration exceeding specified limits on book profit, and interest exceeding 12% simple interest per annum.\n\nInterpretation: This section enforces statutory withholding obligations and prevents profit-stripping through excessive payments to owners or non-compliant disbursements.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions: Firm ABC reports a book profit of ₹10,00,000 before deducting partner remuneration. The firm pays ₹7,00,000 as authorised remuneration to working partner A, ₹1,50,000 as authorised capital interest at 15% simple interest per annum (where 12% equals ₹1,20,000), and ₹1,00,000 to a resident contractor without deducting tax at source under Chapter XIX-B.",
+    "scenario": "Firm ABC needs to compute disallowances under Section 35 for the relevant tax year to determine its chargeable business income.",
+    "walkthrough": "Step 1: Under clause (b)(i), 30% of the ₹1,00,000 payment to the resident contractor is disallowed due to failure to deduct tax, resulting in a ₹30,000 disallowance. Step 2: Under clause (e)(iv), interest to partner A is permitted up to 12% simple interest per annum; the excess (₹1,50,000 - ₹1,20,000 = ₹30,000) is disallowed. Step 3: Under clause (e)(iii), the allowable remuneration ceiling on book profit of ₹10,00,000 is computed: under sub-clause (A), on the first ₹6,00,000, 90% (₹5,40,000) is higher than ₹3,00,000; under sub-clause (B), on the balance ₹4,00,000, 60% equals ₹2,40,000, yielding a total allowable cap of ₹7,80,000. Because the actual remuneration of ₹7,00,000 is within this ceiling, no disallowance arises under clause (e)(iii). Step 4: Total disallowance under Section 35 equals ₹60,000 (₹30,000 from TDS default plus ₹30,000 from excess interest).",
+    "takeaway": "Deductions are disallowed when statutory tax deduction at source is omitted or when payments to partners exceed limits specified in Section 35."
+  },
+  "mcqs": [
+    {
+      "question": "What proportion of a sum payable to a resident is disallowed under Section 35 if tax deductible under Chapter XIX-B has not been deducted or paid by the due date specified in section 263(1)?",
+      "options": [
+        "10%",
+        "30%",
+        "40%",
+        "50%"
+      ],
+      "answer": 1,
+      "explanation": "Section 35(b)(i) specifies that 30% of any sum payable to a resident, on which tax is deductible at source under Chapter XIX-B and has not been deducted or paid by the due date specified in section 263(1), shall not be allowed as a deduction. The other percentages are not mentioned in this provision."
+    },
+    {
+      "question": "Under Section 35(e)(iv), what is the maximum rate of interest to a partner authorised by the partnership deed that can be allowed as a deduction?",
+      "options": [
+        "6% simple interest per annum",
+        "10% simple interest per annum",
+        "12% simple interest per annum",
+        "15% simple interest per annum"
+      ],
+      "answer": 2,
+      "explanation": "Section 35(e)(iv) explicitly disallows any expenditure incurred on interest to any partner authorised by the partnership deed exceeding 12% simple interest per annum. The other rates are incorrect."
+    },
+    {
+      "question": "For computing permissible remuneration to working partners under Section 35(e)(iii)(A), what is the allowable limit on the first ₹6,00,000 of book profit (or in case of a loss)?",
+      "options": [
+        "₹3,00,000 or at the rate of 90% of the book profit, whichever is higher",
+        "₹3,00,000 or at the rate of 60% of the book profit, whichever is higher",
+        "₹6,00,000 or at the rate of 90% of the book profit, whichever is lower",
+        "₹3,00,000 or at the rate of 90% of the book profit, whichever is lower"
+      ],
+      "answer": 0,
+      "explanation": "Under Section 35(e)(iii)(A), the limit on the first ₹6,00,000 of book profit or in case of a loss is ₹3,00,000 or at the rate of 90% of the book profit, whichever is higher. The other options misstate the comparison standard or the percentage."
+    },
+    {
+      "question": "Under Section 35(a), which of the following is expressly included alongside tax paid on income for the purpose of disallowance?",
+      "options": [
+        "Interest paid under the Act",
+        "Fee for delayed filing of statements",
+        "Penalty for failure to comply with statutory notices",
+        "Any surcharge or cess on such tax, by whatever name called"
+      ],
+      "answer": 3,
+      "explanation": "Section 35(a) explicitly provides that the disallowance 'shall include any surcharge or cess on such tax, by whatever name called'. It does not explicitly mention interest, fees, or penalties."
+    },
+    {
+      "question": "Under Section 35(e)(v)(B), how is a 'working partner' defined?",
+      "options": [
+        "An individual who contributes at least 50% of the firm's capital",
+        "An individual who is actively engaged in conducting the affairs of the business or profession of the firm of which he is a partner",
+        "A partner who receives a fixed salary from the firm",
+        "Any partner who attends board or management meetings of the firm"
+      ],
+      "answer": 1,
+      "explanation": "Section 35(e)(v)(B) explicitly defines a working partner as an individual who is actively engaged in conducting the affairs of the business or profession of the firm of which he is a partner. The other descriptions do not appear in the text."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "SBCR",
+      "stands_for": [
+        {
+          "letter": "S",
+          "meaning": "Salary"
+        },
+        {
+          "letter": "B",
+          "meaning": "Bonus"
+        },
+        {
+          "letter": "C",
+          "meaning": "Commission"
+        },
+        {
+          "letter": "R",
+          "meaning": "Remuneration"
+        }
+      ],
+      "tip": "Use SBCR to remember the exact statutory terms treated as remuneration paid to partners under Section 35(e)(i)."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}
