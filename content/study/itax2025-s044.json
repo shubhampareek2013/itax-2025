@@ -1,0 +1,97 @@
+{
+  "id": "itax2025-s044",
+  "section": "44",
+  "title": "Section 44",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-09",
+  "commentary": "Section 44 allows an Indian company or a resident non-corporate assessee to amortize specified preliminary expenditure over five successive tax years in equal one-fifth installments. To qualify, expenses must be incurred either prior to the commencement of business, or subsequently in connection with the extension of an undertaking or the setting up of a new unit.\n\nSub-section (2) lists eligible expenditures, which include feasibility reports, project reports, market surveys, engineering services, and legal agreements relating to the business. Companies are additionally permitted deductions for legal drafting and printing of the Memorandum and Articles of Association, registration fees paid under the Companies Act, 2013, and specified public issue expenses (underwriting commission, brokerage, and prospectus expenses).\n\nUnder sub-section (4), total qualifying expenditure is capped at 5% of the \"cost of the project\" or, at the option of an Indian company, 5% of the \"capital employed in the business\". Non-corporate and non-co-operative assessees must have their accounts audited by an accountant to claim the benefit. In cases of amalgamation or demerger, deductions cease for the predecessor entity in the year of transfer and continue seamlessly in the hands of the successor entity.\n\nInterpretation: While an Indian company can choose between 5% of project cost or 5% of capital employed (whichever is more advantageous), non-corporate assessees are strictly limited to 5% of the cost of the project.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions. Assessee: Alpha Ltd. (an Indian company). Business commences in Year 1. Preliminary expenditure incurred before commencement: ₹12,00,000 (comprising project report, registration fees, and legal drafting under sub-section (2)). Cost of the project as on the last day of Year 1: ₹2,00,00,000. Capital employed as on the last day of Year 1: ₹2,60,00,000.",
+    "scenario": "Alpha Ltd. sets up a manufacturing enterprise and incurs ₹12,00,000 in qualifying preliminary expenses before starting operations. It wishes to compute its deductible preliminary expenditure for Year 1.",
+    "walkthrough": "Step 1 (Identify expenditure): Under sub-section (2), the incurred sum of ₹12,00,000 qualifies as eligible preliminary expenditure. Step 2 (Determine cap): Under sub-section (4), an Indian company may cap expenditure at 5% of project cost (5% of ₹2,00,00,000 = ₹10,00,000) or 5% of capital employed (5% of ₹2,60,00,000 = ₹13,00,000). Alpha Ltd. opts for capital employed, establishing a cap of ₹13,00,000. Step 3 (Ascertain allowable expenditure): Because ₹12,00,000 is within the ₹13,00,000 threshold, the full ₹12,00,000 is eligible for deduction. Step 4 (Calculate annual deduction): Under sub-section (1), Alpha Ltd. is allowed a deduction of one-fifth (1/5) of ₹12,00,000, which equals ₹2,40,000 for Year 1 and each of the following four successive tax years.",
+    "takeaway": "An Indian company can maximize its preliminary expenditure deduction by electing the higher ceiling between 5% of project cost and 5% of capital employed, writing off the eligible amount equally over five tax years."
+  },
+  "mcqs": [
+    {
+      "question": "Under Section 44(4), what is the maximum percentage ceiling applied to the cost of the project or capital employed to restrict allowable preliminary expenditure?",
+      "options": [
+        "5%",
+        "2.5%",
+        "10%",
+        "15%"
+      ],
+      "answer": 0,
+      "explanation": "Sub-section (4) explicitly restricts the aggregate allowable deduction under sub-section (1) to 5% of the cost of the project or capital employed in the business of the company. Other percentage figures are incorrect."
+    },
+    {
+      "question": "Under Section 44(1), what fraction of the eligible preliminary expenditure is allowed as a deduction in each successive tax year?",
+      "options": [
+        "One-tenth for ten successive tax years",
+        "One-fifth for five successive tax years",
+        "One-fourth for four successive tax years",
+        "One-third for three successive tax years"
+      ],
+      "answer": 1,
+      "explanation": "Sub-section (1) provides that the assessee shall be allowed a deduction of an amount equal to one-fifth of such expenditure for each of the five successive tax years beginning with the year of commencement or completion."
+    },
+    {
+      "question": "Which of the following assessees has the option under Section 44(4) to base its preliminary expenditure deduction limit on 'capital employed' instead of 'cost of the project'?",
+      "options": [
+        "Any resident individual or firm",
+        "A co-operative society",
+        "An Indian company",
+        "Both Indian and foreign companies"
+      ],
+      "answer": 2,
+      "explanation": "Sub-section (4)(b) specifies that the option to compute 5% based on 'capital employed in the business of the company' is available exclusively 'where the assessee is an Indian company, at its option'."
+    },
+    {
+      "question": "What is the tax treatment under Section 44(7) if an undertaking entitled to preliminary expense amortization is transferred in a scheme of amalgamation to another Indian company?",
+      "options": [
+        "The amalgamating company claims the deduction for that tax year, and the balance lapses",
+        "The deduction for that tax year is apportioned equally between both companies",
+        "Both companies lose the remaining deduction permanently",
+        "No deduction is allowed to the amalgamating company for the tax year of amalgamation, and the amalgamated company claims subsequent deductions as if no amalgamation occurred"
+      ],
+      "answer": 3,
+      "explanation": "Under Section 44(7), no deduction is allowed to the amalgamating company for the tax year in which amalgamation takes place, and the amalgamated company continues to receive the deduction as if the amalgamation had not taken place."
+    },
+    {
+      "question": "Under Section 44(5)(c)(ii), debt incurred abroad for purchasing capital plant and machinery qualifies as 'long-term borrowings' only if its tenure is:",
+      "options": [
+        "Not less than seven years",
+        "Not less than five years",
+        "Not less than three years",
+        "Not less than ten years"
+      ],
+      "answer": 0,
+      "explanation": "Sub-section (5)(c)(ii) defines long-term borrowings to include foreign debt incurred for capital plant and machinery 'where the tenure of moneys borrowed or debt is not less than seven years'."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "FPME",
+      "stands_for": [
+        {
+          "letter": "F",
+          "meaning": "Feasibility report preparation"
+        },
+        {
+          "letter": "P",
+          "meaning": "Project report preparation"
+        },
+        {
+          "letter": "M",
+          "meaning": "Market survey or any other necessary survey"
+        },
+        {
+          "letter": "E",
+          "meaning": "Engineering services relating to the business"
+        }
+      ],
+      "tip": "Use FPME to recall the four technical, survey, and report expenses eligible under Section 44(2)(a) in their exact statutory order."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}

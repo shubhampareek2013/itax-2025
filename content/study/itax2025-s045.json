@@ -1,0 +1,97 @@
+{
+  "id": "itax2025-s045",
+  "section": "45",
+  "title": "Section 45",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-09",
+  "commentary": "Section 45 provides tax deductions for expenditure incurred on scientific research. Under sub-section (1), an assessee can deduct both revenue and capital expenditures (excluding land or any interest in land) related to their business. Where scientific research expenses—specifically salaries of research employees, purchase of research materials, or capital outlays—are incurred within three years prior to business commencement, they are deemed incurred in the commencement year, provided revenue items are certified by the prescribed authority.\n\nSub-section (2) permits qualifying companies in biotechnology or specified manufacturing to claim deductions for approved in-house research facilities, excluding land and building costs. Under sub-section (3), deductions extend to sums paid to approved external entities, such as universities, research associations, Indian research companies, national laboratories, and Indian Institutes of Technology. Sub-section (5) protects the taxpayer by ensuring deductions are not denied if an entity's approval is later withdrawn. To prevent double benefits, deductions claimed under this section preclude claims under depreciation or other provisions. Any dispute regarding scientific research activities is referred to the Central Government or prescribed authority for a final ruling.\n\nInterpretation: The statutory exclusion of land and buildings highlights legislative intent to subsidize active technological effort while denying deductions for investments in appreciating immovable property.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions. A Ltd. commenced business on 1 April 2026. In the 3 years preceding commencement, it incurred: (i) ₹10,00,000 on research staff salaries, certified by the prescribed authority; (ii) ₹6,00,000 on laboratory testing equipment; and (iii) ₹25,00,000 on land purchase for the facility.",
+    "scenario": "A Ltd. computes its business income for the tax year of commencement and seeks to claim deductions under Section 45 for pre-commencement scientific research expenditure.",
+    "walkthrough": "Step 1: Under sub-section (1)(b), the certified salary expenditure of ₹10,00,000 incurred within three years prior to commencement is deemed to be incurred in the tax year of commencement and allowed as a deduction.\nStep 2: Under sub-section (1)(c), the capital expenditure of ₹6,00,000 on research equipment incurred within the three years prior to commencement is deemed incurred in the tax year of commencement and allowed under sub-section (1)(a)(i).\nStep 3: Under sub-section (1)(a)(i) read with sub-section (11)(d), capital expenditure incurred on the acquisition of land is expressly excluded from deduction. Therefore, the ₹25,00,000 spent on land cannot be deducted.\nStep 4: Total deduction allowed under Section 45 for the commencement year is ₹16,00,000.",
+    "takeaway": "Pre-commencement research salaries and equipment costs incurred within three years prior to business commencement are deductible in the year of commencement, but land costs are entirely excluded."
+  },
+  "mcqs": [
+    {
+      "question": "Under Section 45(1)(b), pre-commencement revenue expenditure on scientific research qualifies for deduction if incurred within what period immediately preceding the commencement of business?",
+      "options": [
+        "One year",
+        "Two years",
+        "Three years",
+        "Five years"
+      ],
+      "answer": 2,
+      "explanation": "Sub-section (1)(b) specifically allows deduction for qualifying expenditure incurred within three years immediately preceding the commencement of business, provided it is certified by the prescribed authority. The other timeframes are incorrect."
+    },
+    {
+      "question": "Under Section 45(2)(i), an eligible company incurring expenditure on an approved in-house research and development facility is explicitly barred from claiming a deduction for:",
+      "options": [
+        "Salaries paid to research personnel",
+        "Expenditure in the nature of cost of any land or building",
+        "Filing fees for patent applications under the Patents Act, 1970",
+        "Expenditure incurred on clinical drug trials"
+      ],
+      "answer": 1,
+      "explanation": "Sub-section (2)(i) explicitly states that the deduction is allowed 'not being expenditure in the nature of cost of any land or building'. Salaries are allowable, and clauses (v) specifically includes clinical drug trials and patent filing fees for pharma companies."
+    },
+    {
+      "question": "What is the tax treatment under Section 45(5) if an entity's approval under sub-section (3) is withdrawn after an assessee has paid a sum to it?",
+      "options": [
+        "The deduction for that sum shall not be denied merely on the ground of subsequent withdrawal of approval",
+        "The deduction is disallowed retrospectively and tax is recovered from the assessee",
+        "The deduction is reduced to 50% of the sum paid",
+        "The sum is treated as income of the assessee in the year of withdrawal"
+      ],
+      "answer": 0,
+      "explanation": "Sub-section (5) provides that deduction for any sum under sub-section (3) shall not be denied merely on the ground that subsequent to the payment, the approval granted to the entity or program has been withdrawn."
+    },
+    {
+      "question": "Under Section 45(9)(a), when a question arises as to whether an activity constitutes scientific research under sub-section (3)(a), the Board must refer the question for a final decision to:",
+      "options": [
+        "The prescribed authority",
+        "The High Court",
+        "The Comptroller and Auditor General",
+        "The Central Government"
+      ],
+      "answer": 3,
+      "explanation": "Sub-section (9)(a) provides that the Board shall refer the question to the Central Government when such question relates to any activity under sub-section (3)(a), and its decision shall be final. For other activities, it is referred to the prescribed authority under sub-section (9)(b)."
+    },
+    {
+      "question": "In an amalgamation, how does Section 45(10) treat the transfer of an asset representing capital scientific research expenditure to an amalgamated Indian company?",
+      "options": [
+        "The amalgamated company must claim depreciation under Section 33 instead of Section 45",
+        "The provisions of Section 45 apply to the amalgamated company as if the amalgamating company had not transferred the asset",
+        "The asset must be revalued and taxed in the hands of the amalgamating company",
+        "The scientific research deduction is divided equally between the two companies for that year"
+      ],
+      "answer": 1,
+      "explanation": "Sub-section (10) states that the provisions of Section 45 shall apply to the amalgamated company as they would have applied to the amalgamating company if the latter had not so sold or otherwise transferred the asset."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "NUIS",
+      "stands_for": [
+        {
+          "letter": "N",
+          "meaning": "National laboratory"
+        },
+        {
+          "letter": "U",
+          "meaning": "University"
+        },
+        {
+          "letter": "I",
+          "meaning": "Indian Institute of Technology"
+        },
+        {
+          "letter": "S",
+          "meaning": "Specified person"
+        }
+      ],
+      "tip": "Use NUIS to remember the four categories of entities eligible to receive directed payments for approved research programmes under Section 45(3)(c)."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}
