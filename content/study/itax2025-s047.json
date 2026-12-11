@@ -1,0 +1,89 @@
+{
+  "id": "itax2025-s047",
+  "section": "47",
+  "title": "Section 47",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-12",
+  "commentary": "Section 47 provides deductions for expenditures incurred on specific developmental projects. Under sub-section (1), an assessee can claim a deduction for expenditure incurred on an agricultural extension project, which is available to any category of assessee. In contrast, expenditure on a skill development project qualifies for deduction only if incurred by a company. In both cases, the cost of any land or building is strictly excluded from qualifying expenditure.\n\nTo claim this deduction, the relevant agricultural extension or skill development project must be notified by the Board in accordance with the guidelines issued by it. The deduction is allowable in the specific tax year in which the qualifying expenditure is incurred. Furthermore, sub-section (2) prevents double deductions: once an expenditure is claimed and allowed under Section 47 for any tax year, no deduction can be claimed or allowed for that same expenditure under any other provision of the Act for the same tax year or any other tax year.\n\nInterpretation: The section distinguishes between eligible entities based on project type; non-corporate taxpayers cannot claim deductions for skill development projects. Additionally, capital outlays directly attributable to land or building acquisitions are carved out completely.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions. Zeno Ltd. is an Indian company incurring project costs during the relevant tax year for a skill development project notified by the Board. Operating expenditure on training materials: Rs. 12,00,000; acquisition of land for the centre: Rs. 30,00,000; construction cost of the training building: Rs. 20,00,000.",
+    "scenario": "Zeno Ltd. sets up a skill development facility under a Board-notified project and incurs operating training expenses of Rs. 12,00,000 alongside capital investments in land (Rs. 30,00,000) and building (Rs. 20,00,000). The company seeks to determine the allowable deduction under Section 47.",
+    "walkthrough": "Under Section 47(1)(b), a company is eligible to claim a deduction for expenditure incurred on a notified skill development project in the tax year of incurrence. However, Section 47(1) explicitly excludes the cost of any land or building, disqualifying the land cost of Rs. 30,00,000 and building construction cost of Rs. 20,00,000 from this section. Consequently, Zeno Ltd. is allowed a deduction solely for the operational training expenditure of Rs. 12,00,000. Under Section 47(2), since this Rs. 12,00,000 is allowed under Section 47, no deduction can be claimed for this amount under any other provision of the Act for the current or any other tax year.",
+    "takeaway": "Deductions for notified skill development projects are available only to companies in the year incurred, strictly excluding costs of land or building and barring duplicate claims under other provisions."
+  },
+  "mcqs": [
+    {
+      "question": "Under Section 47(1), which of the following expenditures is expressly excluded from deduction?",
+      "options": [
+        "Cost of training materials",
+        "Traveling expenditure incurred for trainers",
+        "Cost of plant or machinery",
+        "Cost of any land or building"
+      ],
+      "answer": 3,
+      "explanation": "Section 47(1) explicitly provides: 'excluding cost of any land or building'. The text does not exclude plant, machinery, materials, or traveling costs."
+    },
+    {
+      "question": "An individual assessee incurs expenditure on a skill development project notified by the Board. Can the individual claim a deduction under Section 47?",
+      "options": [
+        "Yes, because any assessee can claim a deduction for any notified project.",
+        "No, because skill development project expenditure is deductible only when incurred by a company.",
+        "Yes, provided the total expenditure does not exceed prescribed thresholds.",
+        "No, because agricultural extension projects are the only projects notified by the Board."
+      ],
+      "answer": 1,
+      "explanation": "Under Section 47(1)(b), deduction for expenditure on a skill development project is restricted to 'a company', whereas agricultural extension projects in clause (a) are available to 'any assessee'. Options A, C, and D misstate the statutory terms."
+    },
+    {
+      "question": "Which condition must be met for expenditure under Section 47(1) to be allowable as a deduction?",
+      "options": [
+        "The assessee must be an individual or Hindu undivided family.",
+        "The expenditure must be spread over at least three consecutive tax years.",
+        "The project must be notified by the Board as per the guidelines issued by it.",
+        "The expenditure must include investments in land or building."
+      ],
+      "answer": 2,
+      "explanation": "Section 47(1) states that deduction is allowed 'provided such project is notified by the Board as per the guidelines issued by it'. Option A is incorrect because companies and other assessees can claim; Option B is incorrect because it is allowed in the year incurred; Option D contradicts the express exclusion of land and building."
+    },
+    {
+      "question": "In which tax year is the deduction under Section 47 allowable?",
+      "options": [
+        "In the tax year in which such expenditure is incurred",
+        "In the tax year in which the Board issues its completion certificate",
+        "In five equal instalments beginning with the year of incurrence",
+        "In the tax year immediately following the year of incurrence"
+      ],
+      "answer": 0,
+      "explanation": "Section 47(1) explicitly states that the expenditure 'shall be allowed as a deduction, in the tax year in which such expenditure is incurred'. The text does not provide for deferred or instalment-based deductions."
+    },
+    {
+      "question": "What is the consequence under Section 47(2) once a deduction in respect of eligible expenditure is claimed and allowed under Section 47?",
+      "options": [
+        "The assessee may claim an additional deduction under another provision in a subsequent tax year.",
+        "The assessee must surrender deductions on all other business expenses for that year.",
+        "A partial deduction of 50% is allowable under any other provision of the Act.",
+        "Deduction shall not be allowed for such expenditure under any other provision of this Act for the same or any other tax year."
+      ],
+      "answer": 3,
+      "explanation": "Section 47(2) clearly provides that if a deduction is claimed and allowed under this section, 'deduction shall not be allowed for such expenditure under any other provision of this Act for the same or any other tax year'. Options A, B, and C introduce rules absent from the text."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "AS",
+      "stands_for": [
+        {
+          "letter": "A",
+          "meaning": "Agricultural extension project by any assessee"
+        },
+        {
+          "letter": "S",
+          "meaning": "Skill development project by a company"
+        }
+      ],
+      "tip": "Use the letters A and S to recall the two eligible project categories and their corresponding eligible entities under Section 47(1)."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}

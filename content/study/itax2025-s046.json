@@ -1,0 +1,93 @@
+{
+  "id": "itax2025-s046",
+  "section": "46",
+  "title": "Section 46",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-12",
+  "commentary": "Section 46 grants an assessee an optional deduction of 100% of the capital expenditure incurred wholly and exclusively for carrying on a specified business during the tax year. Capital expenditure incurred prior to commencement is allowable in the year operations begin, provided it is capitalised in the books on the commencement date. Fourteen distinct business activities qualify as specified businesses—including cold chain facilities, agricultural warehouses, cross-country pipelines, hospitals with at least 100 beds, affordable housing projects, and infrastructure facilities—subject to specified commencement cut-off dates.\n\nTo qualify, the business must not be formed by splitting up or reconstructing an existing business, nor by transferring previously used machinery (subject to a tolerance limit where used machinery does not exceed 20% of total plant and machinery value). Deductible capital expenditure strictly excludes payments exceeding ₹10,000 made to a person in a day otherwise than through specified banking or online modes, as well as any expenditure on land, goodwill, or financial instruments. Assets benefiting from this deduction must be used exclusively for the specified business for eight years; diversion within this period triggers a clawback of the deduction minus allowable depreciation as business income.\n\nInterpretation: The asset lock-in rule ensures that fiscal incentives foster enduring infrastructure development, recapturing tax concessions as deemed business income if an asset is prematurely diverted to non-qualifying operations.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions. Assessee MedLife Ltd sets up and commences operations of a new hospital with 120 beds during the tax year. Incurred capital expenditures comprise: Building construction: ₹4,00,00,000; Medical equipment: ₹1,50,00,000; Land acquisition: ₹2,00,00,000. All payments were made via electronic banking transfers.",
+    "scenario": "MedLife Ltd exercises the option to claim a deduction under Section 46 for the newly commenced hospital operations.",
+    "walkthrough": "Under sub-section (11)(d)(v), building and operating a hospital with at least 100 beds anywhere in India qualifies as a specified business. Under sub-section (1), MedLife Ltd is entitled to deduct the whole of the capital expenditure incurred for the specified business. However, under sub-section (11)(g)(ii), capital expenditure excludes costs incurred on the acquisition of land. Consequently, the land expenditure of ₹2,00,00,000 is excluded, while the building (₹4,00,00,000) and medical equipment (₹1,50,00,000) qualify, resulting in a total deduction of ₹5,50,00,000 in the tax year of commencement. Under sub-section (9)(a), these assets must remain exclusively in the specified business for eight years.",
+    "takeaway": "An assessee can claim a 100% deduction for eligible capital expenditure incurred on a specified business, but costs incurred to acquire land are statutory exclusions."
+  },
+  "mcqs": [
+    {
+      "question": "What is the maximum permissible value of previously used plant and machinery transferred to a specified business to still satisfy the condition under Section 46(3)(b)?",
+      "options": [
+        "10% of the total value of machinery or plant used in the business",
+        "15% of the total value of machinery or plant used in the business",
+        "20% of the total value of machinery or plant used in the business",
+        "25% of the total value of machinery or plant used in the business"
+      ],
+      "answer": 2,
+      "explanation": "According to Section 46(11)(f), if previously used machinery or plant transferred to the specified business does not exceed 20% of the total value of machinery or plant used in such business, the condition under sub-section (3)(b) is deemed complied with. The other percentages are incorrect."
+    },
+    {
+      "question": "Under Section 46(9)(a), for how long must an asset for which a deduction is claimed and allowed be used exclusively for the specified business?",
+      "options": [
+        "A period of 5 years beginning with the tax year of acquisition or construction",
+        "A period of 8 years beginning with the tax year in which such asset is acquired or constructed",
+        "A period of 10 years beginning with the tax year of commercial operations",
+        "A period of 12 years beginning with the tax year of installation"
+      ],
+      "answer": 1,
+      "explanation": "Section 46(9)(a) mandates that any asset for which deduction is claimed and allowed shall be used only for the specified business for a period of eight years beginning with the tax year in which such asset is acquired or constructed. The other time periods are not supported by the text."
+    },
+    {
+      "question": "Which of the following capital expenditures qualifies for a deduction under Section 46?",
+      "options": [
+        "Capital expenditure on plant and machinery paid through specified banking modes",
+        "Expenditure incurred on the acquisition of land",
+        "Expenditure incurred on the acquisition of goodwill",
+        "Capital expenditure exceeding ₹10,000 paid to a person in a day in cash"
+      ],
+      "answer": 0,
+      "explanation": "Under Section 46(11)(g), capital expenditure does not include payments exceeding ₹10,000 per person per day not made through specified banking or online modes, nor does it include expenditure on land, goodwill, or financial instruments. Therefore, machinery paid via specified banking channels is the only qualifying expenditure among the choices."
+    },
+    {
+      "question": "To qualify as a specified business under Section 46(11)(d)(v), what is the minimum bed capacity required for a newly built and operated hospital?",
+      "options": [
+        "50 beds",
+        "75 beds",
+        "150 beds",
+        "100 beds"
+      ],
+      "answer": 3,
+      "explanation": "Section 46(11)(d)(v) specifies that building and operating, anywhere in India, a hospital with at least 100 beds for patients qualifies as a specified business. The other options are incorrect thresholds."
+    },
+    {
+      "question": "If an asset is used for a purpose other than the specified business during the mandatory eight-year lock-in period, how is the deemed business income determined under Section 46(9)(b)?",
+      "options": [
+        "The entire initial capital expenditure claimed as deduction is taxed with no adjustment",
+        "The total deduction allowed as reduced by the depreciation allowable under section 33",
+        "The fair market value of the asset on the date it is diverted to the non-specified use",
+        "Fifty percent of the original capital deduction claimed"
+      ],
+      "answer": 1,
+      "explanation": "Section 46(9)(b) specifies that the total deduction claimed and allowed, as reduced by the amount of depreciation allowable under section 33 as if no deduction under this section had been allowed, is deemed to be business income of the tax year in which the asset is so used. The other formulations are incorrect."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "LGF",
+      "stands_for": [
+        {
+          "letter": "L",
+          "meaning": "Land"
+        },
+        {
+          "letter": "G",
+          "meaning": "Goodwill"
+        },
+        {
+          "letter": "F",
+          "meaning": "Financial instrument"
+        }
+      ],
+      "tip": "Use LGF to recall the three capital assets expressly excluded from deduction under Section 46(11)(g)(ii)."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}
