@@ -1,0 +1,93 @@
+{
+  "id": "itax2025-s048",
+  "section": "48",
+  "title": "Section 48",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-12",
+  "commentary": "Section 48 provides tax relief and governs the taxation framework for assessees engaged in the business of growing and manufacturing tea, coffee, or rubber in India. Under sub-section (1), an assessee is entitled to claim a tax deduction based on deposits made into a designated special account or deposit account. The precise method of computing this deduction is governed by the provisions of Schedule IX.\n\nSub-sections (2) and (3) establish the clawback and recovery mechanisms. Under sub-section (2), any sum that is withdrawn, utilised, or released from these accounts—whether upon closure of the account or otherwise—is brought to charge as tax pursuant to the rules in Schedule IX. Furthermore, under sub-section (3), if any asset purchased or acquired through the special scheme or deposit scheme is sold or otherwise transferred during any tax year, the resulting tax consequence is also charged in accordance with Schedule IX.\n\nInterpretation: This section serves as a statutory bridge connecting qualifying plantation enterprises to the detailed computation, withdrawal, and recoupment mechanisms set out in Schedule IX, ensuring that tax incentives granted upon deposit are reconciled upon withdrawal or asset alienation.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions: Assessee 'Green Hills Ltd' is engaged in the business of growing and manufacturing tea in India during the relevant tax year. It deposits ₹5,00,000 into an eligible special account, later withdraws ₹1,00,000, and sells an asset acquired under the scheme for ₹2,00,000.",
+    "scenario": "Green Hills Ltd seeks to compute its tax relief and understand the tax implications of its deposit, a subsequent fund withdrawal, and the sale of an equipment unit bought under the scheme.",
+    "walkthrough": "First, under sub-section (1), Green Hills Ltd qualifies as an assessee growing and manufacturing tea in India and can claim a deduction computed per Schedule IX based on its ₹5,00,000 deposit. Second, under sub-section (2), the subsequent withdrawal of ₹1,00,000 from the special account is brought to charge as tax in accordance with Schedule IX. Third, under sub-section (3), the sale of the asset acquired via the scheme is charged to tax as mandated by the provisions of Schedule IX.",
+    "takeaway": "Deductions for eligible plantation deposits and the tax charges on subsequent withdrawals or asset sales are strictly governed by Schedule IX."
+  },
+  "mcqs": [
+    {
+      "question": "Which specific agricultural manufacturing businesses qualify for a deduction under Section 48(1)?",
+      "options": [
+        "Growing and manufacturing jute, cotton, or sugarcane in India",
+        "Growing and manufacturing tea or coffee or rubber in India",
+        "Growing and manufacturing spices, tea, or cocoa in India",
+        "Growing and manufacturing wheat, paddy, or rubber in India"
+      ],
+      "answer": 1,
+      "explanation": "Section 48(1) explicitly restricts eligibility to an assessee carrying on the business of 'growing and manufacturing tea or coffee or rubber in India'. The other crops mentioned are not included in the text."
+    },
+    {
+      "question": "Where are the rules for computing the deduction for deposits under Section 48(1) specified?",
+      "options": [
+        "Schedule IV",
+        "Schedule VII",
+        "Rules prescribed by the Tea Board",
+        "Schedule IX"
+      ],
+      "answer": 3,
+      "explanation": "Sub-section (1) of Section 48 specifies that the deduction is 'computed as per the provisions of the Schedule IX'. The other options are incorrect."
+    },
+    {
+      "question": "Under Section 48(2), how is an amount withdrawn or released from the special account upon closure treated for tax purposes?",
+      "options": [
+        "It shall be charged to tax as per the provisions of the Schedule IX",
+        "It is fully exempt from tax if the business continues operations",
+        "It is treated as a tax-free capital receipt under all circumstances",
+        "It is taxed automatically at the maximum marginal rate without reference to any schedule"
+      ],
+      "answer": 0,
+      "explanation": "Section 48(2) states that any amount withdrawn, utilised, or released from the accounts at the time of closure or otherwise shall be charged to tax as per the provisions of the Schedule IX."
+    },
+    {
+      "question": "What is the tax consequence under Section 48(3) when an asset acquired under the deposit scheme is sold or transferred?",
+      "options": [
+        "The assessee must compulsorily replace the asset within 30 days to avoid prosecution",
+        "The transaction is completely ignored for income-tax purposes",
+        "It shall be charged to tax in accordance with the provisions of Schedule IX",
+        "The deduction previously claimed under sub-section (1) is permanently disallowed retroactively"
+      ],
+      "answer": 2,
+      "explanation": "According to Section 48(3), where any asset acquired as per the scheme is sold or otherwise transferred in any tax year, it shall be charged to tax in accordance with the provisions of Schedule IX."
+    },
+    {
+      "question": "An assessee carries on the business of growing and manufacturing cardamom and coffee in India. In respect of which activity can a deduction under Section 48(1) be claimed?",
+      "options": [
+        "Cardamom only",
+        "Coffee only",
+        "Both cardamom and coffee",
+        "Neither cardamom nor coffee"
+      ],
+      "answer": 1,
+      "explanation": "Section 48(1) covers only the business of growing and manufacturing 'tea or coffee or rubber in India'. Cardamom is not included in the statutory text."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "TCR",
+      "stands_for": [
+        {
+          "letter": "T",
+          "meaning": "Tea"
+        },
+        {
+          "letter": "C",
+          "meaning": "Coffee"
+        },
+        {
+          "letter": "R",
+          "meaning": "Rubber"
+        }
+      ],
+      "tip": "Use TCR to recall the three eligible plantation commodities explicitly covered under Section 48(1) in exact statutory order."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}

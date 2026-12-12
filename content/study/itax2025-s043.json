@@ -1,0 +1,97 @@
+{
+  "id": "itax2025-s043",
+  "section": "43",
+  "title": "Section 43",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-12",
+  "commentary": "Section 43 governs the income-tax treatment of foreign exchange rate fluctuations on foreign currency transactions. Under sub-section (1), any gain or loss arising from changes in foreign exchange rates in respect of such transactions must be recognized as income or loss for tax purposes. This recognition and computation is subject to the provisions of section 42 and must strictly follow the income computation and disclosure standards (ICDS) notified under section 276(2).\n\nSub-section (2) confirms that this rule applies comprehensively to all foreign currency transactions. To prevent ambiguity, it specifically brings within its scope four classes of transactions: monetary items and non-monetary items; the translation of financial statements of foreign operations; forward exchange contracts; and foreign currency translation reserves. Thus, whether an item is settled, translated, or held as a reserve, any exchange fluctuation is captured within the statutory computation framework.\n\nInterpretation: The section ensures that foreign exchange fluctuations are treated uniformly under the notified income computation and disclosure standards rather than relying on varied commercial accounting practices, barring cases specifically regulated by section 42.",
+  "example": {
+    "assumptions": "All figures and exchange rates are illustrative assumptions. An assessee enters into a forward exchange contract in foreign currency, resulting in an exchange fluctuation gain of Rs. 1,50,000 during the tax year. Section 42 does not apply to this transaction.",
+    "scenario": "A business enterprise executes a forward exchange contract to hedge against exchange rate volatility. At settlement, an exchange gain of Rs. 1,50,000 arises due to favorable rate movements.",
+    "walkthrough": "Step 1: Identify whether the transaction falls under the scope of foreign currency transactions. Under section 43(2)(c), forward exchange contracts are explicitly covered.\nStep 2: Apply the charging provision. Under section 43(1), any gain arising from exchange rate changes must be treated as income, subject to section 42.\nStep 3: Compute the income in accordance with the income computation and disclosure standards notified under section 276(2), bringing the Rs. 1,50,000 into total income accordingly.",
+    "takeaway": "Gains or losses on covered foreign currency transactions, including forward contracts, are statutorily treated as income or loss and computed strictly as per the standards notified under section 276(2)."
+  },
+  "mcqs": [
+    {
+      "question": "Under section 43(1), the computation of gain or loss from foreign currency transactions is subject to which section?",
+      "options": [
+        "Section 44",
+        "Section 42",
+        "Section 276(1)",
+        "Section 40"
+      ],
+      "answer": 1,
+      "explanation": "Section 43(1) states that the treatment of any gain or loss on foreign currency transactions is 'Subject to the provisions of section 42'. The other sections listed are not mentioned as overriding provisions in sub-section (1)."
+    },
+    {
+      "question": "How must foreign exchange gains or losses be computed under section 43(1)?",
+      "options": [
+        "As per the income computation and disclosure standards notified under section 276(2)",
+        "As per the standard accounting guidelines issued by the Assessing Officer",
+        "As per generally accepted commercial accounting principles at the option of the assessee",
+        "As per the international financial reporting standards without exception"
+      ],
+      "answer": 0,
+      "explanation": "Section 43(1) mandates that the gain or loss 'shall be computed as per the income computation and disclosure standards notified under section 276(2)'. The other options do not reflect the statutory standard."
+    },
+    {
+      "question": "Which of the following items is explicitly included under section 43(2)(a) within the scope of foreign currency transactions?",
+      "options": [
+        "Only monetary items settled in cash",
+        "Only non-monetary capital items",
+        "Monetary items and non-monetary items",
+        "Neither monetary nor non-monetary items"
+      ],
+      "answer": 2,
+      "explanation": "Section 43(2)(a) specifically includes transactions relating to 'monetary items and non-monetary items'. The text does not restrict coverage to only one category."
+    },
+    {
+      "question": "An assessee translates the financial statements of its foreign operations, resulting in an exchange difference. Under section 43(2), how is this translation treated?",
+      "options": [
+        "It is exempt from the application of section 43(1)",
+        "It is subject to section 43(1) as an included foreign currency transaction",
+        "It is recognized only upon the final liquidation of the foreign operation",
+        "It cannot be treated as income or loss under any circumstance"
+      ],
+      "answer": 1,
+      "explanation": "Under section 43(2)(b), foreign currency transactions governed by sub-section (1) explicitly include those relating to the 'translation of financial statements of foreign operations'. Hence, it is subject to section 43(1)."
+    },
+    {
+      "question": "Which of the following is NOT listed in section 43(2) as a transaction to which section 43(1) applies?",
+      "options": [
+        "Forward exchange contracts",
+        "Foreign currency translation reserves",
+        "Translation of financial statements of foreign operations",
+        "Foreign direct investments in equity shares of domestic companies"
+      ],
+      "answer": 3,
+      "explanation": "Section 43(2) lists (a) monetary items and non-monetary items, (b) translation of financial statements of foreign operations, (c) forward exchange contracts, and (d) foreign currency translation reserves. It does not list foreign direct investments in equity shares of domestic companies."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "MTFF",
+      "stands_for": [
+        {
+          "letter": "M",
+          "meaning": "Monetary items and non-monetary items"
+        },
+        {
+          "letter": "T",
+          "meaning": "Translation of financial statements of foreign operations"
+        },
+        {
+          "letter": "F",
+          "meaning": "Forward exchange contracts"
+        },
+        {
+          "letter": "F",
+          "meaning": "Foreign currency translation reserves"
+        }
+      ],
+      "tip": "Use MTFF to remember the four specific foreign currency transactions listed in clauses (a) to (d) of section 43(2)."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}

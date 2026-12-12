@@ -1,0 +1,93 @@
+{
+  "id": "itax2025-s049",
+  "section": "49",
+  "title": "Section 49",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-12",
+  "commentary": "Section 49 provides a targeted deduction and taxation framework for assessees operating in the upstream petroleum and natural gas sector in India. Under sub-section (1), an assessee carrying on the business of prospecting, extracting, or producing petroleum, natural gas, or both, who has entered into an agreement with the Central Government, is entitled to a deduction. This deduction is granted based on deposits made into a special account or a site restoration account, with computation governed by the provisions of Schedule X.\n\nSub-sections (2) and (3) prescribe the tax treatment for subsequent realizations. Sub-section (2) provides that any amount withdrawn or transferred from these accounts—whether at the time of closure or at any other time—is charged to tax in the tax year of withdrawal or transfer in accordance with Schedule X. Furthermore, under sub-section (3), if an asset acquired under the special scheme or deposit scheme referenced in Schedule X is sold or otherwise transferred in any tax year, that transaction is brought to tax pursuant to the provisions of Schedule X.\n\nInterpretation: Section 49 operates as an enabling charging and deduction section, while leaving the explicit limits, qualifying deposit timelines, and computation formulas to be governed entirely by Schedule X.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions. Assessee Petrogas India Ltd holds an agreement with the Central Government for extracting natural gas in India. It deposits ₹50,00,000 in a site restoration account, subsequently withdraws ₹12,00,000 from the account, and later sells an equipment asset acquired under the deposit scheme for ₹8,00,000.",
+    "scenario": "Petrogas India Ltd incurs expenditures and makes deposits under its Central Government petroleum contract. In the same and subsequent tax years, it claims deductions, withdraws funds from the account, and sells an asset acquired through the scheme.",
+    "walkthrough": "Step 1: Pursuant to sub-section (1), Petrogas India Ltd claims a deduction in the tax year of deposit based on its ₹50,00,000 contribution to the site restoration account, computed according to Schedule X.\nStep 2: In a subsequent tax year, when ₹12,00,000 is withdrawn from the account, sub-section (2) mandates that this amount is charged to tax in the year of withdrawal as per the rules of Schedule X.\nStep 3: When the asset acquired under the deposit scheme is sold for ₹8,00,000, sub-section (3) dictates that the transfer is charged to tax in that tax year in accordance with Schedule X.",
+    "takeaway": "Deductions for deposits into eligible accounts and the subsequent taxation of withdrawals or asset transfers are all administered under the rules of Schedule X."
+  },
+  "mcqs": [
+    {
+      "question": "Which of the following activities qualifies an assessee for a deduction under Section 49(1)?",
+      "options": [
+        "Refining and marketing of imported crude oil",
+        "Prospecting, extracting, or producing petroleum or natural gas, or both",
+        "Constructing domestic liquefied natural gas distribution pipelines",
+        "Manufacturing petrochemical derivatives and synthetic fuels"
+      ],
+      "answer": 1,
+      "explanation": "Section 49(1) explicitly applies to an assessee carrying on a business of prospecting, extracting, or producing petroleum or natural gas, or both, in India. The other activities are not mentioned in the text."
+    },
+    {
+      "question": "What contractual requirement must an assessee satisfy to claim a deduction under Section 49(1)?",
+      "options": [
+        "An agreement with the Central Government for the specified business",
+        "A tripartite agreement with the relevant State Government and local authority",
+        "A memorandum of understanding with the Petroleum and Natural Gas Regulatory Board",
+        "A commercial contract approved by the Directorate General of Hydrocarbons"
+      ],
+      "answer": 0,
+      "explanation": "Section 49(1) requires that the assessee must have an agreement with the Central Government for carrying on the specified business. The text does not mention State Governments or other regulatory bodies."
+    },
+    {
+      "question": "How is the deduction under Section 49(1) determined and computed?",
+      "options": [
+        "As a flat percentage of annual net profit under general corporate rules",
+        "As determined by the Assessing Officer during assessment proceedings",
+        "On the basis of deposit to a special account or site restoration account and computed as per Schedule X",
+        "By capitalizing all prospecting expenditure incurred under the Central Government agreement"
+      ],
+      "answer": 2,
+      "explanation": "Under Section 49(1), the deduction is allowed on the basis of deposit to a special account or site restoration account and computed as per the provisions of Schedule X."
+    },
+    {
+      "question": "Under Section 49(2), when is an amount withdrawn or transferred from the special account or site restoration account charged to tax?",
+      "options": [
+        "In the year in which the amount is transferred or withdrawn as per the provisions of Schedule X",
+        "In the year the business agreement with the Central Government terminates",
+        "Spread equally over three tax years commencing from the year of withdrawal",
+        "At the end of the concession period specified in the agreement"
+      ],
+      "answer": 0,
+      "explanation": "Section 49(2) states that any amount withdrawn or transferred at closure or otherwise shall be charged to tax in the year in which the amount is transferred or withdrawn as per Schedule X."
+    },
+    {
+      "question": "According to Section 49(3), what is the tax treatment when an asset acquired under the special scheme or deposit scheme referred to in Schedule X is sold or transferred?",
+      "options": [
+        "It is treated as a fully exempt capital receipt if replaced within one year",
+        "It shall be charged to tax in accordance with the provisions of Schedule X",
+        "The sale proceeds are credited to the special account without any tax liability",
+        "It is taxable under the head income from other sources at standard slab rates"
+      ],
+      "answer": 1,
+      "explanation": "Section 49(3) provides that where any asset acquired as per the special scheme or deposit scheme is sold or otherwise transferred in any tax year, it shall be charged to tax in accordance with the provisions of Schedule X."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "PEP",
+      "stands_for": [
+        {
+          "letter": "P",
+          "meaning": "Prospecting"
+        },
+        {
+          "letter": "E",
+          "meaning": "Extracting"
+        },
+        {
+          "letter": "P",
+          "meaning": "Producing"
+        }
+      ],
+      "tip": "Use PEP to recall the three business activities involving petroleum or natural gas eligible for deduction under Section 49(1)."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}
