@@ -1,0 +1,89 @@
+{
+  "id": "itax2025-s050",
+  "section": "50",
+  "title": "Section 50",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-13",
+  "commentary": "Section 50 provides relief to a \"specified association\"—defined as a trade, professional, or similar association not listed in Schedule III (Table: Sl. No. 24) that does not distribute income to its members, except as grants to affiliated bodies. Under sub-section (1), if amounts received from members fall short of expenditure incurred solely for the protection or advancement of the common interest of its members, the deficiency is allowed as a deduction. This shortfall is set off first against income under the head \"Profits and gains of business or profession\", and any remaining balance is deducted from income under any other head.\n\nSub-section (2) clarifies that member receipts include subscriptions or similar receipts but exclude fees for specific services rendered to members. Qualifying expenditure excludes capital expenditure and any amounts deductible under other provisions of the Act. Under sub-section (3), provisions relating to the carry forward and set off of brought forward losses or allowances must be applied before computing this deduction. Finally, sub-section (4) caps the deduction at 50% of total income computed before allowing deduction under this section.\n\nInterpretation: The non-obstante clause allows the association's mutual deficiency to cross-subsidise and reduce taxable income from other heads, overriding standard head-wise computation rules up to the statutory 50% cap.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions: Association X is a specified professional association. For the tax year, total income before Section 50 deduction (after set-off of brought forward losses) is ₹10,00,000, consisting of ₹4,00,000 under 'Profits and gains of business or profession' and ₹6,00,000 under 'Income from other sources'. Receipts from members by way of subscription are ₹2,00,000; receipts for specific services are ₹50,000. Common interest revenue expenditure is ₹6,00,000 (none of which is capital or deductible elsewhere).",
+    "scenario": "Association X seeks to compute its deductible deficiency under Section 50 and determine its net taxable income across heads.",
+    "walkthrough": "Step 1: Under sub-section (2)(b), member receipts equal ₹2,00,000 (the ₹50,000 fee for specific services is excluded). Step 2: Under sub-section (2)(c), qualifying common interest expenditure is ₹6,00,000. Step 3: Compute the deficiency under sub-section (1): ₹6,00,000 expenditure less ₹2,00,000 receipts = ₹4,00,000. Step 4: Under sub-section (4), check the maximum allowable deduction ceiling: 50% of ₹10,00,000 = ₹5,00,000. Since ₹4,00,000 is within ₹5,00,000, the full ₹4,00,000 is allowable. Step 5: Under sub-section (1), deduct ₹4,00,000 first from 'Profits and gains of business or profession' (reducing it from ₹4,00,000 to Nil). No balance remains to be deducted from other heads.",
+    "takeaway": "The deficiency between member receipts and qualifying common-interest expenditure is deductible first against business income and then other heads, subject to a 50% total income cap."
+  },
+  "mcqs": [
+    {
+      "question": "What is the maximum limit on the deduction allowable under Section 50?",
+      "options": [
+        "100% of the income under the head 'Profits and gains of business or profession'",
+        "50% of the total income as computed before allowing deduction under this section",
+        "25% of the gross member receipts for the tax year",
+        "50% of the expenditure incurred solely for common interest"
+      ],
+      "answer": 1,
+      "explanation": "Sub-section (4) explicitly states that the maximum allowable deduction under this section shall not exceed 50% of the total income as computed before allowing deduction under this section. The other options specify incorrect bases or percentages not found in the text."
+    },
+    {
+      "question": "In what order must the deficiency under Section 50(1) be deducted across heads of income?",
+      "options": [
+        "First against income under any other head, and the balance against business profits",
+        "Equally and proportionally across all heads of income",
+        "Exclusively against 'Income from other sources'",
+        "First from 'Profits and gains of business or profession' and the remaining amount, if any, from income under any other head"
+      ],
+      "answer": 3,
+      "explanation": "Sub-section (1) provides that the amount falling short shall be allowed as deduction from income under 'Profits and gains of business or profession' and the remaining amount, if any, shall be allowed deduction from income under any other head."
+    },
+    {
+      "question": "Which of the following is excluded from the 'amount received by the specified association from its members' under Section 50(2)(b)?",
+      "options": [
+        "Any remuneration received by the association for rendering any specific services to such members",
+        "Annual membership subscriptions",
+        "Amounts received otherwise than by way of subscription",
+        "Voluntary contributions from members towards common funds"
+      ],
+      "answer": 0,
+      "explanation": "Sub-section (2)(b) states that amounts received from members shall include subscription or otherwise, but 'shall not include any remuneration received by the association for rendering any specific services to such members'."
+    },
+    {
+      "question": "What must be given effect to before allowing a deduction under Section 50(1)?",
+      "options": [
+        "Payment of a mandatory dividend to affiliated institutions",
+        "Provisions relating to carry forward and set off of brought forward losses or allowances",
+        "Approval from the jurisdictional tax authority",
+        "A minimum retention of 50% of member subscriptions"
+      ],
+      "answer": 1,
+      "explanation": "Sub-section (3) provides that the effect of other provisions of this Act relating to carry forward and set off of brought forward losses or allowances shall be given before allowing deduction under sub-section (1)."
+    },
+    {
+      "question": "Which items are explicitly excluded from 'expenditure incurred by specified association' under Section 50(2)(c)?",
+      "options": [
+        "Administrative expenses and professional fees",
+        "Grants made to affiliated institutions",
+        "Expenditure deductible under any other provision of this Act and any capital expenditure",
+        "Expenditure incurred solely for the advancement of common interest of members"
+      ],
+      "answer": 2,
+      "explanation": "Sub-section (2)(c) provides that expenditure incurred shall not include (i) expenditure deductible under any other provision of this Act, and (ii) any capital expenditure."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "EC",
+      "stands_for": [
+        {
+          "letter": "E",
+          "meaning": "Expenditure deductible under any other provision of this Act"
+        },
+        {
+          "letter": "C",
+          "meaning": "Capital expenditure"
+        }
+      ],
+      "tip": "Use EC to remember the two specific exclusions from 'expenditure incurred' under Section 50(2)(c)."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}

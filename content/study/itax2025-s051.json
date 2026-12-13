@@ -1,0 +1,93 @@
+{
+  "id": "itax2025-s051",
+  "section": "51",
+  "title": "Section 51",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-13",
+  "commentary": "Section 51 provides for the amortisation of expenditure incurred by an Indian company or a resident non-corporate assessee on prospecting for, or extracting, producing, or developing specified minerals listed in Schedule XII. Qualifying expenditure includes expenses incurred in the year of commercial production and up to four immediately preceding tax years, even if prospecting operations prove infructuous or abortive.\n\nThe gross eligible expenditure is reduced by any third-party reimbursements, salvage value, compensation, or insurance proceeds realised. It explicitly excludes capital expenditure on depreciable assets (under section 33) and costs incurred to acquire mineral sites, deposits, or related rights. The net expenditure is deductible in ten equal annual instalments over the 'relevant tax years' starting from the year commercial production commences. However, the deduction for any year cannot exceed the income derived from the commercial exploitation of the mine or deposit. Any unabsorbed instalment may be carried forward, but not beyond the tenth tax year from the start of commercial production.\n\nInterpretation: The restriction limiting deduction strictly to income from commercial exploitation ensures that exploration losses cannot offset unrelated business income, functioning as an internal ring-fencing mechanism within the mineral-producing undertaking.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions. An Indian company incurs qualifying prospecting expenditure of ₹50,00,000 across three years prior to commercial production. During the year of commercial production, it receives ₹5,00,000 as salvage value and earns ₹3,00,000 from commercial exploitation of the mineral.",
+    "scenario": "MinCo Ltd., an Indian company, incurs prospecting costs on minerals specified in Schedule XII, achieves commercial production in Year 1, and seeks to claim deduction under Section 51 against its mineral income.",
+    "walkthrough": "Under sub-section (2), the ₹50,00,000 expenditure is eligible as it was incurred within the four preceding tax years. Under sub-section (3), this is reduced by the ₹5,00,000 salvage realised, leaving a net expenditure of ₹45,00,000. Under sub-section (5)(a), the annual instalment is one-tenth, being ₹4,50,000. However, under sub-section (5)(b), the deduction is limited to the commercial exploitation income of ₹3,00,000. Consequently, MinCo Ltd. is allowed ₹3,00,000 in Year 1, and the unallowed ₹1,50,000 is carried forward to Year 2 under sub-section (6).",
+    "takeaway": "Annual deductions under Section 51 are capped at the income from the commercial exploitation of the mineral deposit, with unallowed instalments carried forward up to the tenth tax year."
+  },
+  "mcqs": [
+    {
+      "question": "What is the qualifying time frame for incurring prospecting and development expenditure under Section 51(2)?",
+      "options": [
+        "Any time during the year of commercial production and any one or more of the two tax years immediately preceding that year",
+        "Any time during the year of commercial production and any one or more of the four tax years immediately preceding that year",
+        "Exclusively within the five tax years immediately preceding the year of commercial production",
+        "Any time in the ten tax years beginning with the year of commercial production"
+      ],
+      "answer": 1,
+      "explanation": "Sub-section (2) explicitly states that expenditure must be incurred during the year of commercial production and any one or more of the four tax years immediately preceding that year. The other periods do not match the statutory text."
+    },
+    {
+      "question": "Which of the following items is explicitly excluded from eligible expenditure under Section 51(4)?",
+      "options": [
+        "Expenditure on prospecting operations that ultimately prove to be infructuous or abortive",
+        "Expenditure on the development of a mine for minerals specified in Schedule XII",
+        "Capital expenditure on building, machinery, plant or furniture for which depreciation is admissible under section 33",
+        "Expenditure incurred wholly and exclusively in the year of commercial production"
+      ],
+      "answer": 2,
+      "explanation": "Sub-section (4)(c) specifically excludes capital expenditure in respect of any building, machinery, plant, or furniture for which depreciation is admissible under section 33. Infructuous prospecting is included under sub-section (10)(a)."
+    },
+    {
+      "question": "How are unallowed instalments of deduction treated under Section 51(6)?",
+      "options": [
+        "They are carried forward and become part of the instalment of subsequent tax years, but cannot be carried forward beyond the tenth tax year from when commercial production began",
+        "They lapse immediately at the end of the relevant tax year and cannot be carried forward",
+        "They can be set off against income from any other business in the same tax year",
+        "They may be carried forward indefinitely until fully absorbed by any business profits"
+      ],
+      "answer": 0,
+      "explanation": "Under sub-section (6), unallowed amounts are carried forward to subsequent years but cannot be carried forward beyond the tenth tax year from the tax year in which commercial production began. Other options contradict sub-section (5) and (6)."
+    },
+    {
+      "question": "In the case of an assessee other than a company or a co-operative society, what audit condition must be met to claim deduction under Section 51?",
+      "options": [
+        "Accounts must be audited only in the tenth tax year after commercial production begins",
+        "Audit is only required if the assessee incurs an abortive prospecting expenditure",
+        "Accounts for the tax year(s) expenditure is incurred must be audited by an accountant before the specified date in section 63, and the report furnished for the first claim year",
+        "Accounts must be audited by a government-appointed mining engineer before filing the return"
+      ],
+      "answer": 2,
+      "explanation": "Sub-section (7) specifies that a person other than a company or co-operative society must have their accounts audited by an accountant before the specified date referred to in section 63 and furnish the audit report for the first tax year the deduction is claimed."
+    },
+    {
+      "question": "If an eligible undertaking is transferred in a scheme of amalgamation to another Indian company before the expiry of ten years, how is the deduction handled for the year of amalgamation under Section 51(8)?",
+      "options": [
+        "The deduction is apportioned between the amalgamating and amalgamated companies based on the number of days",
+        "No deduction is allowed to the amalgamating company for the year in which the amalgamation takes place",
+        "The amalgamating company receives the full one-tenth deduction for that year",
+        "The entire remaining unamortised expenditure is allowed as a one-time deduction to the amalgamating company"
+      ],
+      "answer": 1,
+      "explanation": "Sub-section (8)(a) explicitly provides that no deduction shall be allowed to the amalgamating or demerged company for the year in which such amalgamation or demerger takes place; the amalgamated company continues the claim thereafter under clause (b)."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "SDC",
+      "stands_for": [
+        {
+          "letter": "S",
+          "meaning": "Site of the source of mineral (acquisition of site or rights over it)"
+        },
+        {
+          "letter": "D",
+          "meaning": "Deposits of mineral (acquisition of deposits or rights over them)"
+        },
+        {
+          "letter": "C",
+          "meaning": "Capital expenditure on building, machinery, plant, or furniture depreciable under section 33"
+        }
+      ],
+      "tip": "Use SDC to remember the three statutory exclusions from eligible expenditure under Section 51(4)."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}

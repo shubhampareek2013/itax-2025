@@ -1,0 +1,97 @@
+{
+  "id": "itax2025-s052",
+  "section": "52",
+  "title": "Section 52",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-13",
+  "commentary": "Section 52 provides a statutory framework for amortising four distinct categories of business expenditure over specified periods. First, an Indian company incurring expenses wholly and exclusively for amalgamation or demerger of an undertaking may claim the expenditure in five equal annual instalments starting from the tax year of amalgamation or demerger. Second, voluntary retirement payments to employees are also deductible in five equal annual instalments beginning from the tax year of payment. Third and fourth, capital expenditure actually paid to acquire spectrum or a telecommunication licence is amortised in equal annual instalments over the period starting from the later of business commencement or actual payment, and ending in the tax year up to which the spectrum or licence remains in force.\n\nThe section also governs subsequent events for spectrum and licence fees: where transferred, any shortfall below unallowed expenditure is deductible, whereas any surplus over unallowed expenditure is taxable as business profits up to the deduction previously allowed. In case of partial transfers, the remaining unallowed balance is spread over the unexpired years. Double deductions under depreciation or other sections are barred.\n\nInterpretation: The provisions ensure tax neutrality upon transfer during eligible amalgamations and demergers by transferring the remaining amortisation benefits directly to the successor Indian entity without triggering immediate clawbacks.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions: Alpha Telecom Ltd incurred and actually paid a capital expenditure of Rs. 10,00,000 for acquiring a telecom licence on day one of Year 1. The business commenced in Year 1, and the licence is valid for 10 tax years (Year 1 to Year 10). At the beginning of Year 4, Alpha Telecom Ltd transfers the entire licence for Rs. 8,00,000.",
+    "scenario": "Alpha Telecom Ltd claims deduction under Section 52(1) for Years 1, 2, and 3. In Year 4, it transfers the entire licence for a capital sum of Rs. 8,00,000 and needs to determine the tax consequences under Section 52(2).",
+    "walkthrough": "Under Section 52(1) (Table: Sl. No. 4), the initial tax year is Year 1 (commencement and payment coincided). The amortisation period is 10 years, yielding an annual equal instalment of Rs. 1,00,000 (1/10th of Rs. 10,00,000). For Years 1, 2, and 3, total deductions allowed equal Rs. 3,00,000. At the start of Year 4, the expenditure remaining unallowed is Rs. 7,00,000 (Rs. 10,00,000 - Rs. 3,00,000). In Year 4, the licence is transferred for Rs. 8,00,000. Under Section 52(2)(b), the proceeds (Rs. 8,00,000) exceed the unallowed expenditure (Rs. 7,00,000) by Rs. 1,00,000. The difference between total incurred expenditure (Rs. 10,00,000) and unallowed expenditure (Rs. 7,00,000) is Rs. 3,00,000. Since the excess of Rs. 1,00,000 does not exceed Rs. 3,00,000, the entire Rs. 1,00,000 is chargeable to tax as profits and gains of business in Year 4. Under Section 52(2)(d), no further deduction under sub-section (1) is allowable for Year 4 or subsequent years.",
+    "takeaway": "When telecom licence or spectrum rights are transferred for more than the remaining unallowed expenditure, the excess up to the past deductions allowed is taxable as business profits."
+  },
+  "mcqs": [
+    {
+      "question": "Over how many tax years is expenditure incurred by an Indian company for the amalgamation of an undertaking allowed as a deduction under Section 52?",
+      "options": [
+        "Three tax years in equal instalments",
+        "Four tax years in equal instalments",
+        "Five tax years in equal instalments",
+        "Ten tax years in equal instalments"
+      ],
+      "answer": 2,
+      "explanation": "According to Section 52(1), Table item 1, column D, expenditure incurred by an Indian company wholly and exclusively for amalgamation or demerger of an undertaking is deductible in equal instalments over five tax years beginning with the tax year in which the amalgamation takes place."
+    },
+    {
+      "question": "Under Section 52(1), what is the initial tax year for amortising capital expenditure actually paid to acquire spectrum for telecommunication services?",
+      "options": [
+        "The tax year in which the spectrum auction agreement is signed",
+        "The tax year in which the business commences or the spectrum fee is actually paid, whichever is later",
+        "The tax year in which the business commences or the spectrum fee is actually paid, whichever is earlier",
+        "The tax year immediately following the tax year in which spectrum is allocated"
+      ],
+      "answer": 1,
+      "explanation": "Under Section 52(1), Table item 3, column C, the initial tax year is the tax year in which (a) the business to operate telecom services is commenced, or (b) spectrum fee is actually paid, whichever is later."
+    },
+    {
+      "question": "What happens if a telecom licence is transferred and the capital proceeds are less than the expenditure remaining unallowed?",
+      "options": [
+        "The deficiency is carried forward to be amortised over the remaining original term",
+        "The deficiency is completely disallowed and treated as a capital loss",
+        "A deduction equal to the unallowed expenditure as reduced by the proceeds is allowed in the tax year of transfer",
+        "The deduction previously claimed in earlier years is deemed to be wrongly allowed"
+      ],
+      "answer": 2,
+      "explanation": "Section 52(2)(a) specifies that where the proceeds of transfer are less than the unallowed expenditure, a deduction equal to such expenditure remaining unallowed as reduced by the proceeds shall be allowed in the tax year in which the licence is transferred."
+    },
+    {
+      "question": "Where a specified business reorganisation takes place before the expiry of the 5-year period for voluntary retirement expenditure, what deduction is allowed to the predecessor entity for the year of reorganisation?",
+      "options": [
+        "A proportionate deduction based on the number of days before reorganisation",
+        "The full one-fifth deduction for that tax year",
+        "No deduction shall be allowed under Section 52 for that tax year",
+        "A deduction equal to the entire remaining unallowed balance"
+      ],
+      "answer": 2,
+      "explanation": "Under Section 52(6)(b), where a specified business reorganisation takes place, no deduction shall be allowed to the predecessor entity under this section for the tax year in which such reorganisation takes place."
+    },
+    {
+      "question": "Under Section 52(5), when there is a failure to comply with the provisions concerning spectrum fee deduction, within what period can the Assessing Officer make a rectification under Section 287?",
+      "options": [
+        "Four years counted from the end of the tax year in which the spectrum was acquired",
+        "Four years counted from the end of the tax year in which the failure takes place",
+        "Two years counted from the end of the relevant assessment year",
+        "Six years counted from the end of the tax year in which the deduction was first claimed"
+      ],
+      "answer": 1,
+      "explanation": "Section 52(5)(d) provides that the period of four years specified in section 287(8) shall be counted from the end of the tax year in which such failure takes place."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "ADSC",
+      "stands_for": [
+        {
+          "letter": "A",
+          "meaning": "Amalgamation of an Indian company and its undertaking with another Indian company"
+        },
+        {
+          "letter": "D",
+          "meaning": "Demerger of an undertaking of an Indian company to another company"
+        },
+        {
+          "letter": "S",
+          "meaning": "Succession of a firm or proprietorship concern to a company u/s 70(1)(zd)"
+        },
+        {
+          "letter": "C",
+          "meaning": "Conversion of a private/unlisted public company to an LLP u/s 70(1)(ze)"
+        }
+      ],
+      "tip": "Use ADSC to recall the four forms of 'specified business reorganisation' defined under Section 52(7)(c)."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}
