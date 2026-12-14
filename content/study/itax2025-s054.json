@@ -1,0 +1,93 @@
+{
+  "id": "itax2025-s054",
+  "section": "54",
+  "title": "Section 54",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-14",
+  "commentary": "Section 54 provides a tailored tax framework for assessees engaged in a 'specified oil exploration business', covering prospecting, extraction, or production of mineral oils. To qualify, the business must operate under an agreement with the Central Government for its association or participation, and this agreement must be laid before each House of Parliament. \n\nAllowable deductions include pre-production abortive or infructuous exploration costs in surrendered areas, drilling and exploration expenditures (or connected physical assets) post-commencement of commercial production, and allowances for the depletion of mineral oil. These deductions are determined and computed as specified in the agreement, operating in lieu of or in addition to ordinary statutory allowances, overriding other provisions of the Act to that extent.\n\nWhen such a business or an interest in it is transferred, Section 54(5) regulates the tax outcome using transfer proceeds ($A$), total incurred expenditure ($B$), and remaining unallowed expenditure ($C$). If $A < C$, the deficiency is allowed as a deduction; if $A > C$, the excess is taxed as business profit, capped at $(B - C)$. Amalgamations and demergers involving Indian companies are exempt from transfer taxation, passing the continuity to the successor.\n\nInterpretation: The section serves as a statutory enabler for production sharing contracts and exploration agreements, granting contractual terms primacy over the standard computation provisions of the Act.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions. Assessee Alpha Ltd holds a participating interest in a specified oil exploration block. Total expenditure incurred by Alpha Ltd (B) is ₹50,00,000; expenditure remaining unallowed (C) is ₹20,00,000; capital proceeds received on partial transfer of interest (A) are ₹35,00,000.",
+    "scenario": "Alpha Ltd enters into a transfer agreement to assign part of its participating interest in an exploration block to another entity for capital proceeds of ₹35,00,000. It seeks to determine the tax charge or deduction under Section 54.",
+    "walkthrough": "Under Section 54(5), we evaluate values A, B, and C against the statutory formula. Here, proceeds A (₹35,00,000) exceed unallowed expenditure C (₹20,00,000), making sub-section (5)(a) inapplicable. Next, proceeds A (₹35,00,000) are greater than C (₹20,00,000) but less than total expenditure B (₹50,00,000). Therefore, pursuant to sub-section (5)(b)(i), the amount chargeable to tax under 'Profits and gains of business or profession' for the tax year of transfer is (A - C), which equals ₹15,00,000 (₹35,00,000 - ₹20,00,000). Furthermore, under sub-section (5)(b)(iii), no deduction is permitted for any unallowed expenditure in that year or subsequent years.",
+    "takeaway": "When transfer proceeds exceed unallowed exploration expenditure but remain below total expenditure incurred, the excess is taxed as business profit in the year of transfer."
+  },
+  "mcqs": [
+    {
+      "question": "Which of the following is an essential statutory condition under Section 54(2) for an agreement entered into by the Central Government to qualify a business as a 'specified oil exploration business'?",
+      "options": [
+        "It must provide for a minimum five-year lock-in period",
+        "It must be laid before each House of Parliament",
+        "It must be approved by the Comptroller and Auditor General",
+        "It must mandate complete ownership transfer to the Central Government within ten years"
+      ],
+      "answer": 1,
+      "explanation": "Section 54(2)(c) explicitly states that the agreement entered into by the Central Government must be laid before each House of Parliament. Options A, C, and D are incorrect as they do not appear in the statutory text."
+    },
+    {
+      "question": "Under Section 54(3)(a), what type of expenditure is deductible for the period prior to the beginning of commercial production?",
+      "options": [
+        "Depletion of mineral oil in any operating well",
+        "General corporate overheads of the exploration firm",
+        "Expenditure towards infructuous or abortive exploration incurred in respect of any surrendered area",
+        "Any capital expenditure incurred on commercial refining units"
+      ],
+      "answer": 2,
+      "explanation": "Section 54(3)(a) provides that deduction prior to commercial production is allowed for expenditure towards infructuous or abortive exploration incurred in respect of any surrendered area. Other options represent expenses outside the scope of clause (a)."
+    },
+    {
+      "question": "Where a specified oil exploration business or interest therein is transferred, and transfer proceeds (A) are less than the unallowed expenditure (C), how is the difference treated under Section 54(5)?",
+      "options": [
+        "(C - A) is allowed as a deduction in the tax year of transfer",
+        "(C - A) is deemed to be a capital loss and carried forward",
+        "(C - A) is completely forfeited and no deduction is allowed",
+        "(C - A) is amortized equally over the next five succeeding tax years"
+      ],
+      "answer": 0,
+      "explanation": "According to Section 54(5)(a), where A is less than C, the amount (C - A) shall be allowed as a deduction in the tax year in which such business or interest is transferred."
+    },
+    {
+      "question": "Under Section 54(5)(b)(ii), what amount is chargeable as business profits if transfer proceeds (A) are greater than total expenditure incurred (B)?",
+      "options": [
+        "(A - B)",
+        "(A - C)",
+        "(B - A)",
+        "(B - C)"
+      ],
+      "answer": 3,
+      "explanation": "Section 54(5)(b)(ii) specifies that in any other case (i.e., where A is not less than B, meaning A >= B), only (B - C) shall be the profit chargeable under the head 'Profits and gains of business or profession'."
+    },
+    {
+      "question": "Under Section 54(7), what condition must be satisfied for the transfer provisions of sub-section (5) not to apply to an amalgamating or demerged company?",
+      "options": [
+        "The Central Government must hold at least 51% of the shares in the transferor",
+        "The amalgamated entity or resulting entity must be an Indian company",
+        "The transfer must be sanctioned by an order of the High Court or NCLT only",
+        "The transfer must occur before the commercial production commences"
+      ],
+      "answer": 1,
+      "explanation": "Section 54(7) provides that where the business or interest is transferred in a scheme of amalgamation or demerger, sub-section (5) does not apply to the amalgamating or demerged entity provided the amalgamated entity or the resulting entity is an Indian company."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "CAL",
+      "stands_for": [
+        {
+          "letter": "C",
+          "meaning": "Central Government agreement entered into with the assessee"
+        },
+        {
+          "letter": "A",
+          "meaning": "Association or participation of the Central Government or authorized person"
+        },
+        {
+          "letter": "L",
+          "meaning": "Laid before each House of Parliament"
+        }
+      ],
+      "tip": "Use 'CAL' to remember the three cumulative conditions under Section 54(2) required for an agreement to qualify as a specified oil exploration business."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "itax2025-s053",
+  "section": "53",
+  "title": "Section 53",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-14",
+  "commentary": "Section 53 sets out the rules for computing the full value of consideration when an asset other than a capital asset (typically stock-in-trade), being land, building, or both, is transferred. Under sub-section (1), if the consideration received or accrued is less than the stamp duty value, such stamp duty value is deemed to be the full value of consideration for computing profits and gains.\n\nSub-section (2) introduces a tolerance limit: if the stamp duty value does not exceed 110% of the consideration received or accrued, sub-section (1) does not apply, and the actual consideration received or accrued is taken as the full value of consideration.\n\nUnder sub-section (3), where the date of agreement fixing the consideration and the date of registration differ, the stamp duty value as on the agreement date may be adopted. However, sub-section (4) restricts this benefit exclusively to cases where the full consideration or a part thereof was received by a specified banking or online mode on or before the date of the agreement. Lastly, sub-section (5) provides that the determination of stamp duty value under sub-section (1) is governed by the provisions of section 78(2) and (3).\n\nInterpretation: This provision prevents real estate businesses from depressing stated transaction values below official circle rates, while providing administrative relief for minor market fluctuations and honoring values frozen at the agreement stage if verified by electronic banking payments.",
+  "example": {
+    "assumptions": "All figures and dates are illustrative assumptions: Stated consideration = ₹50,00,000; Stamp duty value on agreement date = ₹54,00,000; Stamp duty value on registration date = ₹60,00,000; Advance received by specified online mode on or before agreement date = ₹5,00,000; Asset is commercial land held as stock-in-trade.",
+    "scenario": "A real estate firm signs an agreement to sell commercial land (stock-in-trade) for ₹50,00,000, receiving an advance of ₹5,00,000 via a specified online mode before the agreement date. By the time of registration, the stamp duty value rises to ₹60,00,000.",
+    "walkthrough": "Step 1: The asset transferred is land other than a capital asset, making Section 53(1) applicable.\nStep 2: Since part of the consideration was received by a specified online mode on or before the agreement date, sub-section (4) is satisfied, allowing the firm to adopt the agreement date stamp duty value of ₹54,00,000 instead of the registration date value of ₹60,00,000 under sub-section (3).\nStep 3: Under sub-section (2), the tolerance ceiling is 110% of the consideration (110% of ₹50,00,000 = ₹55,00,000). The agreement date stamp duty value (₹54,00,000) does not exceed ₹55,00,000.\nStep 4: Because the stamp duty value is within the 110% limit, sub-section (1) does not apply, and the actual consideration of ₹50,00,000 is deemed to be the full value of consideration under sub-section (2).",
+    "takeaway": "Where advance consideration is received via specified banking or online modes by the agreement date, that date's stamp duty value applies, and if it stays within 110% of the actual price, the actual price is deemed the full value."
+  },
+  "mcqs": [
+    {
+      "question": "Under Section 53(1), the deeming of stamp duty value as full value of consideration applies to the transfer of which class of assets?",
+      "options": [
+        "Capital assets being plant and machinery",
+        "Capital assets being land or building or both",
+        "Assets other than capital assets, being land or building or both",
+        "Movable stock-in-trade excluding land and building"
+      ],
+      "answer": 2,
+      "explanation": "Section 53(1) specifically applies in the case of transfer of 'an asset (other than a capital asset), being land or building or both'. Transfers of capital assets or movable assets are not governed by this sub-section."
+    },
+    {
+      "question": "Under Section 53(2), sub-section (1) does not apply if the stamp duty value does not exceed what percentage of the consideration received or accrued?",
+      "options": [
+        "105%",
+        "108%",
+        "115%",
+        "110%"
+      ],
+      "answer": 3,
+      "explanation": "Section 53(2) explicitly states that sub-section (1) shall not apply if the stamp duty value does not exceed 110% of the consideration received or accrued."
+    },
+    {
+      "question": "Under Section 53(4), which condition must be met to adopt the stamp duty value on the date of agreement under sub-section (3)?",
+      "options": [
+        "The entire consideration must be received in cash on the registration date",
+        "The amount of consideration or a part thereof must be received by specified banking or online mode on or before the date of agreement",
+        "At least 50% of the consideration must be received by bearer cheque after the date of agreement",
+        "The agreement must be registered within 30 days of execution regardless of payment mode"
+      ],
+      "answer": 1,
+      "explanation": "Section 53(4) provides that sub-section (3) applies only where the amount of consideration or a part thereof has been received by specified banking or online mode on or before the date of agreement."
+    },
+    {
+      "question": "What is deemed to be the full value of consideration when the stamp duty value does not exceed 110% of the consideration received or accrued?",
+      "options": [
+        "The consideration received or accrued",
+        "The stamp duty value",
+        "110% of the stamp duty value",
+        "The fair market value as determined by a valuation officer"
+      ],
+      "answer": 0,
+      "explanation": "Section 53(2) states that when the stamp duty value does not exceed 110% of the consideration, 'the consideration received or accrued shall be deemed to be the full value of consideration'."
+    },
+    {
+      "question": "For the determination of the stamp duty value under Section 53(1), which statutory provisions apply according to sub-section (5)?",
+      "options": [
+        "Provisions of section 78(2) and (3)",
+        "Provisions of section 50C only",
+        "Provisions of section 53(2) only",
+        "Provisions of section 40 Rule 41 exclusively"
+      ],
+      "answer": 0,
+      "explanation": "Section 53(5) specifically provides that for the determination of the stamp duty value under sub-section (1), 'the provisions of section 78(2) and (3) shall apply'."
+    }
+  ],
+  "mnemonics": [],
+  "model": "gemini-3.8-flash"
+}
