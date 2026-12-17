@@ -1,0 +1,52 @@
+{
+  "id": "itax2025-s055",
+  "section": "55",
+  "title": "Section 55",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-17",
+  "commentary": "Section 55 lays down a specific computation regime for insurance businesses. It contains a non-obstante clause that overrides contrary provisions elsewhere in the Act for computing income under the heads \"Income from house property\", \"Capital gains\", and \"Income from other sources\". It also expressly overrides the general business computation provisions contained in sections 26 to 54, as well as section 390(5) and (6).\n\nUnder this section, the profits and gains of any business of insurance must be computed strictly as per the rules set out in Schedule XIV. This specialized computation regime applies comprehensively to any insurance business, including instances where the insurance activities are carried on by a mutual insurance company or by a co-operative society. Consequently, the general rules for computing business profits or assessing income under different individual heads are displaced in favor of the framework prescribed under Schedule XIV.\n\nInterpretation: The explicit coverage of mutual insurance companies and co-operative societies ensures that entities typically claiming exemptions or separate treatment under principles of mutuality are brought squarely within the computation rules of Schedule XIV for their insurance business.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions. Assessee is Apex Mutual Insurance Company, which carries on insurance business and has generated ₹50,00,000 from insurance premiums and ₹5,00,000 from rental receipts of a property held by it.",
+    "scenario": "Apex Mutual Insurance Company seeks to file its return and questions whether it must compute its rental income separately under the head 'Income from house property' and its insurance profits under sections 26 to 54.",
+    "walkthrough": "Step 1: Identify the nature of the entity and activity. The company carries on a business of insurance as a mutual insurance company, which falls squarely within the scope of section 55.\nStep 2: Apply the non-obstante override under section 55. Section 55 states that irrespective of anything to the contrary in provisions for 'Income from house property', 'Capital gains', 'Income from other sources', or sections 26 to 54, the special regime applies.\nStep 3: Direct the computation to the designated schedule. By virtue of section 55, the profits and gains of the insurance business cannot be broken into separate heads or computed under sections 26 to 54; they must be computed as per the provisions of Schedule XIV.",
+    "takeaway": "Profits and gains of an insurance business, even when run by a mutual entity, are governed exclusively by Schedule XIV rather than the ordinary head-wise computation provisions."
+  },
+  "mcqs": [
+    {
+      "question": "Under section 55, the profits and gains of any business of insurance must be computed in accordance with which Schedule?",
+      "options": [
+        "Schedule XIV",
+        "Schedule IV",
+        "Schedule VII",
+        "Schedule XI"
+      ],
+      "answer": 0,
+      "explanation": "Section 55 explicitly mandates that the profits and gains of any business of insurance shall be computed as per the provisions of Schedule XIV. The other schedules listed are incorrect."
+    },
+    {
+      "question": "Which of the following heads of income is NOT expressly overridden by the non-obstante wording of section 55?",
+      "options": [
+        "Income from house property",
+        "Capital gains",
+        "Salaries",
+        "Income from other sources"
+      ],
+      "answer": 2,
+      "explanation": "Section 55 overrides provisions for computing income under 'Income from house property', 'Capital gains', and 'Income from other sources', as well as sections 26 to 54 and section 390(5) and (6). It does not mention 'Salaries'."
+    },
+    {
+      "question": "A co-operative society operates an insurance business. How must its profits and gains from such business be computed under section 55?",
+      "options": [
+        "Under sections 26 to 54 applicable to normal commercial businesses",
+        "Under the provisions of Schedule XIV",
+        "Exempted from computation entirely due to its co-operative status",
+        "Under the head 'Income from other sources'"
+      ],
+      "answer": 1,
+      "explanation": "Section 55 specifically includes any insurance business carried on by a co-operative society or mutual insurance company and requires profits to be computed as per Schedule XIV, overriding sections 26 to 54 and other specified heads."
+    }
+  ],
+  "mnemonics": [],
+  "model": "gemini-3.8-flash"
+}
