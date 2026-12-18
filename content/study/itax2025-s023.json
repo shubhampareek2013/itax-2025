@@ -1,0 +1,89 @@
+{
+  "id": "itax2025-s023",
+  "section": "23",
+  "title": "Section 23",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-18",
+  "commentary": "Section 23 sets out the tax treatment for arrears of rent and unrealised rent recovered by an assessee. Under sub-section (1), any amount received as arrears of rent from a tenant, or any unrealised rent realised subsequently from a tenant, is deemed to be income from house property for the tax year in which such rent is actually received or realised.\n\nSub-section (2) provides that this deemed amount shall be included in the total income of the assessee under the head \"Income from house property\". This statutory inclusion applies irrespective of whether the assessee continues to be the owner of the property in that tax year.\n\nTo compute the chargeable income, sub-section (3) provides statutory relief by specifying that a sum equal to 30% of the arrears of rent or unrealised rent referred to in sub-section (1) shall be allowed as a deduction.\n\nInterpretation: The provision shifts the charge from an accrual basis to a receipt basis for past defaulted or unrealised rent. It also creates a legal fiction whereby the assessee is assessed under \"Income from house property\" even if ownership of the property was relinquished prior to the year of recovery.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions: arrears of rent received from a former tenant = Rs. 1,00,000; the assessee sold the property in an earlier tax year and is not the owner in the tax year of receipt.",
+    "scenario": "A taxpayer lets out a residential flat. The tenant falls into arrears. The taxpayer subsequently sells the property. Two years after the sale, the former tenant pays Rs. 1,00,000 clearing the outstanding arrears.",
+    "walkthrough": "Step 1: Under Section 23(1), the Rs. 1,00,000 received as arrears of rent is deemed to be income from house property in the tax year in which it is received.\nStep 2: Under Section 23(2), this sum is included in total income under the head 'Income from house property', even though the taxpayer is no longer the owner of the property in that tax year.\nStep 3: Under Section 23(3), a statutory deduction equal to 30% of the arrears is allowed (30% of Rs. 1,00,000 = Rs. 30,000).\nStep 4: The remaining sum of Rs. 70,000 is included in the taxpayer's total income under the head 'Income from house property'.",
+    "takeaway": "Arrears of rent and unrealised rent are taxable under 'Income from house property' in the year of actual receipt less a 30% deduction, regardless of whether the assessee still owns the property."
+  },
+  "mcqs": [
+    {
+      "question": "What percentage of arrears of rent or unrealised rent is allowed as a deduction under Section 23(3)?",
+      "options": [
+        "30%",
+        "20%",
+        "25%",
+        "50%"
+      ],
+      "answer": 0,
+      "explanation": "Section 23(3) expressly provides that a sum equal to 30% of the arrears of rent or the unrealised rent referred to in sub-section (1) shall be allowed as deduction."
+    },
+    {
+      "question": "In which tax year is unrealised rent realised subsequently deemed to be income from house property under Section 23(1)?",
+      "options": [
+        "In the tax year in which the tenancy agreement was entered into",
+        "In the tax year in which such rent is received or realised",
+        "In the tax year to which the rent originally pertained",
+        "In the tax year immediately following the recovery"
+      ],
+      "answer": 1,
+      "explanation": "Section 23(1) states that unrealised rent realised subsequently from a tenant shall be deemed to be income from house property in respect of the tax year in which such rent is received or realised."
+    },
+    {
+      "question": "Under Section 23(2), how does the cessation of property ownership affect the inclusion of deemed rent in total income?",
+      "options": [
+        "It is exempt from income tax if ownership ceased prior to receipt",
+        "It is taxable only if the assessee remained owner for part of the year",
+        "It is included whether the assessee is the owner of the property or not in that tax year",
+        "It is classified under business income if the property is no longer owned"
+      ],
+      "answer": 2,
+      "explanation": "Section 23(2) mandates that the deemed income shall be included under the head 'Income from house property', whether the assessee is the owner of the property or not in that tax year."
+    },
+    {
+      "question": "Under which head of income is the amount deemed under Section 23(1) required to be included pursuant to Section 23(2)?",
+      "options": [
+        "Income from other sources",
+        "Profits and gains of business or profession",
+        "Capital gains",
+        "Income from house property"
+      ],
+      "answer": 3,
+      "explanation": "Section 23(2) specifies that the deemed amount shall be included in the total income of the assessee under the head 'Income from house property'."
+    },
+    {
+      "question": "Which items are deemed to be income from house property upon recovery under Section 23(1)?",
+      "options": [
+        "Only disputed rent deposited in an escrow account",
+        "Arrears of rent received by an assessee from a tenant, or unrealised rent realised subsequently",
+        "Only security deposits forfeited upon eviction of a tenant",
+        "Advance rent received for upcoming tax years"
+      ],
+      "answer": 1,
+      "explanation": "Section 23(1) covers 'the amount of arrears of rent received by an assessee from a tenant, or the unrealised rent realised subsequently from a tenant'."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "AU",
+      "stands_for": [
+        {
+          "letter": "A",
+          "meaning": "Arrears of rent received"
+        },
+        {
+          "letter": "U",
+          "meaning": "Unrealised rent realised subsequently"
+        }
+      ],
+      "tip": "Recall 'AU' for the two types of rent receipts brought to tax under Section 23(1) in the sequence of the statutory text."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}

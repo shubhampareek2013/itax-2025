@@ -1,0 +1,93 @@
+{
+  "id": "itax2025-s057",
+  "section": "57",
+  "title": "“Capital gains” or “Income from other sources”, or in section 390(5) and (6), or",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-18",
+  "commentary": "Section 57 sets out mandatory accounting methods for determining the profits and gains arising from construction contracts and contracts for providing services. Under sub-section (1), the default mechanism for both construction and service contracts is the percentage of completion method (POCM), applied in accordance with the income computation and disclosure standards notified under section 276(2).\n\nSub-section (2) provides two specific alternatives for service contracts. First, if the duration of the service contract is not more than ninety days, the profits and gains are determined using the project completion method. Second, if the contract involves an indeterminate number of acts over a specified period of time, the straight line method must be used.\n\nSub-section (3) prescribes two universal revenue and cost rules across all three methods (percentage of completion method, project completion method, and straight line method). Under clause (a), contract revenue must include retention money. Under clause (b), contract costs cannot be reduced by any incidental income in the nature of interest, dividends, or capital gains.\n\nInterpretation: For service contracts, the ninety-day threshold strictly dictates whether project completion is permissible; service contracts exceeding ninety days must follow POCM unless they involve an indeterminate number of acts over a specified period.",
+  "example": {
+    "assumptions": "All figures and periods are illustrative assumptions: Contractor A enters into a service contract for a duration of 75 days. Total agreed contract revenue is ₹12,00,000 (which includes ₹2,00,000 held back as retention money). Total contract costs incurred are ₹7,00,000. Contractor A also earns ₹30,000 as incidental interest on contract advances.",
+    "scenario": "Contractor A needs to determine the profit from the service contract for tax purposes under Section 57.",
+    "walkthrough": "Step 1: Determine the accounting method. Since this is a contract for providing services with a duration of 75 days (which is not more than ninety days), sub-section (2)(a) mandates the use of the project completion method instead of the default percentage of completion method under sub-section (1).\nStep 2: Determine contract revenue. Under sub-section (3)(a), contract revenue must include retention money. Therefore, contract revenue is the full ₹12,00,000.\nStep 3: Determine contract costs. Under sub-section (3)(b), contract costs cannot be reduced by incidental income in the nature of interest, dividends, or capital gains. Thus, the ₹30,000 interest income cannot offset the ₹7,00,000 costs, keeping deductible contract costs at ₹7,00,000.\nStep 4: Compute profits. Total profits from the contract equal ₹12,00,000 minus ₹7,00,000, resulting in ₹5,00,000.",
+    "takeaway": "Service contracts lasting 90 days or less use the project completion method, must count retention money as revenue, and cannot offset contract costs with incidental interest income."
+  },
+  "mcqs": [
+    {
+      "question": "What is the primary default method specified under Section 57(1) for computing profits from a construction contract?",
+      "options": [
+        "Percentage of completion method",
+        "Project completion method",
+        "Straight line method",
+        "Cash realization method"
+      ],
+      "answer": 0,
+      "explanation": "Section 57(1) states that profits and gains arising from a construction contract or a contract for providing services shall be determined on the basis of the percentage of completion method. Options B and C are specific exceptions or alternatives under sub-section (2), and Option D is not mentioned."
+    },
+    {
+      "question": "Under Section 57(2)(a), a contract for providing services may be assessed on the basis of the project completion method if its duration is:",
+      "options": [
+        "Not more than thirty days",
+        "Not more than sixty days",
+        "Not more than ninety days",
+        "Not more than one hundred and eighty days"
+      ],
+      "answer": 2,
+      "explanation": "Section 57(2)(a) explicitly provides that the project completion method applies if the duration of the service contract is not more than ninety days. The other timeframes do not appear in the text."
+    },
+    {
+      "question": "When is a contract for providing services required to be computed using the straight line method under Section 57(2)(b)?",
+      "options": [
+        "When the contract duration exceeds ninety days but is under one year",
+        "When the contract involves an indeterminate number of acts over a specified period of time",
+        "When the total revenue cannot be reliably measured",
+        "When retention money exceeds twenty percent of total costs"
+      ],
+      "answer": 1,
+      "explanation": "Section 57(2)(b) specifies that the straight line method applies if the service contract involves an indeterminate number of acts over a specified period of time. Options A, C, and D are not statutory conditions under this section."
+    },
+    {
+      "question": "According to Section 57(3)(a), how is retention money handled for the purposes of computing revenue under Section 57?",
+      "options": [
+        "It is excluded from contract revenue until actual receipt",
+        "It is deducted from allowable contract costs",
+        "It is deferred until the completion of all contractual warranty periods",
+        "It shall be included in contract revenue"
+      ],
+      "answer": 3,
+      "explanation": "Section 57(3)(a) mandates that contract revenue shall include retention money. Options A, B, and C contradict the explicit statutory text."
+    },
+    {
+      "question": "Under Section 57(3)(b), contract costs shall not be reduced by incidental income in the nature of:",
+      "options": [
+        "Bad debt recoveries and rent",
+        "Interest, dividends or capital gains",
+        "Agricultural income and insurance claims",
+        "Government grants and duty drawbacks"
+      ],
+      "answer": 1,
+      "explanation": "Section 57(3)(b) states that contract costs shall not be reduced by any incidental income in the nature of interest, dividends or capital gains. The other types of income are not listed in this provision."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "IDC",
+      "stands_for": [
+        {
+          "letter": "I",
+          "meaning": "Interest"
+        },
+        {
+          "letter": "D",
+          "meaning": "Dividends"
+        },
+        {
+          "letter": "C",
+          "meaning": "Capital gains"
+        }
+      ],
+      "tip": "Use 'IDC' to recall the three types of incidental income under Section 57(3)(b) that cannot reduce contract costs."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}
