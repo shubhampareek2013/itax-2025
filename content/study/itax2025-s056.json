@@ -1,0 +1,89 @@
+{
+  "id": "itax2025-s056",
+  "section": "56",
+  "title": "“Capital gains” or “Income from other sources”, or in section 390(5) and (6), or",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-19",
+  "commentary": "Section 56 provides a specific recognition rule for interest income arising from bad or doubtful debts held by specified financial institutions, overriding any contrary provisions in the Act. Under sub-section (1), such interest is chargeable to tax under the head “Profits and gains of business or profession” in the tax year in which it is either credited to the profit and loss account or actually received, whichever occurs earlier.\n\nSub-section (2) specifies the entities and debts covered by this rule. A “specified financial institution” comprises public financial institutions, scheduled banks, State Financial Corporations, State Industrial Investment Corporations, and notified classes of non-banking financial companies. It also covers co-operative banks, but specifically excludes primary agricultural credit societies and primary co-operative agricultural and rural development banks. For this section, “bad or doubtful debts” are defined as categories prescribed having regard to the guidelines issued by the Reserve Bank of India.\n\nInterpretation: The non-obstante clause ensures that standard mercantile accounting rules are displaced for sticky loans, preventing financial institutions from being taxed on accrued interest that has not been received or accounted for in their profit and loss statement.",
+  "example": {
+    "assumptions": "All figures and entities are illustrative assumptions. Apex Bank is a scheduled bank. In Tax Year 1, interest of INR 10,00,000 accrues on an advance categorized as a doubtful debt under the prescribed Reserve Bank of India guidelines. Apex Bank does not credit this interest to its profit and loss account and receives no payment in Tax Year 1. In Tax Year 2, Apex Bank receives INR 4,00,000 of this interest in cash and credits INR 6,00,000 to its profit and loss account.",
+    "scenario": "A scheduled bank manages interest income on categorized doubtful debts across multiple years and needs to determine when the interest becomes taxable under Section 56.",
+    "walkthrough": "Under Section 56(2)(a)(ii), Apex Bank qualifies as a specified financial institution. Under Section 56(2)(b), the advance is a doubtful debt as per prescribed guidelines. In Tax Year 1, neither condition of Section 56(1) is met (neither credited to profit and loss nor actually received), so no interest is taxable. In Tax Year 2, under Section 56(1), the interest is taxable to the extent it is credited to the profit and loss account or actually received, whichever is earlier. Therefore, the INR 4,00,000 actually received and the INR 6,00,000 credited to profit and loss are brought to tax under 'Profits and gains of business or profession' in Tax Year 2.",
+    "takeaway": "Interest on doubtful debts of specified financial institutions is taxed only in the year it is credited to the profit and loss account or actually received, whichever is earlier."
+  },
+  "mcqs": [
+    {
+      "question": "Under Section 56(1), interest income on bad or doubtful debts of a specified financial institution is chargeable under which head of income and at what point in time?",
+      "options": [
+        "Under 'Income from other sources' in the tax year it legally accrues",
+        "Under 'Profits and gains of business or profession' in the tax year in which it is credited to the profit and loss account or actually received, whichever is earlier",
+        "Under 'Profits and gains of business or profession' exclusively in the year of actual receipt",
+        "Under 'Capital gains' in the tax year in which it is credited to the profit and loss account"
+      ],
+      "answer": 1,
+      "explanation": "Section 56(1) expressly states that such interest is chargeable under 'Profits and gains of business or profession' in the tax year in which it is credited to the profit and loss account or actually received, whichever is earlier. Accrual does not trigger taxation, and the income is not classified under other sources or capital gains."
+    },
+    {
+      "question": "Which of the following entities is excluded from the definition of a 'co-operative bank' under Section 56(2)(a)(iii)?",
+      "options": [
+        "A primary agricultural credit society",
+        "An urban co-operative bank",
+        "A multi-state scheduled co-operative bank",
+        "A state apex co-operative bank"
+      ],
+      "answer": 0,
+      "explanation": "Section 56(2)(a)(iii)(A) specifically excludes a primary agricultural credit society (along with a primary co-operative agricultural and rural development bank) from the definition of a co-operative bank under specified financial institutions. Other co-operative banks are not excluded by the text."
+    },
+    {
+      "question": "Under Section 56(2)(a)(vi), a non-banking financial company qualifies as a specified financial institution if:",
+      "options": [
+        "Its paid-up share capital exceeds the prescribed statutory limit",
+        "It is registered as a systemically important deposit-taking entity",
+        "It holds bad or doubtful debts exceeding fifty percent of its loan book",
+        "It belongs to such class of non-banking financial companies as may be notified by the Central Government"
+      ],
+      "answer": 3,
+      "explanation": "Section 56(2)(a)(vi) defines specified financial institutions to include 'any such class of non-banking financial companies, as may be notified by the Central Government'. None of the other listed criteria appear in the text."
+    },
+    {
+      "question": "As per Section 56(2)(b), the prescribed categories of bad or doubtful debts must have regard to guidelines issued by which authority?",
+      "options": [
+        "The Central Board of Direct Taxes",
+        "The Ministry of Finance",
+        "The Reserve Bank of India",
+        "The Comptroller and Auditor General of India"
+      ],
+      "answer": 2,
+      "explanation": "Section 56(2)(b) specifies that 'bad or doubtful debts' are categories prescribed having regard to the guidelines issued in relation to such debts by the Reserve Bank of India."
+    },
+    {
+      "question": "A public financial institution accrued interest on a doubtful debt in Year 1. It credited the amount to its profit and loss account in Year 2, and actually received the cash in Year 3. In which tax year is the interest taxable under Section 56(1)?",
+      "options": [
+        "Year 1, when the interest legally accrued",
+        "Year 2, when the interest was credited to the profit and loss account",
+        "Year 3, when the interest was actually received in cash",
+        "Equally apportioned between Year 2 and Year 3"
+      ],
+      "answer": 1,
+      "explanation": "Under Section 56(1), the interest is taxable in the year it is credited to the profit and loss account or actually received, whichever is earlier. Since the credit to the profit and loss account in Year 2 occurred before the receipt in Year 3, it becomes chargeable in Year 2."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "CA",
+      "stands_for": [
+        {
+          "letter": "C",
+          "meaning": "Credited to the profit and loss account"
+        },
+        {
+          "letter": "A",
+          "meaning": "Actually received"
+        }
+      ],
+      "tip": "Use CA to recall the two events under Section 56(1), where the earlier event triggers taxability."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}

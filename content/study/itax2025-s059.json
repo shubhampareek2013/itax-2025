@@ -1,0 +1,97 @@
+{
+  "id": "itax2025-s059",
+  "section": "59",
+  "title": "“unladen weight” shall have the same meaning as respectively assigned to them",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-19",
+  "commentary": "Section 59 provides the computation rules for income in the nature of royalties or fees for technical services (FTS) received by a specified assessee—defined in sub-section (5) as a non-resident (not being a company) or a foreign company.\n\nUnder sub-section (1), such income is assessed under the head “Profits and gains of business or profession” if four cumulative conditions are satisfied: the income is received from the Government or an Indian concern; it is in pursuance of an agreement with them; the assessee operates in India through a permanent establishment (PE) or fixed place of profession; and the underlying right, property, or contract is effectively connected with that PE or fixed place.\n\nSub-section (2) restricts deductions by disallowing any expenditure or allowance not wholly and exclusively incurred for the Indian PE or fixed place, as well as non-reimbursement payments made by the PE to its head office or other offices. Sub-section (3) excludes the application of section 61 relating to section 61(2) (Table: Sl. No. 5). Sub-section (4) mandates the maintenance of accounts under section 62 and an audit report by an accountant on or before the date specified in section 63.\n\nInterpretation: This provision treats effectively connected royalties and technical fees as active business profits of the Indian establishment on a net basis, while preventing profit shifting via intra-entity head office allocations.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions. Foreign Company F Ltd (a specified assessee) has a permanent establishment (PE) in India. F Ltd receives ₹60,00,000 as fees for technical services from an Indian concern under a valid agreement. The contract is effectively connected to the Indian PE. Expenses wholly and exclusively incurred for the PE in India equal ₹20,00,000. The PE pays ₹10,00,000 to its head office as general management charges and ₹3,00,000 as reimbursement of actual expenses incurred by the head office.",
+    "scenario": "F Ltd needs to compute its taxable business income in India in respect of the technical fees earned through its Indian permanent establishment for the tax year.",
+    "walkthrough": "Step 1: Under sub-section (1), because the income is received from an Indian concern under an agreement and is effectively connected with F Ltd's Indian PE, it is computed under the head 'Profits and gains of business or profession'. Step 2: Under sub-section (2)(a), the ₹20,00,000 expenditure wholly and exclusively incurred for the PE's business is deductible. Step 3: Under sub-section (2)(b), the ₹10,00,000 management charges paid to the head office are disallowed, whereas the ₹3,00,000 paid as reimbursement of actual expenses is allowed. Step 4: Net taxable profit under this section is ₹37,00,000 (₹60,00,000 - ₹20,00,000 - ₹3,00,000). Step 5: Under sub-section (4), F Ltd must maintain books under section 62 and furnish an audit report by an accountant on or before the date specified in section 63.",
+    "takeaway": "Royalties and FTS connected to an Indian permanent establishment are taxed on a net business profit basis, strictly disallowing payments to head offices that are not reimbursements of actual expenses."
+  },
+  "mcqs": [
+    {
+      "question": "Which of the following entities qualifies as a 'specified assessee' under Section 59(5)?",
+      "options": [
+        "Only a non-resident individual performing personal services",
+        "Any resident corporate entity having cross-border technical contracts",
+        "A non-resident (not being a company) or a foreign company",
+        "Any foreign company whose Indian turnover exceeds a statutory threshold"
+      ],
+      "answer": 2,
+      "explanation": "Section 59(5) expressly defines 'specified assessee' as a non-resident (not being a company) or a foreign company. Options A and D introduce restrictions not found in the text, and Option B incorrectly refers to resident companies."
+    },
+    {
+      "question": "Under Section 59(1), which condition must be met for royalty or fees for technical services to be computed under 'Profits and gains of business or profession'?",
+      "options": [
+        "The right, property or contract in respect of which the income is paid is effectively connected with a permanent establishment or fixed place of profession in India",
+        "The income must be received from a non-resident entity outside India",
+        "The assessee must not maintain any physical or fixed place of business within India",
+        "The agreement must be approved by the Reserve Bank of India prior to execution"
+      ],
+      "answer": 0,
+      "explanation": "Section 59(1)(d) specifically requires that the right, property, or contract giving rise to the royalties or technical fees must be effectively connected with the permanent establishment or fixed place of profession in India. Options B and C contradict clauses (a) and (c), and Option D adds an extralegal approval condition."
+    },
+    {
+      "question": "Under Section 59(2)(b), which amount paid by a permanent establishment to its head office is NOT disallowed as a deduction?",
+      "options": [
+        "Management and administrative service fees",
+        "Royalty payments for trademark usage",
+        "Executive commission allocations",
+        "Reimbursement of actual expenses"
+      ],
+      "answer": 3,
+      "explanation": "Section 59(2)(b) disallows amounts paid by the PE to its head office or other offices 'otherwise than towards reimbursement of actual expenses'. Hence, actual expense reimbursements are spared from disallowance. Options A, B, and C are non-reimbursement payments and are disallowed."
+    },
+    {
+      "question": "What statutory audit requirement is prescribed for a specified assessee under Section 59(4)?",
+      "options": [
+        "Accounts must be audited by an internal auditor within 30 days of the end of the tax year",
+        "Accounts must be audited on or before the specified date in section 63 by an accountant, and an audit report furnished in the prescribed form",
+        "An audit must be conducted by the Comptroller and Auditor General of India",
+        "Audit is optional if the specified assessee maintains books in its home jurisdiction"
+      ],
+      "answer": 1,
+      "explanation": "Section 59(4) states that the assessee must get accounts audited on or before the specified date referred to in section 63 by an accountant and furnish an audit report in the prescribed form. Options A, C, and D are contrary to the express terms of sub-section (4)."
+    },
+    {
+      "question": "According to Section 59(2)(a), what type of expenditure is denied deduction against income computed under sub-section (1)?",
+      "options": [
+        "Any expenditure incurred in a foreign currency",
+        "Any expenditure incurred wholly and exclusively for the Indian permanent establishment",
+        "Any expenditure or allowance which is not wholly and exclusively incurred for the business of such permanent establishment or fixed place of profession in India",
+        "Audit fees paid to an accountant under sub-section (4)"
+      ],
+      "answer": 2,
+      "explanation": "Section 59(2)(a) prohibits deduction for any expenditure or allowance that is not wholly and exclusively incurred for the business of the permanent establishment or fixed place of profession situated in India. Options B and D are deductible if wholly and exclusively incurred, and Option C correctly states the statutory disallowance."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "IACR",
+      "stands_for": [
+        {
+          "letter": "I",
+          "meaning": "Income received from the Government or an Indian concern"
+        },
+        {
+          "letter": "A",
+          "meaning": "Agreement in pursuance of which the income is received"
+        },
+        {
+          "letter": "C",
+          "meaning": "Carries on business or profession through a permanent establishment or fixed place in India"
+        },
+        {
+          "letter": "R",
+          "meaning": "Right, property or contract is effectively connected with such establishment"
+        }
+      ],
+      "tip": "Recall IACR for the four conditions under Section 59(1) that bring royalty and FTS under business profits."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}

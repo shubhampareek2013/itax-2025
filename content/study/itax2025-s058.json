@@ -1,0 +1,93 @@
+{
+  "id": "itax2025-s058",
+  "section": "58",
+  "title": "“Capital gains” or “Income from other sources”, or in section 390(5) and (6), or",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-19",
+  "commentary": "Section 58 provides a presumptive taxation mechanism for specified businesses, goods carriage operators, and specified professionals, overriding the general business deductions under sections 26 to 54. Under sub-section (2), eligible resident businesses with total turnover up to two crore rupees (or three crore rupees if cash receipts do not exceed 5% of turnover) deem their profits at 6% of turnover received via specified banking or online modes and 8% of other turnover, or actual profits if higher.\n\nFor taxpayers engaged in plying, hiring, or leasing goods carriages who own not more than ten vehicles at any time during the tax year, presumptive income is ₹1,000 per ton per month (or part) for heavy goods vehicles (gross vehicle weight exceeding 12,000 kg), and ₹7,500 per month (or part) for other goods carriages. For specified professionals with gross receipts up to fifty lakh rupees (or seventy-five lakh rupees if cash receipts do not exceed 5%), presumptive income is deemed at 50% of gross receipts or actual earnings if higher.\n\nAssessees declaring profits lower than presumptive rates whose income exceeds the basic exemption limit must maintain books under section 62 and undergo audit under section 63.\n\nInterpretation: The section provides relief from detailed expense accounting by substituting actual deductions with standardized statutory profit percentages, giving preferential lower rates to digital and banking receipts.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions: Assessee is a resident individual carrying on eligible retail trading; total turnover for the tax year is ₹1,50,00,000; amount received through specified banking mode during the tax year is ₹1,20,00,000; amount received in cash is ₹30,00,000.",
+    "scenario": "A resident individual engaged in retail business opts for presumptive taxation under Section 58 for the tax year. His turnover is within the eligible threshold, and he has not claimed actual expense deductions.",
+    "walkthrough": "Step 1: Verify eligibility under sub-section (2) Table Sl. No. 1 and sub-section (11)(a). The turnover of ₹1,50,00,000 does not exceed the two crore rupee limit.\nStep 2: Under sub-section (2) Table Sl. No. 1 Column E(A)(i), compute deemed profit on banking receipts at 6%: 6% of ₹1,20,00,000 = ₹7,20,000.\nStep 3: Under sub-section (2) Table Sl. No. 1 Column E(A)(ii), compute deemed profit on remaining turnover (cash) at 8%: 8% of ₹30,00,000 = ₹2,40,000.\nStep 4: Aggregate the two amounts under Column E: ₹7,20,000 + ₹2,40,000 = ₹9,60,000. Under sub-section (4), no separate deductions under sections 26 to 54 are allowed against this deemed income.",
+    "takeaway": "Presumptive profit for eligible business is computed by applying 6% to turnover received via specified banking/online modes and 8% to other receipts."
+  },
+  "mcqs": [
+    {
+      "question": "Under Section 58(2) Table Sl. No. 1, what is the maximum turnover threshold for an eligible business if cash receipts do not exceed 5% of total turnover?",
+      "options": [
+        "Two crore rupees",
+        "Three crore rupees",
+        "Four crore rupees",
+        "Seventy-five lakh rupees"
+      ],
+      "answer": 1,
+      "explanation": "According to Section 58(2) Table Sl. No. 1 Column D(b), the threshold is three crore rupees where the amount or aggregate of amounts received in cash does not exceed 5% of the total turnover or gross receipts. Two crore rupees applies if cash receipts exceed 5%, and seventy-five lakh rupees applies to professions."
+    },
+    {
+      "question": "Under Section 58(2) Table Sl. No. 2, how is the presumptive income calculated for a heavy goods vehicle?",
+      "options": [
+        "₹1,000 per ton of gross vehicle weight or unladen weight for every month or part of a month owned",
+        "₹7,500 for each goods carriage for every month or part of a month owned",
+        "₹1,500 per ton of gross vehicle weight for every month or part of a month owned",
+        "₹10,000 for each goods carriage for every month or part of a month owned"
+      ],
+      "answer": 0,
+      "explanation": "Section 58(2) Table Sl. No. 2 Column E(A)(i) specifies that income for a heavy goods vehicle is calculated at the rate of ₹1,000 per ton of gross vehicle weight or unladen weight, as the case may be, for every month or part of a month during which the vehicle is owned. Option B applies to vehicles other than heavy goods vehicles."
+    },
+    {
+      "question": "Which of the following taxpayers is disqualified from being an 'eligible assessee' under Section 58(11)(a)?",
+      "options": [
+        "A resident Hindu undivided family carrying on wholesale trade",
+        "A resident partnership firm (other than an LLP) carrying on manufacturing",
+        "A resident individual carrying on a retail trading business",
+        "A resident individual earning income in the nature of commission or brokerage"
+      ],
+      "answer": 3,
+      "explanation": "Under Section 58(11)(a)(iv), a person who earns any income in the nature of commission or brokerage is specifically excluded from being an eligible assessee. Resident HUFs, individuals, and non-LLP firms carrying on ordinary business qualify under Section 58(11)(a)."
+    },
+    {
+      "question": "Under Section 58(7), if an eligible assessee who declared profit under Table Sl. No. 1 declares profit in contravention of sub-section (1) in one of the five succeeding tax years, for how many subsequent tax years is he barred from claiming Section 58 benefits?",
+      "options": [
+        "Three tax years",
+        "Four tax years",
+        "Five tax years",
+        "Ten tax years"
+      ],
+      "answer": 2,
+      "explanation": "Section 58(7) explicitly states that the assessee shall not be eligible to claim the benefit of the provisions of Section 58 for five tax years subsequent to the tax year in which the profit has not been declared as per presumptive provisions."
+    },
+    {
+      "question": "Pursuant to Section 58(9), how is an amount received by a cheque drawn on a bank which is not an account payee cheque treated for Table Sl. Nos. 1 and 3?",
+      "options": [
+        "It is treated as turnover received by specified banking or online mode",
+        "It is deemed to be receipt in cash",
+        "It is completely excluded from total gross receipts",
+        "It is treated as an unexplained credit"
+      ],
+      "answer": 1,
+      "explanation": "Section 58(9) provides that for the purposes of Table Sl. Nos. 1 and 3, the receipt of an amount by a cheque drawn on a bank or bank draft which is not account payee shall be deemed to be the receipt in cash."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "IHF",
+      "stands_for": [
+        {
+          "letter": "I",
+          "meaning": "Individual"
+        },
+        {
+          "letter": "H",
+          "meaning": "Hindu undivided family"
+        },
+        {
+          "letter": "F",
+          "meaning": "Firm other than a limited liability partnership"
+        }
+      ],
+      "tip": "Remember 'IHF' for the three resident entities that can qualify as an 'eligible assessee' under Section 58(11)(a)."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}

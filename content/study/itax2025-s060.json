@@ -1,0 +1,97 @@
+{
+  "id": "itax2025-s060",
+  "section": "60",
+  "title": "“Profits and gains of business or profession” under this Act, if the following",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-19",
+  "commentary": "Section 60 governs the deduction of head office expenditure for non-resident assessees computing income under \"Profits and gains of business or profession\". Overriding sections 26 to 54, it provides that head office expenditure incurred outside India and attributable to the assessee's business or profession in India is deductible, subject to a statutory cap.\n\nUnder sub-section (2), this deduction is strictly limited to an upper monetary limit of 5% of the assessee's adjusted total income. If the adjusted total income for the relevant year is a loss, the deduction cannot exceed 5% of the assessee's average adjusted total income. Average adjusted total income is determined by taking the arithmetic mean of the adjusted total income across the one, two, or three immediately preceding tax years in which the assessee was assessable.\n\nAdjusted total income is computed before factoring in the Section 60 deduction itself, allowances under section 33(11), deductions under section 32(i)(A), carried forward losses under sections 111(1), 112(1), 113(2), or 115(2), and deductions under Chapter VIII. Head office expenses specifically cover executive and general administration costs incurred outside India, such as office rent, staff salaries, travel, and prescribed administrative costs.\n\nInterpretation: The section serves as a quantitative ceiling rather than an independent charging provision, ensuring foreign administrative costs allocated to Indian operations cannot exceed 5% of base earnings.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions: Non-resident Assessee X incurs ₹20,00,000 of qualifying head office expenditure attributable to its Indian branch. Assessee X's total income computed under the Act before Section 60, Section 33(11), Section 32(i)(A), specified brought-forward losses, and Chapter VIII deductions is ₹1,00,00,000.",
+    "scenario": "A foreign enterprise operating a branch in India seeks to claim ₹20,00,000 as executive and administrative head office expenses incurred in its overseas headquarters against its Indian business profits.",
+    "walkthrough": "Step 1: Identify eligibility under sub-section (1), confirming that Assessee X is a non-resident incurring head office expenses attributable to its business in India.\nStep 2: Determine adjusted total income under sub-section (3)(a), which is ₹1,00,00,000.\nStep 3: Apply the limitation in sub-section (2)(b) for non-loss cases. The ceiling is 5% of adjusted total income: 5% of ₹1,00,00,000 = ₹5,00,000.\nStep 4: Restrict the allowable deduction to ₹5,00,000, even though actual expenditure incurred was ₹20,00,000.",
+    "takeaway": "Qualifying head office expenditure claimed by a non-resident is capped at 5% of the adjusted total income (or average adjusted total income if in a loss position)."
+  },
+  "mcqs": [
+    {
+      "question": "What is the upper monetary limit for head office expenditure under Section 60(2)(b) when the adjusted total income is not a loss?",
+      "options": [
+        "10% of the adjusted total income",
+        "5% of the adjusted total income",
+        "5% of the average adjusted total income",
+        "Actual expenditure without any monetary ceiling"
+      ],
+      "answer": 1,
+      "explanation": "Section 60(2)(b) specifies that in any case where adjusted total income is not a loss, the deduction is restricted to an upper monetary limit of 5% of the adjusted total income of the assessee."
+    },
+    {
+      "question": "If an assessee was assessable for only two of the three tax years immediately preceding the relevant tax year, how is the 'average adjusted total income' determined?",
+      "options": [
+        "The arithmetic mean of his adjusted total income over those two tax years",
+        "The adjusted total income of the immediately preceding tax year divided by three",
+        "The adjusted total income of the higher of the two tax years",
+        "The arithmetic mean of all three preceding years treating the missing year as zero"
+      ],
+      "answer": 0,
+      "explanation": "According to Section 60(3)(b)(ii), if the assessee is assessable only for two of the said three tax years, average adjusted total income means the arithmetic mean of his adjusted total income over those two tax years."
+    },
+    {
+      "question": "Section 60(1) operates irrespective of anything to the contrary contained in which of the following sections?",
+      "options": [
+        "Sections 14 to 25",
+        "Sections 61 to 90",
+        "Sections 26 to 54",
+        "Sections 111 to 115"
+      ],
+      "answer": 2,
+      "explanation": "Section 60(1) explicitly opens with: 'Irrespective of anything to the contrary contained in sections 26 to 54...'."
+    },
+    {
+      "question": "Under Section 60(3)(c), head office expenditure refers to executive and general administration expenditure incurred by the assessee:",
+      "options": [
+        "Within India only",
+        "Either inside or outside India",
+        "By any subsidiary company in India",
+        "Outside India"
+      ],
+      "answer": 3,
+      "explanation": "Section 60(3)(c) defines head office expenditure as 'executive and general administration expenditure incurred by the assessee outside India'."
+    },
+    {
+      "question": "When computing 'adjusted total income' under Section 60(3)(a), which of the following is NOT excluded or added back?",
+      "options": [
+        "Current year depreciation under section 32(1)",
+        "The allowance referred to in section 60",
+        "The allowance referred to in section 33(11)",
+        "Deductions under Chapter VIII"
+      ],
+      "answer": 0,
+      "explanation": "Section 60(3)(a) requires total income to be computed without giving effect to Section 60, Section 33(11), Section 32(i)(A), specified brought-forward losses under sections 111(1), 112(1), 113(2), 115(2), or Chapter VIII deductions. Current year depreciation under section 32(1) is not listed as an exclusion."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "RSTO",
+      "stands_for": [
+        {
+          "letter": "R",
+          "meaning": "Rent, rates, taxes, repairs or insurance of premises outside India"
+        },
+        {
+          "letter": "S",
+          "meaning": "Salary, wages, fees, bonuses, or perquisites to overseas personnel"
+        },
+        {
+          "letter": "T",
+          "meaning": "Travelling by employees or personnel managing outside offices"
+        },
+        {
+          "letter": "O",
+          "meaning": "Other matters connected with executive and general administration as prescribed"
+        }
+      ],
+      "tip": "Use RSTO to recall the four items included under executive and general administration expenditure in Section 60(3)(c)."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}

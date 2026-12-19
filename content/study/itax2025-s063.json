@@ -1,0 +1,93 @@
+{
+  "id": "itax2025-s063",
+  "section": "63",
+  "title": "Section 63",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-19",
+  "commentary": "Section 63 mandates an audit of accounts by an accountant for persons carrying on a business or profession who meet specified threshold conditions. For business, an audit is obligatory if total sales, turnover, or gross receipts exceed one crore rupees in any tax year. However, if aggregate cash receipts and aggregate cash payments each do not exceed 5% of their respective totals, the business audit threshold is elevated to ten crore rupees. For persons pursuing a profession, the requirement is triggered if gross receipts exceed fifty lakh rupees. Furthermore, an audit is required if a person covered under presumptive provisions of section 58(2) or 61(2) claims profits lower than the deemed profits; conversely, reporting profits in accordance with those sections exempts the person from audit. The prescribed audit report must be submitted by the \"specified date,\" defined as the date one month prior to the return filing due date under section 263(1). Persons audited under another law satisfy Section 63 by completing that audit before the specified date and furnishing the report with an accountant's report.\n\nInterpretation: The 5% cash restriction applies strictly to total receipts and payments, and non-account payee cheques or drafts are statutorily treated as cash, requiring strict reliance on account payee instruments to access the ten-crore limit.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions. Tax year 2026-27. Mr. X runs a wholesale business with a turnover of 6 crore rupees. Total receipts are 6.2 crore rupees (including 15 lakh rupees in cash). Total payments are 5 crore rupees (including 10 lakh rupees in cash).",
+    "scenario": "Mr. X wants to determine whether he is required to get his accounts audited under Section 63 for the tax year.",
+    "walkthrough": "Under Section 63(1) Table Sl. No. 1(a), the default turnover threshold for business audit is one crore rupees. Under Section 63(1) Table Sl. No. 1(b), the threshold increases to ten crore rupees if cash receipts and cash payments each do not exceed 5% of their respective totals. Mr. X's cash receipts (15 lakh / 6.2 crore = 2.42%) and cash payments (10 lakh / 5 crore = 2%) are both within the 5% limit. Therefore, his audit threshold is ten crore rupees. Since his turnover of 6 crore rupees does not exceed ten crore rupees, he is not required to get his accounts audited.",
+    "takeaway": "When both cash receipts and cash payments do not exceed 5% of total receipts and payments, the business turnover threshold for audit rises from one crore to ten crore rupees."
+  },
+  "mcqs": [
+    {
+      "question": "What is the gross receipts threshold in a tax year for a person carrying on a profession to require a tax audit under Section 63?",
+      "options": [
+        "Fifty lakh rupees",
+        "One crore rupees",
+        "Two crore rupees",
+        "Ten crore rupees"
+      ],
+      "answer": 0,
+      "explanation": "According to Section 63(1), Table Sl. No. 1(c), a person carrying on a profession must get accounts audited if gross receipts exceed fifty lakh rupees in any tax year. The other amounts apply to businesses or are not mentioned in this section."
+    },
+    {
+      "question": "Under Section 63(5)(a), what is the definition of 'specified date'?",
+      "options": [
+        "The due date for furnishing the return of income under section 263(1)",
+        "Thirty days from the end of the relevant tax year",
+        "The date one month prior to the due date for furnishing the return of income under section 263(1)",
+        "The last day of the tax year"
+      ],
+      "answer": 2,
+      "explanation": "Section 63(5)(a) explicitly defines 'specified date' as the date one month prior to the due date for furnishing the return of income under section 263(1)."
+    },
+    {
+      "question": "Under Section 63(5)(b), which of the following is deemed to be a payment or receipt in cash?",
+      "options": [
+        "A crossed account payee cheque",
+        "An electronic fund transfer",
+        "An account payee bank draft",
+        "A cheque drawn on a bank which is not account payee"
+      ],
+      "answer": 3,
+      "explanation": "Section 63(5)(b) states that payment or receipt by a cheque drawn on a bank or bank draft which is not account payee shall be deemed to be payment or receipt in cash."
+    },
+    {
+      "question": "The business turnover threshold for audit increases from one crore rupees to ten crore rupees if cash receipts and payments do not exceed what percentage of their respective aggregates?",
+      "options": [
+        "2%",
+        "5%",
+        "10%",
+        "15%"
+      ],
+      "answer": 1,
+      "explanation": "Section 63(1), Table Sl. No. 1(b) specifies that both aggregate cash receipts and aggregate cash payments must not exceed 5% of the total amount received and total payments made, respectively."
+    },
+    {
+      "question": "Under Section 63(4), what must a person already required to be audited under another law do to achieve sufficient compliance?",
+      "options": [
+        "Submit an affidavit stating that the business is exempt from Section 63",
+        "Get the accounts audited under that law before the specified date and furnish that audit report along with the accountant's report in the prescribed form by the specified date",
+        "Get a fresh full audit completed under Section 63 by an accountant independent of the other law",
+        "Furnish only the income tax return without submitting any audit reports"
+      ],
+      "answer": 1,
+      "explanation": "Section 63(4) provides that it is sufficient compliance if the person gets the accounts audited under such other law before the specified date and furnishes by that date the audit report along with the accountant's report in the prescribed form."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "BCP",
+      "stands_for": [
+        {
+          "letter": "B",
+          "meaning": "Business exceeding one crore rupees"
+        },
+        {
+          "letter": "C",
+          "meaning": "Cash <= 5% raising limit to ten crore rupees"
+        },
+        {
+          "letter": "P",
+          "meaning": "Profession exceeding fifty lakh rupees"
+        }
+      ],
+      "tip": "Use BCP to recall the three main threshold conditions under Item 1 of the Table in Section 63(1)."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}
