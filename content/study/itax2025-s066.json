@@ -1,0 +1,101 @@
+{
+  "id": "itax2025-s066",
+  "section": "66",
+  "title": "Section 66",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-21",
+  "commentary": "Section 66 acts as the interpretation clause for Part D of Chapter IV, which governs the computation of income under the head \"Profits and gains of business or profession\". It sets out forty distinct definitions to ensure consistent application of statutory terms across the Part. Several definitions incorporate meanings assigned by other Acts or external sections, including references to the Banking Regulation Act, 1949, the Companies Act, 2013, and the Micro, Small and Medium Enterprises Development Act, 2006. \n\nKey definitions provide precise operational parameters. For instance, \"plant\" specifically includes assets like ships, vehicles, books, and scientific apparatus, while explicitly excluding tea bushes, livestock, buildings, and furniture. Similarly, \"speculative transaction\" covers contracts settled without actual delivery or transfer, while carving out safe harbours such as specified hedging, jobbing, and eligible derivative transactions. Terms like \"predecessor entity\" and \"successor entity\" trace continuous identities through corporate restructurings like amalgamations, demergers, and conversions.\n\nInterpretation: By gathering these definitions into a dedicated section at the close of Part D, the statute creates an exhaustive, self-contained reference framework, preventing interpretive ambiguities when applying business deductions, allowances, and charging provisions.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions. Taxpayer Alpha Ltd incurred capital expenditure during the year on the following items for its diagnostic lab: surgical tools worth ₹5,00,000; technical reference books worth ₹2,00,000; office furniture worth ₹3,00,000; and acquired a horse for clinical research worth ₹4,00,000.",
+    "scenario": "Alpha Ltd needs to classify which acquired assets qualify under the definition of \"plant\" for the purposes of business computation provisions under Part D.",
+    "walkthrough": "Step 1: Refer to Section 66(17), which defines 'plant' as including ships, vehicles, books, scientific apparatus, and surgical equipment used for the business or profession.\nStep 2: Under this inclusive clause, the surgical tools (₹5,00,000) qualify as surgical equipment and the technical reference books (₹2,00,000) qualify as books.\nStep 3: Section 66(17) explicitly excludes tea bushes, livestock, buildings, or furniture and fittings.\nStep 4: Therefore, the office furniture (₹3,00,000) and the horse (₹4,00,000, being livestock) are specifically excluded from being classified as 'plant'.",
+    "takeaway": "An asset only qualifies as 'plant' under Section 66(17) if it is of an eligible functional nature and does not fall within the specific negative list comprising tea bushes, livestock, buildings, or furniture and fittings."
+  },
+  "mcqs": [
+    {
+      "question": "Under Section 66(26), what is the population ceiling for an area to qualify as a 'rural branch' of a bank according to the last published census?",
+      "options": [
+        "Not more than ten thousand",
+        "Not more than twenty thousand",
+        "Not more than five thousand",
+        "Not more than fifty thousand"
+      ],
+      "answer": 0,
+      "explanation": "Section 66(26) defines a rural branch as a branch situated in a place which has a population of not more than ten thousand according to the last preceding census published before the first day of the tax year. The other population thresholds are not mentioned in the text."
+    },
+    {
+      "question": "According to Section 66(10), what is the minimum repayment period required for a loan or advance to be classified as 'long-term finance' for the purposes of section 32(e)?",
+      "options": [
+        "Not less than three years",
+        "Not less than five years",
+        "Not less than seven years",
+        "Not less than ten years"
+      ],
+      "answer": 1,
+      "explanation": "Section 66(10) specifies that the terms of the loan or advance must provide for repayment along with interest thereof during a period of not less than five years. The other timeframes do not appear in the provision."
+    },
+    {
+      "question": "Which of the following contracts is specifically excluded from being treated as a 'speculative transaction' under Section 66(31)?",
+      "options": [
+        "A settlement of shares settled purely through cash differential without delivery",
+        "An unhedged commodity purchase contract settled without physical delivery",
+        "A contract entered into by a stock exchange member in the nature of jobbing or arbitrage to guard against loss in the ordinary course of business",
+        "A speculative forward contract on foreign currency entered into by an individual retail investor"
+      ],
+      "answer": 2,
+      "explanation": "Section 66(31)(d) explicitly carves out a contract entered into by a member of a forward market or a stock exchange in the course of any transaction in the nature of jobbing or arbitrage to guard against loss arising in the ordinary course of business. Settling transactions without delivery without meeting the statutory exceptions falls squarely within the definition of speculative transactions."
+    },
+    {
+      "question": "Which of the following items is explicitly excluded from the definition of 'plant' under Section 66(17)?",
+      "options": [
+        "Scientific apparatus",
+        "Surgical equipment",
+        "Ships",
+        "Livestock"
+      ],
+      "answer": 3,
+      "explanation": "Section 66(17) provides that 'plant' includes ships, vehicles, books, scientific apparatus, and surgical equipment, but does not include tea bushes or livestock or buildings or furniture and fittings. Hence, livestock is expressly excluded."
+    },
+    {
+      "question": "Under Section 66(34)(b), what percentage of paid-up equity share capital must be held by the State Government for a company to be considered a 'State Government undertaking'?",
+      "options": [
+        "Exactly 50%",
+        "More than 50%",
+        "At least 51%",
+        "At least 75%"
+      ],
+      "answer": 1,
+      "explanation": "Section 66(34)(b) defines a State Government undertaking to include a company in which 'more than 50%' of the paid-up equity share capital is held by the State Government, not exactly 50% or at least 51%."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "S-V-B-S-S",
+      "stands_for": [
+        {
+          "letter": "S",
+          "meaning": "Ships"
+        },
+        {
+          "letter": "V",
+          "meaning": "Vehicles"
+        },
+        {
+          "letter": "B",
+          "meaning": "Books"
+        },
+        {
+          "letter": "S",
+          "meaning": "Scientific apparatus"
+        },
+        {
+          "letter": "S",
+          "meaning": "Surgical equipment"
+        }
+      ],
+      "tip": "Use S-V-B-S-S to recall the five items expressly included in the definition of 'plant' under Section 66(17)."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}
