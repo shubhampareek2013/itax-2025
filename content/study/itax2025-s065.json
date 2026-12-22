@@ -1,0 +1,93 @@
+{
+  "id": "itax2025-s065",
+  "section": "65",
+  "title": "Section 65",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-22",
+  "commentary": "Section 65 sets out key definitions for applying the rules under section 64 concerning the business reorganisation of co-operative banks. A \"business reorganisation\" covers an amalgamation or demerger of a co-operative bank, as well as the conversion of a primary co-operative bank into a banking company under the Reserve Bank of India's circular dated 27th September, 2018.\n\nTo qualify as an \"amalgamation\", three cumulative conditions must be satisfied: all assets and liabilities must transfer to the amalgamated bank; members holding at least 75% voting rights must become members of the amalgamated entity; and shareholders holding at least 75% in value of shares (excluding shares already held by the amalgamated bank, its nominee, or subsidiary) must become shareholders. Similarly, a valid \"demerger\" requires the transfer of an undertaking on a going concern basis, transfer of assets and liabilities at book values (ignoring revaluation), issuance of membership on a proportionate basis, continuity of at least 75% in value of shareholders, and adherence to Central Government notification conditions. The section also defines predecessor, successor, and resulting entities.\n\nInterpretation: The definition of \"successor co-operative bank\" covers only amalgamated and resulting co-operative banks, leaving a converted banking company to be governed under its own distinct definition.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions. Co-operative Bank A merges into Co-operative Bank B. Bank A has total assets and liabilities of ₹10 crore, 1,000 voting members with equal voting rights, and ₹2 crore in paid-up share capital held by external shareholders.",
+    "scenario": "Co-operative Bank A merges into Co-operative Bank B. All assets and liabilities of Bank A are vested in Bank B. Bank B admits 800 of Bank A's voting members and issues shares to shareholders holding ₹1.6 crore in value of Bank A's capital.",
+    "walkthrough": "Under clause (a)(i) of Section 65, all assets and liabilities of Bank A become the assets and liabilities of Bank B immediately upon merger. Under clause (a)(ii), members holding 80% (800 / 1,000) of voting rights become members of Bank B, satisfying the statutory threshold of 75% or more. Under clause (a)(iii), shareholders holding 80% (₹1.6 crore / ₹2 crore) in value of shares become shareholders in Bank B, exceeding the required 75% threshold. Consequently, the transaction fulfills the definition of 'amalgamation' under Section 65(a).",
+    "takeaway": "A merger qualifies as an amalgamation under Section 65 only when the statutory 75% voting and shareholding continuity thresholds, along with full asset-liability transfers, are met."
+  },
+  "mcqs": [
+    {
+      "question": "Under Section 65(a), what minimum percentage of voting rights must members of an amalgamating co-operative bank hold who become members of the amalgamated co-operative bank?",
+      "options": [
+        "51% or more",
+        "66% or more",
+        "75% or more",
+        "90% or more"
+      ],
+      "answer": 2,
+      "explanation": "Section 65(a)(ii) requires that members holding 75% or more voting rights in the amalgamating co-operative bank become members of the amalgamated co-operative bank."
+    },
+    {
+      "question": "For a transfer of an undertaking to qualify as a 'demerger' under Section 65(g), at what value must the assets and liabilities be transferred to the resulting co-operative bank?",
+      "options": [
+        "Fair market value as determined by a registered valuer",
+        "Net realisable value minus depreciation",
+        "Book values appearing immediately before transfer, excluding revaluation",
+        "Indexed acquisition cost as approved by the Reserve Bank of India"
+      ],
+      "answer": 2,
+      "explanation": "Section 65(g)(ii) specifies that assets and liabilities must be transferred at values (other than change in the value of assets consequent to their revaluation) appearing in its books of account immediately before the transfer."
+    },
+    {
+      "question": "According to Section 65(d), 'business reorganisation' includes which of the following transactions?",
+      "options": [
+        "Only an amalgamation of two urban co-operative credit societies",
+        "Amalgamation or demerger of a co-operative bank, or conversion of a primary co-operative bank",
+        "Liquidation or winding up of any co-operative credit institution",
+        "Slump sale of an undertaking between two distinct commercial banking companies"
+      ],
+      "answer": 1,
+      "explanation": "Section 65(d) defines 'business reorganisation' as reorganisation of business involving the amalgamation or demerger of a co-operative bank or conversion of a primary co-operative bank."
+    },
+    {
+      "question": "Which entity is NOT included in the definition of a 'predecessor co-operative bank' under Section 65(i)?",
+      "options": [
+        "An amalgamating co-operative bank",
+        "A demerged co-operative bank",
+        "A primary co-operative bank succeeded as a result of conversion",
+        "A resulting co-operative bank formed as a result of demerger"
+      ],
+      "answer": 3,
+      "explanation": "Section 65(i) defines predecessor co-operative bank as the amalgamating co-operative bank, the demerged co-operative bank, or the primary co-operative bank succeeded by conversion. A resulting co-operative bank is a successor or resulting bank under clauses (k) and (l)."
+    },
+    {
+      "question": "Under Section 65(e), 'conversion' refers to the transition of a primary co-operative bank to a banking company under an RBI circular dated:",
+      "options": [
+        "1st April, 2017",
+        "27th September, 2018",
+        "31st March, 2019",
+        "15th August, 2020"
+      ],
+      "answer": 1,
+      "explanation": "Section 65(e) expressly mentions the Reserve Bank of India scheme notified vide circular number DCBR. CO. LS. PCB. Cir. No. 5/07.01.000/2018-19, dated 27th September, 2018."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "AVS",
+      "stands_for": [
+        {
+          "letter": "A",
+          "meaning": "Assets and liabilities transfer completely"
+        },
+        {
+          "letter": "V",
+          "meaning": "Voting rights held by members must be 75% or more"
+        },
+        {
+          "letter": "S",
+          "meaning": "Shareholders holding 75% or more in share value must join"
+        }
+      ],
+      "tip": "Use AVS to recall the three statutory criteria for an amalgamation under Section 65(a)."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}
