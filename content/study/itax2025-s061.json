@@ -1,0 +1,97 @@
+{
+  "id": "itax2025-s061",
+  "section": "61",
+  "title": "Section 61",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-24",
+  "commentary": "Section 61 provides a presumptive taxation code for non-residents and foreign companies operating in specified sectors, overriding sections 26 to 54 to the extent contrary. Deemed business profits are computed as a fixed statutory percentage of specified receipts: 7.5% for non-cruise shipping; 20% for cruise shipping; 5% for aircraft operations; 10% for foreign companies executing approved turnkey power projects; 10% for mineral oil prospecting, extraction, or equipment hire services; and 25% for supplying electronics manufacturing services or technology to eligible resident companies.\n\nSub-section (3) allows assessees engaged in turnkey power projects (Sl. No. 4) or mineral oil services (Sl. No. 5) to claim lower actual profits, provided they maintain books of account under section 62 and obtain an audit report under section 63. Sub-section (4) prohibits any statutory loss, allowance, or deduction against deemed profits. Under sub-section (5), depreciation is deemed to have been claimed and allowed for determining written down values. Sub-sections (6) to (9) outline definitions and carve-outs, including defining plant for mineral oil operations and prescribing qualifying conditions for electronics manufacturing entities.\n\nInterpretation: The provision streamlines cross-border taxation by replacing complex expense verification with presumptive turnover rates, while tightly circumscribing the right to report lower actual profits to only two specialized capital-intensive industrial categories.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions. Assessee: Ocean Blue Ltd., a non-resident company operating non-cruise cargo ships. Freight and demurrage for goods shipped at Mumbai port: ₹20,00,000 (paid in India). Freight for goods shipped at London port and received in India: ₹10,00,000. Actual operating expenditure: ₹18,00,000.",
+    "scenario": "Ocean Blue Ltd. operates commercial cargo ships calling at Indian and foreign ports during the tax year and needs to compute its deemed profits under Section 61.",
+    "walkthrough": "Step 1: Under sub-section (2) (Table: Sl. No. 1, Component A), calculate the sum paid or payable on account of carriage of goods shipped at an Indian port, including demurrage: ₹20,00,000.\nStep 2: Under sub-section (2) (Table: Sl. No. 1, Component B), calculate the sum received in India on account of goods shipped at an overseas port: ₹10,00,000. Total gross base (A + B) = ₹30,00,000.\nStep 3: Under sub-section (2) (Table: Sl. No. 1, Column D), determine profits at 7.5% of (A + B): 7.5% of ₹30,00,000 = ₹2,25,000.\nStep 4: Under sub-section (4), no deduction is permitted for the actual expenditure of ₹18,00,000 against this deemed profit of ₹2,25,000.",
+    "takeaway": "Non-resident cargo shipping profits are deemed at 7.5% of qualifying domestic and inbound receipts, with no deduction allowed for actual operating expenses."
+  },
+  "mcqs": [
+    {
+      "question": "Under Section 61(3), which specified assessees are permitted to claim actual profits lower than the presumptive percentage by maintaining books and getting an audit?",
+      "options": [
+        "Sl. No. 1 (Shipping) and Sl. No. 3 (Aircraft)",
+        "Sl. No. 4 (Turnkey power projects) and Sl. No. 5 (Mineral oil services)",
+        "Sl. No. 2 (Cruise ships) and Sl. No. 6 (Electronics manufacturing)",
+        "All assessees listed in the Table under sub-section (2)"
+      ],
+      "answer": 1,
+      "explanation": "Section 61(3) explicitly restricts the option to claim lower profits upon maintaining books under section 62 and obtaining an audit report under section 63 solely to Table Sl. Nos. 4 and 5. The other specified businesses have no such option."
+    },
+    {
+      "question": "What is the deemed percentage of profits and gains chargeable to tax for a non-resident operating an aircraft under Section 61(2)?",
+      "options": [
+        "5% of the aggregate specified sums",
+        "7.5% of the aggregate specified sums",
+        "10% of the aggregate specified sums",
+        "20% of the aggregate specified sums"
+      ],
+      "answer": 0,
+      "explanation": "According to Section 61(2), Table Sl. No. 3, Column D, the deemed profits and gains for a non-resident in the business of operation of aircraft is 5% of (A+B)."
+    },
+    {
+      "question": "Which specific category of assessee is listed in Column C of the Table for civil construction or erection in connection with an approved turnkey power project under Section 61(2)?",
+      "options": [
+        "Any non-resident individual or partnership",
+        "Resident or non-resident company",
+        "Foreign company",
+        "Any company operating in India"
+      ],
+      "answer": 2,
+      "explanation": "Section 61(2), Table Sl. No. 4, Column C specifies 'Foreign company' as the only specified assessee for that category."
+    },
+    {
+      "question": "According to Section 61(7), which items are included in the term 'plant' for the purposes of Sl. No. 5 (mineral oils)?",
+      "options": [
+        "Buildings, roads, and land developments",
+        "Ships, aircrafts, vehicles, drilling units, scientific apparatuses and equipments",
+        "Patents, software licenses, and scientific trademarks",
+        "Mining leases, mineral rights, and office furniture"
+      ],
+      "answer": 1,
+      "explanation": "Section 61(7) states that for Sl. No. 5, 'plant' includes ships, aircrafts, vehicles, drilling units, scientific apparatuses and equipments used for the purposes of the specified business."
+    },
+    {
+      "question": "Under Section 61(8), to qualify under Sl. No. 6, what condition must the resident company satisfy regarding its manufacturing facility?",
+      "options": [
+        "It must generate at least 50% of its revenues from electronic exports.",
+        "It must be incorporated as a public sector undertaking under the Companies Act.",
+        "It must operate in a Special Economic Zone approved by the Ministry of Commerce.",
+        "It must establish or operate the facility under a scheme notified by the Central Government in the Ministry of Electronics and Information Technology."
+      ],
+      "answer": 3,
+      "explanation": "Section 61(8)(a) explicitly mandates that the resident company is establishing or operating an electronics manufacturing facility or connected facility under a scheme notified by the Central Government in the Ministry of Electronics and Information Technology."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "PLMG",
+      "stands_for": [
+        {
+          "letter": "P",
+          "meaning": "Passengers"
+        },
+        {
+          "letter": "L",
+          "meaning": "Livestock"
+        },
+        {
+          "letter": "M",
+          "meaning": "Mail"
+        },
+        {
+          "letter": "G",
+          "meaning": "Goods"
+        }
+      ],
+      "tip": "Use PLMG to recall the four carriage items whose gross revenues are aggregated under Section 61(2) for shipping and aircraft businesses."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}

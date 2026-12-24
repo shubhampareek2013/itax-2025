@@ -1,0 +1,74 @@
+{
+  "id": "itax2025-s068",
+  "section": "68",
+  "title": "Section 68",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-24",
+  "commentary": "Section 68 governs the tax consequences arising when a company distributes its assets to shareholders upon its liquidation. It addresses both the distributing company and the recipient shareholders.\n\nUnder sub-section (1), notwithstanding section 67, the distribution of assets by a company to its shareholders on liquidation is expressly excluded from being treated as a transfer by the company. Consequently, the company itself incurs no capital gains liability on distributing its assets during liquidation.\n\nSub-section (2) addresses the tax treatment in the hands of the shareholder. When a shareholder receives money or other assets upon liquidation, such receipts are chargeable to income-tax under the head \"Capital gains\". The taxable base is determined by taking the total money received plus the market value of any other assets evaluated on the date of distribution, and reducing this sum by any amount assessed as dividend under section 2(40)(c). The resulting figure is deemed to be the full value of the consideration for the purposes of section 72.\n\nInterpretation: This mechanism ensures that accumulated profits taxed or assessable as deemed dividends under section 2(40)(c) are not doubly taxed under capital gains, while the remaining liquidation proceeds serve as the deemed disposal value of the shares.",
+  "example": {
+    "assumptions": "All monetary amounts are illustrative assumptions: shareholder A holds shares in XYZ Ltd; on liquidation, A receives Rs. 5,00,000 in cash and real estate with a market value of Rs. 15,00,000 on the date of distribution; Rs. 4,00,000 is assessed as dividend under section 2(40)(c).",
+    "scenario": "XYZ Ltd enters into liquidation and distributes its remaining assets to its shareholder, A. The tax authority and shareholder must determine the transfer status for the company and the full value of consideration for computing A's capital gains.",
+    "walkthrough": "First, pursuant to sub-section (1), XYZ Ltd's distribution of cash and real estate to A is not regarded as a transfer by the company for the purposes of section 67. Second, under sub-section (2)(a), A determines the total gross receipt by adding the cash received (Rs. 5,00,000) and the market value of the real estate on the date of distribution (Rs. 15,00,000), totaling Rs. 20,00,000. Third, under sub-section (2)(a), this aggregate is reduced by Rs. 4,00,000 (the amount assessed as dividend under section 2(40)(c)), leaving Rs. 16,00,000. Finally, under sub-section (2)(b), this sum of Rs. 16,00,000 is deemed to be the full value of the consideration for the purposes of section 72.",
+    "takeaway": "Liquidation distributions do not constitute transfers by the company, and shareholders treat the net distribution after deducting section 2(40)(c) dividends as the full value of consideration for capital gains."
+  },
+  "mcqs": [
+    {
+      "question": "How is a distribution of assets by a company to its shareholders upon liquidation treated for the company under Section 68(1)?",
+      "options": [
+        "It is deemed to be a transfer at fair market value by the company",
+        "It shall not be regarded as a transfer by the company for the purposes of section 67",
+        "It is treated as a speculative business transaction for the company",
+        "It is treated as a taxable transfer under the head income from other sources"
+      ],
+      "answer": 1,
+      "explanation": "Section 68(1) explicitly states that, irrespective of anything contained in section 67, where assets of a company are distributed to shareholders on liquidation, such distribution shall not be regarded as a transfer by the company for the purposes of section 67. The other options contradict this explicit statutory provision."
+    },
+    {
+      "question": "Under which head of income is a shareholder chargeable in respect of assets or money received on liquidation under Section 68(2)(a)?",
+      "options": [
+        "Profits and gains of business or profession",
+        "Income from other sources",
+        "Capital gains",
+        "Salaries"
+      ],
+      "answer": 2,
+      "explanation": "Section 68(2)(a) specifically dictates that such shareholder shall be chargeable to income-tax under the head 'Capital gains'."
+    },
+    {
+      "question": "When assets other than money are received by a shareholder on liquidation, on which date is their market value determined under Section 68(2)(a)?",
+      "options": [
+        "The date on which the company adopted the resolution to liquidate",
+        "The date of distribution",
+        "The first day of the relevant financial year",
+        "The date when the liquidator was appointed"
+      ],
+      "answer": 1,
+      "explanation": "Section 68(2)(a) specifies that the market value of the other assets is measured 'on the date of distribution'. The other dates are not mentioned in the text."
+    },
+    {
+      "question": "According to Section 68(2)(a), what amount is deducted from the money received and the market value of assets to compute the taxable receipt?",
+      "options": [
+        "The amount assessed as dividend within the meaning of section 2(40)(c)",
+        "The book value of the assets as shown in the last audited balance sheet",
+        "The liquidation expenses incurred by the official liquidator",
+        "The original face value of the shares held by the shareholder"
+      ],
+      "answer": 0,
+      "explanation": "Section 68(2)(a) provides that the amount is 'reduced by the amount assessed as dividend within the meaning of section 2(40)(c)'. The other choices are not statutory deductions under this provision."
+    },
+    {
+      "question": "Under Section 68(2)(b), the net sum calculated under Section 68(2)(a) is deemed to be what value for the purposes of section 72?",
+      "options": [
+        "The fair market value of the company's net worth",
+        "The cost of improvement of the shares",
+        "The cost of acquisition of the shares",
+        "The full value of the consideration"
+      ],
+      "answer": 3,
+      "explanation": "Section 68(2)(b) states that 'the sum so arrived at shall be deemed to be the full value of the consideration for the purposes of section 72'."
+    }
+  ],
+  "mnemonics": [],
+  "model": "gemini-3.8-flash"
+}
