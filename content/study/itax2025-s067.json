@@ -1,0 +1,97 @@
+{
+  "id": "itax2025-s067",
+  "section": "67",
+  "title": "Section 67",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-25",
+  "commentary": "Section 67 serves as the primary charging provision for capital gains under the Income-tax Act, 2025. Sub-section (1) lays down the general rule: profits or gains arising from the transfer of a capital asset effected in a tax year are deemed to be the income of the tax year in which the transfer took place, subject to specific exceptions in sections 82 through 89.\n\nThe remainder of the section introduces specialized deeming fictions and overrides regarding the timing of chargeability and full value of consideration:\n- Sub-sections (2) and (3) tax insurance compensation for asset damage or destruction in the tax year of receipt, limited to specified natural calamities, riots, accidental fires, or enemy actions.\n- Sub-section (6) defers capital gains on converting a capital asset into stock-in-trade until the stock is sold or transferred, deeming fair market value at conversion as consideration.\n- Sub-section (7) taxes depository security transfers in the hands of the beneficial owner using the first-in-first-out (FIFO) method.\n- Sub-section (9) assesses capital contributions to firms at book value in the year of transfer.\n- Sub-sections (10), (12), and (14) govern receipts on entity reconstitution, compulsory acquisition enhancements, and joint development agreements.\n\nInterpretation: The extensive use of non-obstante clauses reflects a policy framework that defers tax liability until liquidity or crystallization occurs, avoiding premature taxation when an asset is merely converted or subject to ongoing litigation.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions. Firm ABC undergoes reconstitution. Specified partner X receives money (B) of ₹ 10,00,000 and a capital asset with a fair market value (C) of ₹ 15,00,000. X's capital account balance in ABC's books is ₹ 18,00,000, which includes an increase of ₹ 3,00,000 due to revaluation of assets.",
+    "scenario": "During the tax year, Firm ABC reconstitutes its partnership and distributes cash and a capital asset to outgoing partner X. The firm needs to compute its capital gains under Section 67.",
+    "walkthrough": "Step 1: Under sub-section (10)(a), profits or gains arising from the receipt of money or capital asset by partner X are deemed income of Firm ABC under 'Capital gains' in the tax year of receipt.\nStep 2: Under sub-section (10)(b), the chargeable income 'A' is determined using the formula A = B + C – D.\nStep 3: Determine B = ₹ 10,00,000 (money received) and C = ₹ 15,00,000 (fair market value of capital asset received).\nStep 4: Determine D pursuant to sub-section (10)(c)(ii), which requires the capital account balance to be calculated without considering any increase due to revaluation. Thus, D = ₹ 18,00,000 – ₹ 3,00,000 = ₹ 15,00,000.\nStep 5: Compute A = ₹ 10,00,000 + ₹ 15,00,000 – ₹ 15,00,000 = ₹ 10,00,000. Under sub-section (10)(c)(i), since A is positive, ₹ 10,00,000 is chargeable to tax as capital gains of Firm ABC.",
+    "takeaway": "On reconstitution of a specified entity, any excess of money and asset fair market value received over the partner's non-revalued capital balance is taxed as capital gains in the hands of the entity."
+  },
+  "mcqs": [
+    {
+      "question": "Under Section 67(6), where a capital asset is converted into, or treated as, stock-in-trade of a business, in which tax year are the resulting profits and gains chargeable to income-tax?",
+      "options": [
+        "The tax year in which the capital asset is converted or treated as stock-in-trade",
+        "The tax year in which such stock-in-trade is sold or otherwise transferred by the assessee",
+        "The tax year in which the business commences its commercial operations",
+        "The tax year in which the consideration for the stock-in-trade is fully realized in cash"
+      ],
+      "answer": 1,
+      "explanation": "Section 67(6)(a) specifically provides that such profits and gains shall be chargeable to income-tax as income in the tax year in which such stock-in-trade is sold or otherwise transferred by him. Option A is incorrect because conversion triggers transfer, but tax is deferred; Options C and D are not statutory conditions."
+    },
+    {
+      "question": "According to Section 67(12)(c), if an assessee receives enhanced compensation in pursuance of an interim order of a court, tribunal or other authority, in which tax year is it deemed to be income chargeable under 'Capital gains'?",
+      "options": [
+        "The tax year in which the final order of such court, tribunal or other authority is made",
+        "The tax year in which the interim compensation is first received by the assessee",
+        "The tax year in which the initial compensation was approved by the government",
+        "The tax year in which the original transfer by compulsory acquisition occurred"
+      ],
+      "answer": 0,
+      "explanation": "Section 67(12)(c) mandates that any compensation received pursuant to an interim order shall be deemed income chargeable under 'Capital gains' of the tax year in which the final order of such court, tribunal or other authority is made. Options B, C, and D do not state the rule in clause (c)."
+    },
+    {
+      "question": "Under Section 67(9), where an individual transfers a capital asset to a firm as a capital contribution upon becoming a partner, what is deemed to be the full value of the consideration for the purposes of section 72?",
+      "options": [
+        "The fair market value of the capital asset on the date of transfer",
+        "The stamp duty value of the capital asset on the date of transfer",
+        "The amount recorded in the books of account of the firm as the value of the capital asset",
+        "The indexed cost of acquisition of the capital asset in the hands of the partner"
+      ],
+      "answer": 2,
+      "explanation": "Section 67(9)(b) provides that the amount recorded in the books of account of the firm, association, or body as the value of the capital asset shall be deemed to be the full value of consideration. Options A, B, and D represent other valuation standards not prescribed under this sub-section."
+    },
+    {
+      "question": "Under Section 67(10)(c)(ii), how must the balance in the capital account of a specified person (D) be calculated for computing capital gains of a specified entity on reconstitution?",
+      "options": [
+        "By adding all increases resulting from revaluation of assets and self-generated goodwill",
+        "By taking the average of the capital balances at the end of the preceding three tax years",
+        "By taking the balance as nil if the entity has any accumulated business losses",
+        "Without considering any increase due to revaluation of any asset or due to self-generated goodwill or any other self-generated asset"
+      ],
+      "answer": 3,
+      "explanation": "Section 67(10)(c)(ii) expressly specifies that the capital balance must be calculated without considering any increase in the capital account due to revaluation of any asset or due to self-generated goodwill or any other self-generated asset. Option A is the exact opposite; Options B and C are legally baseless."
+    },
+    {
+      "question": "Under Section 67(7)(c), which method must be applied to determine the cost of acquisition and period of holding for the transfer of beneficial interest in securities held with a depository?",
+      "options": [
+        "Weighted average cost method",
+        "First-in-first-out method",
+        "Last-in-first-out method",
+        "Specific identification method"
+      ],
+      "answer": 1,
+      "explanation": "Section 67(7)(c) provides that for the purposes of section 72 and section 2(101)(b), the cost of acquisition and the period of holding of any securities shall be determined on the basis of the first-in-first-out method. Options A, C, and D are incorrect methods not authorized by the sub-section."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "FRAA",
+      "stands_for": [
+        {
+          "letter": "F",
+          "meaning": "Flood, typhoon, hurricane, cyclone, earthquake or any other convulsion of nature"
+        },
+        {
+          "letter": "R",
+          "meaning": "Riot or civil disturbance"
+        },
+        {
+          "letter": "A",
+          "meaning": "Accidental fire or explosion"
+        },
+        {
+          "letter": "A",
+          "meaning": "Action by an enemy or action taken in combating an enemy"
+        }
+      ],
+      "tip": "Use FRAA to remember the exact sequence of four damage circumstances under Section 67(3) that trigger capital gains on insurance receipts under Section 67(2)."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}

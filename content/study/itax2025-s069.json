@@ -1,0 +1,89 @@
+{
+  "id": "itax2025-s069",
+  "section": "69",
+  "title": "“Capital gains”, in respect of the money so received or the market value of the",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-25",
+  "commentary": "Section 69 provides the tax framework for buy-backs of shares or other specified securities. Under sub-section (1), when a shareholder or holder of specified securities receives consideration from a company for the purchase of its own shares or securities, the difference between the consideration received and the cost of acquisition is deemed to be 'Capital gains'. This gain is taxable in the year the company purchases the shares or securities, subject to section 72.\n\nSub-section (2) introduces an additional tax regime when the buy-back complies with section 68 of the Companies Act, 2013 and the recipient is a promoter. In such cases, the total income-tax payable is the regular income-tax under the Act plus an additional income-tax. The additional tax rates depend on the asset holding period and promoter entity type: for short-term capital gains under section 196, the rate is 2% for domestic companies and 10% for others; for long-term capital gains under section 197 or 198, the rate is 9.5% for domestic companies and 17.5% for others.\n\nInterpretation: The section ensures that promoter gains realized through corporate buy-backs bear an extra tax burden relative to non-promoter shareholders, preventing structured exits at concessional rates.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions: Mr. A holds 15% shares in an unlisted company (making him a promoter). The company buys back his shares under section 68 of the Companies Act, 2013. Cost of acquisition is ₹1,00,000 and buy-back consideration received is ₹4,00,000. The gain is a long-term capital gain referred to in section 197.",
+    "scenario": "Mr. A participates in a corporate buy-back of his unlisted equity shares and seeks to determine the character of income and applicable additional tax under section 69.",
+    "walkthrough": "First, under sub-section (1), the difference between the consideration received (₹4,00,000) and the cost of acquisition (₹1,00,000), which is ₹3,00,000, is deemed to be capital gains in the year of purchase. Second, under sub-section (3)(b)(ii), because Mr. A holds more than 10% of the shareholding in an unlisted company, he is classified as a promoter. Third, under sub-section (2), because Mr. A is a promoter other than a domestic company, his aggregate tax payable will include standard income-tax under the Act plus an additional income-tax at the rate of 17.5% on the ₹3,00,000 long-term capital gain.",
+    "takeaway": "Promoters participating in a section 68 buy-back are subject to additional income-tax on top of normal capital gains tax."
+  },
+  "mcqs": [
+    {
+      "question": "Under section 69(1), in which year is the capital gain deemed to arise on the purchase by a company of its own shares?",
+      "options": [
+        "In the year the shareholder originally acquired the shares",
+        "In the year the company purchases the shares or other specified securities",
+        "In the year the consideration is credited to the company's reserve account",
+        "In the assessment year immediately following the year of agreement"
+      ],
+      "answer": 1,
+      "explanation": "Sub-section (1) explicitly states that the capital gain is deemed to arise 'in the year in which the company purchases the shares or other specified securities'. The other options are incorrect as they do not reflect the statutory timing."
+    },
+    {
+      "question": "What is the additional income-tax rate under section 69(2) on short-term capital gains (referred to in section 196) where the promoter is a domestic company?",
+      "options": [
+        "2%",
+        "9.5%",
+        "10%",
+        "17.5%"
+      ],
+      "answer": 0,
+      "explanation": "Column C, Sl. No. 1 of the Table under section 69(2) prescribes a rate of 2% for short-term capital gains where the promoter is a domestic company. 10% applies to non-domestic companies, and 9.5% or 17.5% apply to long-term capital gains."
+    },
+    {
+      "question": "Under section 69(2), what additional income-tax rate applies to long-term capital gains referred to in section 197 or section 198 if the promoter is other than a domestic company?",
+      "options": [
+        "2%",
+        "9.5%",
+        "10%",
+        "17.5%"
+      ],
+      "answer": 3,
+      "explanation": "According to Column D, Sl. No. 2 of the Table in section 69(2), the rate for long-term capital gains where the promoter is other than a domestic company is 17.5%."
+    },
+    {
+      "question": "For a company not listed on a recognised stock exchange in India, a person is considered a 'promoter' under section 69(3)(b) if they hold directly or indirectly:",
+      "options": [
+        "More than 5% of the shareholding in the company",
+        "More than 10% of the shareholding in the company",
+        "Exactly 20% or more of the voting power",
+        "More than 25% of the total equity capital"
+      ],
+      "answer": 1,
+      "explanation": "Section 69(3)(b)(ii) defines a promoter in non-listed cases as a person who holds, directly or indirectly, 'more than 10% of the shareholding in the company'. The other percentages are not mentioned in the text."
+    },
+    {
+      "question": "Where a company's shares are listed on a recognised stock exchange in India, how is the term 'promoter' defined for the purposes of section 69?",
+      "options": [
+        "As defined in section 2(69) of the Companies Act, 2013",
+        "As defined under regulation 2(k) of the Securities and Exchange Board of India (Buy-Back of Securities) Regulations, 2018",
+        "As any person holding more than 10% of listed equity shares",
+        "As defined under the Securities Contracts (Regulation) Act, 1956"
+      ],
+      "answer": 1,
+      "explanation": "Under section 69(3)(a), for a company listed on a recognised stock exchange in India, 'promoter' has the meaning assigned to it in regulation 2(k) of the Securities and Exchange Board of India (Buy-Back of Securities) Regulations, 2018."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "IA",
+      "stands_for": [
+        {
+          "letter": "I",
+          "meaning": "Income-tax payable on such capital gains in accordance with the Act"
+        },
+        {
+          "letter": "A",
+          "meaning": "Additional income tax computed per the statutory Table"
+        }
+      ],
+      "tip": "Use 'IA' to remember the two distinct components of aggregate tax payable by a promoter under section 69(2)."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}
