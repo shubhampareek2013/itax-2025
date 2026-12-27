@@ -1,0 +1,93 @@
+{
+  "id": "itax2025-s074",
+  "section": "74",
+  "title": "Section 74",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-27",
+  "commentary": "Section 74 provides special computation rules for capital gains arising from depreciable assets forming part of a block of assets. Overriding section 2(101), it specifies that sections 72 and 73 are subject to the mechanisms laid out in sub-sections (2) and (3) whenever depreciation was allowed under the 1922 Act, the 1961 Act, or this Act.\n\nSub-section (2) addresses situations where one or more assets in a block are transferred. If the full value of consideration exceeds the aggregate of (a) transfer expenses wholly and exclusively incurred, (b) the written down value of the block at the start of the tax year, and (c) the actual cost of additions to the block during the tax year, the excess is deemed to be short-term capital gains.\n\nSub-section (3) applies when a block ceases to exist because every asset in it is transferred during the tax year. Here, the cost of acquisition is defined as the opening written down value plus the actual cost of any asset acquired within the block during the year, and any resulting income is deemed to be short-term capital gains.\n\nInterpretation: The provision ensures that gains arising from depreciable business assets are uniformly treated as short-term capital gains, preventing indexation or long-term classification regardless of the actual holding period of individual assets.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions: Assessee X owns a block of machinery. Opening written down value (WDV) at the start of the tax year is ₹5,00,000; additions during the year cost ₹2,00,000; transfer expenses incurred are ₹20,000; sale consideration received for transferring a few assets of the block is ₹9,00,000. Other assets remain in the block.",
+    "scenario": "During the tax year, Assessee X sells two machines out of a larger block of depreciable machinery. Depreciation was previously allowed on this block. Some machines still remain in the block at year-end.",
+    "walkthrough": "Under sub-section (1), Section 74 governs the computation because depreciation was allowed on the block. Under sub-section (2), the total threshold comprises: (a) transfer expenses of ₹20,000, (b) opening WDV of ₹5,00,000, and (c) actual cost of additions of ₹2,00,000, totaling ₹7,20,000. The full value of consideration is ₹9,00,000. Because the consideration (₹9,00,000) exceeds the total threshold (₹7,20,000), the excess of ₹1,80,000 is deemed to be short-term capital gains under sub-section (2).",
+    "takeaway": "When sale proceeds of some assets in a block exceed the opening WDV plus in-year additions and transfer expenses, the excess is taxed as short-term capital gains."
+  },
+  "mcqs": [
+    {
+      "question": "Section 74 overrides which specific provision for capital assets forming part of a block of depreciable assets?",
+      "options": [
+        "Section 72",
+        "Section 2(101)",
+        "Section 73",
+        "Section 67"
+      ],
+      "answer": 1,
+      "explanation": "Sub-section (1) explicitly states: 'Irrespective of anything contained in section 2(101)...'. Sections 72 and 73 are made subject to sub-sections (2) and (3), rather than being overridden."
+    },
+    {
+      "question": "Under Section 74(2), which of the following is NOT part of the aggregate deducted from the full value of consideration?",
+      "options": [
+        "Expenditure incurred wholly and exclusively in connection with the transfer",
+        "Fair market value of the block of assets as on a prescribed date",
+        "The written down value of the block of assets at the start of the tax year",
+        "The actual cost of any asset falling within the block acquired during the tax year"
+      ],
+      "answer": 1,
+      "explanation": "Sub-section (2) lists only three items: transfer expenditure (clause a), opening written down value (clause b), and actual cost of in-year additions (clause c). Fair market value is not mentioned."
+    },
+    {
+      "question": "When capital gains arise under Section 74(2) or Section 74(3), they are deemed to arise from the transfer of:",
+      "options": [
+        "Long-term capital assets",
+        "Specified business assets eligible for indexation",
+        "Short-term capital assets",
+        "Exempt capital assets"
+      ],
+      "answer": 2,
+      "explanation": "Both sub-section (2) and sub-section (3)(b) specify that the resulting income or excess 'shall be deemed to be capital gains arising from the transfer of short-term capital assets'."
+    },
+    {
+      "question": "According to Section 74(3), when does a block of assets cease to exist?",
+      "options": [
+        "When its written down value drops to zero",
+        "When all the assets in that block are transferred during the tax year",
+        "When no depreciation is claimed on the block for two consecutive years",
+        "When any one asset from the block is demolished or destroyed"
+      ],
+      "answer": 1,
+      "explanation": "Sub-section (3) opens with the condition: 'If any block of assets ceases to exist for the reason that all the assets in that block are transferred during the tax year...'."
+    },
+    {
+      "question": "Under Section 74(3)(a), when all assets in a block are transferred, how is the cost of acquisition of the block determined?",
+      "options": [
+        "The written down value at the beginning of the tax year, increased by the actual cost of any asset in that block acquired during the tax year",
+        "The actual cost of all assets ever acquired in that block minus all depreciation allowed since inception",
+        "The replacement cost of all assets in that block at the time of transfer",
+        "The full value of consideration received reduced by transfer expenses"
+      ],
+      "answer": 0,
+      "explanation": "Under Section 74(3)(a), the cost of acquisition of the block of assets is the written down value at the beginning of the tax year, increased by the actual cost of any asset falling within that block acquired by the assessee during the tax year."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "EWA",
+      "stands_for": [
+        {
+          "letter": "E",
+          "meaning": "Expenditure incurred wholly and exclusively in connection with the transfer"
+        },
+        {
+          "letter": "W",
+          "meaning": "Written down value of the block of assets at the start of the tax year"
+        },
+        {
+          "letter": "A",
+          "meaning": "Actual cost of any asset falling within the block acquired during the tax year"
+        }
+      ],
+      "tip": "Use EWA to recall the three items summed under Section 74(2) to determine whether sale consideration results in deemed short-term capital gains."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}

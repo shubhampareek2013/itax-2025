@@ -1,0 +1,93 @@
+{
+  "id": "itax2025-s076",
+  "section": "76",
+  "title": "Section 76",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-27",
+  "commentary": "Section 76 overrides sections 2(101) and 72 to classify gains arising from the transfer, redemption, or maturity of specified debt-oriented capital assets as short-term capital gains. \n\nThe assets governed by this section are:\n1. Units of a Specified Mutual Fund acquired on or after 1st April, 2023;\n2. Market Linked Debentures;\n3. Unlisted bonds or unlisted debentures transferred, redeemed, or maturing on or after 23rd July, 2024.\n\nComputation is carried out strictly under the statutory formula $X = A - B - C$, where the short-term capital gain ($X$) equals the full value of consideration ($A$) less the cost of acquisition ($B$) and any expenditure incurred wholly and exclusively in connection with the transfer, redemption, or maturity ($C$). Crucially, no deduction is permitted for any securities transaction tax paid under Chapter VII of the Finance (No. 2) Act, 2004.\n\nA Specified Mutual Fund is defined as one investing more than 65% of its total proceeds in debt and money market instruments, or investing 65% or more in units of such funds, calculated using the annual average of daily closing figures.\n\nInterpretation: This section eliminates any long-term capital gains classification or indexation benefits for these instruments, ensuring that all qualifying gains are treated as short-term.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions: Full value of consideration (A) = ₹6,00,000; Cost of acquisition (B) = ₹4,00,000; Transfer expenditure (C) = ₹5,000; Securities transaction tax paid = ₹1,500; Asset = Units of a Specified Mutual Fund acquired on 10th May, 2023.",
+    "scenario": "An investor redeems units of a Specified Mutual Fund that were originally purchased on 10th May, 2023, receiving redemption proceeds of ₹6,00,000 after incurring ₹5,000 in redemption fees and ₹1,500 in securities transaction tax.",
+    "walkthrough": "Step 1: Under sub-sections (1) and (2)(a), because the units of the Specified Mutual Fund were acquired on or after 1st April, 2023, the resulting gains must be treated as short-term capital gains irrespective of sections 2(101) or 72.\nStep 2: Under sub-section (3), the formula is X = A - B - C. Here, A is ₹6,00,000, B is ₹4,00,000, and C is ₹5,000.\nStep 3: Under sub-section (4), no deduction is permitted for the ₹1,500 paid as securities transaction tax.\nStep 4: Compute X = ₹6,00,000 - ₹4,00,000 - ₹5,000 = ₹1,95,000 as short-term capital gains.",
+    "takeaway": "Gains from qualifying debt mutual fund units are computed as short-term capital gains under the statutory formula, without any deduction for securities transaction tax."
+  },
+  "mcqs": [
+    {
+      "question": "Which sections does Section 76(1) specifically override when deeming qualifying gains to be short-term capital gains?",
+      "options": [
+        "Section 45 and Section 48",
+        "Section 2(101) and Section 72",
+        "Section 50 and Section 112",
+        "Section 70 and Section 71"
+      ],
+      "answer": 1,
+      "explanation": "Sub-section (1) opens with the non-obstante clause: 'Irrespective of anything contained in section 2(101) or section 72'. The other sections are not mentioned in sub-section (1)."
+    },
+    {
+      "question": "An unlisted debenture falls within the scope of Section 76 if it is transferred, redeemed, or matures on or after which date?",
+      "options": [
+        "1st April, 2023",
+        "1st April, 2024",
+        "23rd July, 2024",
+        "31st March, 2025"
+      ],
+      "answer": 2,
+      "explanation": "Section 76(2)(b) specifies 'an unlisted bond or an unlisted debenture which is transferred or redeemed or matures on or after the 23rd July, 2024'. 1st April, 2023 applies to units of a Specified Mutual Fund under clause (a)."
+    },
+    {
+      "question": "Which of the following is expressly disallowed as a deduction when computing gains under Section 76?",
+      "options": [
+        "Brokerage incurred wholly and exclusively for the transfer",
+        "Cost of acquisition of the unit or debenture",
+        "Any sum paid as securities transaction tax as per Chapter VII of the Finance (No. 2) Act, 2004",
+        "Expenditure incurred wholly and exclusively in connection with maturity"
+      ],
+      "answer": 2,
+      "explanation": "Section 76(4) clearly states that no deduction shall be allowed for any sum paid as securities transaction tax as per Chapter VII of the Finance (No. 2) Act, 2004. Cost of acquisition and transfer expenditures are allowed under sub-section (3)."
+    },
+    {
+      "question": "Under Section 76(5)(b), what minimum percentage of total proceeds must a Mutual Fund invest in debt and money market instruments to be classified as a 'Specified Mutual Fund'?",
+      "options": [
+        "Exactly 50% or more",
+        "More than 65%",
+        "Not less than 75%",
+        "More than 90%"
+      ],
+      "answer": 1,
+      "explanation": "Section 76(5)(b) defines a Specified Mutual Fund as a Mutual Fund that 'invests more than 65% of its total proceeds in debt and money market instruments' (or 65% or more in units of such funds)."
+    },
+    {
+      "question": "How is the percentage of investment in debt and money market instruments computed for a Specified Mutual Fund under Section 76(5)(b)(i)?",
+      "options": [
+        "Based on the value on the last day of the previous year",
+        "Based on the quarterly average of weekly closing figures",
+        "With reference to the annual average of the daily closing figures",
+        "Based on the opening figure on the 1st of April of the financial year"
+      ],
+      "answer": 2,
+      "explanation": "Section 76(5)(b)(i) provides that the percentage shall be computed 'with reference to the annual average of the daily closing figures'."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "TRM",
+      "stands_for": [
+        {
+          "letter": "T",
+          "meaning": "Transfer"
+        },
+        {
+          "letter": "R",
+          "meaning": "Redemption"
+        },
+        {
+          "letter": "M",
+          "meaning": "Maturity"
+        }
+      ],
+      "tip": "Remember TRM for the three taxable events triggering short-term capital gains under Section 76(1)."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}
