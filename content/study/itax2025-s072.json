@@ -1,0 +1,89 @@
+{
+  "id": "itax2025-s072",
+  "section": "72",
+  "title": "Section 72",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-29",
+  "commentary": "Section 72 establishes the statutory framework for computing income chargeable under the head \"Capital gains\". The basic computation requires deducting two specific items from the full value of consideration: expenditure incurred wholly and exclusively in connection with the transfer, and the cost of acquisition along with any cost of improvement. Where section 197(3) applies, indexed costs of acquisition and improvement replace nominal costs.\n\nThe section expressly prohibits deductions for interest previously claimed under section 22(1)(b) or Chapter VIII, as well as securities transaction tax (STT) paid under the Finance (No. 2) Act, 2004. Tailored computation rules are prescribed for specific entities and assets: distributions received by unitholders from business trusts (outside specified taxable heads) reduce the unit's cost of acquisition; specified entities transferring capital assets under section 67(10) receive a prescribed deduction; and non-residents transferring Indian company shares or debentures must compute gains by converting transactions into the original foreign currency before reconversion. For non-residents, rupee appreciation upon redemption of rupee-denominated bonds is excluded from consideration.\n\nInterpretation: The explicit disallowance of interest and STT prevents dual tax benefits across different heads or statutes, while the foreign currency conversion rules safeguard non-resident investors from rupee exchange rate volatility on their core investments.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions: Full value of consideration is ₹50,00,000; transfer expenses (brokerage) are ₹1,00,000; cost of acquisition is ₹20,00,000; cost of improvement is ₹4,00,000; interest claimed under section 22(1)(b) in earlier years is ₹2,50,000; and securities transaction tax paid is ₹10,000.",
+    "scenario": "An assessee sells a capital asset for ₹50,00,000, paying ₹1,00,000 as brokerage. The asset was purchased for ₹20,00,000 and improved at a cost of ₹4,00,000. The assessee also seeks to deduct ₹2,50,000 of housing loan interest already claimed under section 22(1)(b) and ₹10,000 paid as STT.",
+    "walkthrough": "Step 1: Take the full value of consideration of ₹50,00,000 under section 72(1).\nStep 2: Under section 72(1)(a), deduct the expenditure incurred wholly and exclusively for the transfer (₹1,00,000), leaving ₹49,00,000.\nStep 3: Under section 72(1)(b), deduct the cost of acquisition (₹20,00,000) and cost of improvement (₹4,00,000), leaving ₹25,00,000.\nStep 4: Under section 72(3), the interest of ₹2,50,000 claimed under section 22(1)(b) and STT of ₹10,000 cannot be allowed as deductions.\nStep 5: Income chargeable under the head 'Capital gains' is ₹25,00,000.",
+    "takeaway": "Capital gains are computed by deducting transfer expenses, acquisition costs, and improvement costs from the full consideration, while double deductions for interest and STT are strictly barred."
+  },
+  "mcqs": [
+    {
+      "question": "Which of the following items is expressly barred from deduction while computing income chargeable under the head 'Capital gains' under Section 72(3)?",
+      "options": [
+        "Expenditure incurred wholly and exclusively in connection with the transfer",
+        "Cost of improvement to the capital asset",
+        "Securities transaction tax paid under Chapter VII of the Finance (No. 2) Act, 2004",
+        "Indexed cost of acquisition under section 197(3)"
+      ],
+      "answer": 2,
+      "explanation": "Under Section 72(3)(b), any sum paid as securities transaction tax under Chapter VII of the Finance (No. 2) Act, 2004 shall not be allowed as a deduction. Options A, B, and D are allowable deductions or adjustments under Section 72(1) and Section 72(2)."
+    },
+    {
+      "question": "Under Section 72(8)(a), the Cost Inflation Index is specified by the Central Government having regard to what percentage of the average rise in the Consumer Price Index (urban)?",
+      "options": [
+        "50% of the average rise",
+        "75% of the average rise",
+        "100% of the average rise",
+        "85% of the average rise"
+      ],
+      "answer": 1,
+      "explanation": "Section 72(8)(a) defines Cost Inflation Index as such index specified by the Central Government having regard to 75% of average rise in the Consumer Price Index (urban) for the immediately preceding tax year. The other percentages do not appear in the text."
+    },
+    {
+      "question": "In the case of a non-resident assessee, how are gains arising from rupee appreciation treated at the time of redemption of rupee denominated bonds of an Indian company under Section 72(7)?",
+      "options": [
+        "They shall be ignored for computing the full value of consideration",
+        "They shall be added to the full value of consideration",
+        "They shall be deducted from the cost of acquisition",
+        "They shall be charged separately as short-term capital gains"
+      ],
+      "answer": 0,
+      "explanation": "Section 72(7) explicitly provides that any gains arising on account of appreciation of the rupee against a foreign currency at the time of redemption of a rupee denominated bond of an Indian company shall be ignored for computing full value of consideration. Options B, C, and D are contrary to this provision."
+    },
+    {
+      "question": "For determining the indexed cost of acquisition under Section 72(8)(b), what cut-off date is compared against the first year in which the asset was held?",
+      "options": [
+        "1st April, 1981",
+        "1st April, 1991",
+        "1st April, 2011",
+        "1st April, 2001"
+      ],
+      "answer": 3,
+      "explanation": "Section 72(8)(b) defines indexed cost of acquisition using the Cost Inflation Index for the first year in which the asset was held or for the year beginning on 1st April, 2001, whichever is later. Options A, B, and C are incorrect dates."
+    },
+    {
+      "question": "Under Section 72(4)(a), if a unit holder receives an amount from a business trust that is not taxable under Schedule V (Table: Sl. No. 3 or 4) and not chargeable under section 92(2)(k) or 223(2), how is that amount treated?",
+      "options": [
+        "It is treated as a deemed transfer expense",
+        "It shall be reduced from the cost of acquisition of such unit",
+        "It is added to the full value of consideration upon eventual transfer",
+        "It is ignored entirely in computing capital gains"
+      ],
+      "answer": 1,
+      "explanation": "Section 72(4)(a) mandates that such an amount received by a unit holder shall be reduced from the cost of acquisition of such unit. Options A, C, and D are incorrect."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "IS",
+      "stands_for": [
+        {
+          "letter": "I",
+          "meaning": "Interest claimed under section 22(1)(b) or Chapter VIII"
+        },
+        {
+          "letter": "S",
+          "meaning": "Securities transaction tax under Chapter VII of the Finance (No. 2) Act, 2004"
+        }
+      ],
+      "tip": "Remember 'IS' for items that are explicitly disallowed as deductions under Section 72(3)."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}

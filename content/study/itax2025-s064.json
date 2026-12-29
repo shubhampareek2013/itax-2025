@@ -1,0 +1,93 @@
+{
+  "id": "itax2025-s064",
+  "section": "64",
+  "title": "Section 64",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-29",
+  "commentary": "Section 64 governs deductions under sections 33, 44, and 52(1) (Table: Sl. No. 1 or 2) when a co-operative bank undergoes business reorganisation during a tax year.\n\nSub-section (1) directs that deductions under these specified provisions must be determined strictly in accordance with this section. Sub-section (2) provides an exact day-count formula to split the deduction allowable in the year of reorganisation. The predecessor co-operative bank is entitled to a proportionate share represented by (A × B) / C, where B covers the days from the start of the tax year up to the day immediately preceding the reorganisation date. The successor entity—either a successor co-operative bank or a converted banking company—is entitled to (A × D) / C, where D covers the period starting on the reorganisation date through the last day of the tax year. In both formulas, A is the full deduction allowable had reorganisation not occurred, and C is the total days in that tax year.\n\nSub-section (3) regulates subsequent tax years. Where an undertaking entitled to deduction under section 44 or 52(1) (Table: Sl. No. 1 or 2) is transferred before the expiry of the specified entitlement period, the successor entity continues claiming the deduction for the balance period as if no reorganisation had occurred.\n\nInterpretation: While section 33 deductions are apportioned in the year of reorganisation under sub-sections (1) and (2), section 33 is omitted from sub-section (3), indicating that successor entities cannot continue claiming section 33 deductions in subsequent tax years.",
+  "example": {
+    "assumptions": "All figures and dates are illustrative assumptions. Total days in the tax year (C) = 365. Date of business reorganisation = October 1. Period from April 1 to September 30 (B) = 183 days. Period from October 1 to March 31 (D) = 182 days. Total deduction under section 44 allowable if reorganisation had not taken place (A) = ₹3,65,000.",
+    "scenario": "A co-operative bank undergoes business reorganisation on October 1 of the tax year, transferring its eligible banking undertaking to a successor co-operative bank mid-year.",
+    "walkthrough": "Step 1: Pursuant to sub-section (1), the deduction under section 44 must be apportioned in accordance with Section 64. Step 2: Under sub-section (2)(i), compute the predecessor bank's share using (A × B) / C, which is (₹3,65,000 × 183) / 365 = ₹1,83,000. Step 3: Under sub-section (2)(ii), compute the successor bank's share using (A × D) / C, which is (₹3,65,000 × 182) / 365 = ₹1,82,000. Step 4: Under sub-section (3), in subsequent tax years prior to the expiration of the statutory period, the successor co-operative bank will continue to claim the deduction under section 44 as if the reorganisation had not taken place.",
+    "takeaway": "Deductions in the reorganisation year are divided proportionately by day count between predecessor and successor, and eligible ongoing deductions continue with the successor in subsequent years."
+  },
+  "mcqs": [
+    {
+      "question": "Which deductions are governed by Section 64(1) upon the business reorganisation of a co-operative bank during a tax year?",
+      "options": [
+        "Deduction under section 33 or 44 or 52(1) (Table: Sl. No. 1 or 2)",
+        "Deduction under section 44 or 52(1) (Table: Sl. No. 1 or 2) only",
+        "Deduction under section 33 or section 44 only",
+        "Deduction under section 33 or 52(1) (Table: Sl. No. 1 or 2) only"
+      ],
+      "answer": 0,
+      "explanation": "Section 64(1) explicitly states that the deduction under section 33 or 44 or 52(1) (Table: Sl. No. 1 or 2) shall be allowed as per the provisions of this section. The other options omit one of the qualifying sections."
+    },
+    {
+      "question": "Under Section 64(2), how is factor 'B' defined in the apportionment formula for the predecessor co-operative bank?",
+      "options": [
+        "The total number of operational days of the predecessor bank across all preceding years",
+        "The number of days comprised in the period beginning with the 1st day of the tax year and ending on the day immediately preceding the date of business reorganisation",
+        "The number of days beginning with the date of business reorganisation and ending on the last day of the tax year",
+        "The number of days from the 1st day of the tax year up to and including the date of business reorganisation"
+      ],
+      "answer": 1,
+      "explanation": "Section 64(2) defines 'B' as the number of days beginning with the 1st day of the tax year and ending on the day immediately preceding the date of business reorganisation. Option C defines factor 'D', while options A and D do not match the statutory text."
+    },
+    {
+      "question": "Which formula determines the deduction allowable to a successor co-operative bank or converted banking company under Section 64(2)(ii)?",
+      "options": [
+        "(A × B) / C",
+        "(B × D) / C",
+        "(A × D) / C",
+        "(A × C) / D"
+      ],
+      "answer": 2,
+      "explanation": "Section 64(2)(ii) expressly prescribes the formula (A × D) / C for the successor co-operative bank or converted banking company. Option A is the predecessor's formula, and options B and D are not statutory formulas."
+    },
+    {
+      "question": "Which sections continue to apply to a successor entity in tax years subsequent to the year of business reorganisation under Section 64(3)?",
+      "options": [
+        "Section 33 only",
+        "Section 33, 44, and 52(1) (Table: Sl. No. 1 or 2)",
+        "Section 33 and Section 44 only",
+        "Section 44 or 52(1) (Table: Sl. No. 1 or 2)"
+      ],
+      "answer": 3,
+      "explanation": "Section 64(3) provides that the provisions of section 44 or 52(1) (Table: Sl. No. 1 or 2) apply to the successor in subsequent tax years. Section 33 is not mentioned in sub-section (3)."
+    },
+    {
+      "question": "Under Section 64(2), factor 'D' begins on which specific day?",
+      "options": [
+        "The day immediately preceding the date of business reorganisation",
+        "The date of business reorganisation",
+        "The day immediately following the date of business reorganisation",
+        "The 1st day of the tax year"
+      ],
+      "answer": 1,
+      "explanation": "Section 64(2) defines 'D' as the number of days comprised in the period beginning with the date of business reorganisation and ending on the last day of the tax year. The other options misstate the start date."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "PSC",
+      "stands_for": [
+        {
+          "letter": "P",
+          "meaning": "Predecessor co-operative bank"
+        },
+        {
+          "letter": "S",
+          "meaning": "Successor co-operative bank"
+        },
+        {
+          "letter": "C",
+          "meaning": "Converted banking company"
+        }
+      ],
+      "tip": "Use PSC to remember the three entities explicitly listed in order in Section 64(2) for deduction apportionment and transfer."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}

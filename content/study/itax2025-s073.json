@@ -1,0 +1,74 @@
+{
+  "id": "itax2025-s073",
+  "section": "73",
+  "title": "Section 73",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-29",
+  "commentary": "Section 73 specifies the deemed cost of acquisition for capital assets where the assessee did not acquire them through a standard direct purchase or where specific restructuring provisions apply. Sub-section (1) sets out a comprehensive Table comprising twenty-four entries. Under Serial No. 1, when an asset is acquired via gift, will, succession, liquidation, trusts, or specified tax-neutral transfers, the cost is deemed to be the cost to the previous owner, increased by the cost of any improvement borne by either the previous owner or the assessee. Other entries prescribe cost rules for corporate restructurings such as amalgamations (Serial No. 2) and demergers (Serial Nos. 14 and 15), conversions of bonds or preference shares, sweat equity, mutual fund consolidations, segregated portfolios, and Electronic Gold Receipts.\n\nSub-section (2) provides essential interpretations and definitions. It clarifies that the 'previous owner' under Serial No. 1 is the last owner who acquired the asset by a mode other than those listed in that entry. For demergers, 'net worth' is defined as the aggregate of paid-up share capital and general reserves. Additionally, rules for amalgamations and demergers extend to co-operative bank reorganisations.\n\nInterpretation: This mechanism ensures continuity of basis and prevents double taxation or tax evasion across reorganisations, gifts, and non-taxable transfers.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions. Mr. A holds shares in Demerged Co. X purchased for ₹100,000. Under a demerger, Demerged Co. X transfers an undertaking to Resulting Co. Y. Net book value of assets transferred to Resulting Co. Y is ₹300,000. Net worth of Demerged Co. X immediately before demerger is ₹1,000,000.",
+    "scenario": "Mr. A receives shares in Resulting Co. Y pursuant to a corporate demerger and retains his original shares in Demerged Co. X. He needs to determine the deemed cost of acquisition for both sets of shares.",
+    "walkthrough": "Step 1: Compute the cost of acquisition of shares in Resulting Co. Y under Serial No. 14 of Section 73(1) using the formula X = A * (B / C). Here, A is ₹100,000, B is ₹300,000, and C is ₹1,000,000 (net worth defined under Section 73(2)(c) as paid-up share capital plus general reserves). Thus, X = ₹100,000 * (₹300,000 / ₹1,000,000) = ₹30,000.\nStep 2: Compute the cost of acquisition of the original shares retained in Demerged Co. X under Serial No. 15 of Section 73(1). It is the original cost of ₹100,000 reduced by the cost allocated to resulting company shares (₹30,000), giving ₹70,000.",
+    "takeaway": "The deemed cost of shares in a resulting company is apportioned in proportion to the net book value of transferred assets to the demerged company's net worth, with the original shares' cost reduced by the same amount."
+  },
+  "mcqs": [
+    {
+      "question": "Under Serial No. 1 of the Table in Section 73(1), what is the deemed cost of acquisition of a capital asset that became the property of the assessee under a gift or will?",
+      "options": [
+        "Fair market value on the date of execution of the gift or will",
+        "Stamp duty value of the asset on the date of transfer",
+        "The cost for which the previous owner acquired it, increased by the cost of any improvement incurred or borne by the previous owner or the assessee",
+        "Nil, since no consideration was paid by the assessee"
+      ],
+      "answer": 2,
+      "explanation": "Serial No. 1 (Column C) of the Table in Section 73(1) explicitly provides that the cost of acquisition is the cost for which the previous owner acquired it, as increased by the cost of any improvement incurred or borne by the previous owner or the assessee."
+    },
+    {
+      "question": "How is 'net worth' defined in Section 73(2)(c) for the purposes of computing the cost of acquisition under Serial Nos. 14 and 15 in a demerger?",
+      "options": [
+        "Total assets minus total liabilities as appearing in the balance sheet immediately before demerger",
+        "The total of the paid-up share capital and general reserves as appearing in the books of account of the demerged company immediately before the demerger",
+        "Net book value of all fixed assets transferred to the resulting company",
+        "Fair market value of equity shares and preference shares immediately before demerger"
+      ],
+      "answer": 1,
+      "explanation": "Section 73(2)(c) defines 'net worth' as the total of the paid-up share capital and general reserves as appearing in the books of account of the demerged company immediately before the demerger."
+    },
+    {
+      "question": "Under Serial No. 23 of the Table in Section 73(1), what is the deemed cost of acquisition of an Electronic Gold Receipt issued by a Vault Manager?",
+      "options": [
+        "The cost of gold for the person in whose name Electronic Gold Receipt is issued",
+        "The fair market value of gold prevailing on the date of issue of the receipt",
+        "The stamp duty value of gold on the date of deposit with the Vault Manager",
+        "The price quoted on a recognized stock exchange on the date of transfer"
+      ],
+      "answer": 0,
+      "explanation": "According to Serial No. 23 (Column C) of the Table in Section 73(1), the cost of acquisition is the cost of gold for the person in whose name the Electronic Gold Receipt is issued."
+    },
+    {
+      "question": "In the formula X = A * (B / C) under Serial No. 11 of the Table in Section 73(1) for calculating the cost of units in a segregated portfolio, what does the variable 'C' represent?",
+      "options": [
+        "Net book value of assets transferred to the segregated portfolio",
+        "Cost of acquisition of unit or units in the main portfolio",
+        "Net Asset Value of the asset transferred to the segregated portfolio",
+        "Net Asset Value of the total portfolio immediately before segregation of portfolios"
+      ],
+      "answer": 3,
+      "explanation": "Under Serial No. 11 of the Table in Section 73(1), 'C' is defined as the Net Asset Value of the total portfolio immediately before segregation of portfolios."
+    },
+    {
+      "question": "According to Section 73(2)(d), the provisions of which serial numbers of the Table in Section 73(1) also apply to the business reorganisation of a co-operative bank referred to in section 64?",
+      "options": [
+        "Serial numbers 1, 3 and 7",
+        "Serial numbers 2, 14 and 15",
+        "Serial numbers 4, 5 and 6",
+        "Serial numbers 11, 12 and 13"
+      ],
+      "answer": 1,
+      "explanation": "Section 73(2)(d) specifically states that in respect of the entries against serial numbers 2, 14 and 15, the provisions shall, as far as may be, also apply in relation to business reorganisation of a co-operative bank as referred to in section 64."
+    }
+  ],
+  "mnemonics": [],
+  "model": "gemini-3.8-flash"
+}
