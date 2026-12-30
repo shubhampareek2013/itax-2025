@@ -1,0 +1,89 @@
+{
+  "id": "itax2025-s071",
+  "section": "71",
+  "title": "Section 71",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-30",
+  "commentary": "Section 71 acts as a clawback provision, withdrawing capital gains tax exemptions previously granted under specific clauses of section 70 when specified subsequent conditions are breached.\n\nUnder sub-section (1), if an asset transferred between a parent and subsidiary company (exempted under section 70(1)(c) or (d)) is, within eight years from the date of transfer, either converted into stock-in-trade by the transferee company, or the parent company ceases to hold the entire share capital of the subsidiary, the exemption is revoked. The resulting profits or gains are deemed to be capital gains of the tax year in which the original transfer took place.\n\nSub-section (2) addresses situations where conditions under section 70(zd) or (zf) are violated. In such an event, the gains from the transfer of a capital or intangible asset are deemed to be taxable capital gains of the successor company for the tax year in which the non-compliance occurs.\n\nSub-section (3) applies when conditions under section 70(ze) are breached. Here, the gains on the transferred assets or shares are deemed to be capital gains of the successor limited liability partnership or the shareholder of the predecessor company for the tax year of non-compliance.\n\nInterpretation: While sub-section (1) revokes the relief retrospectively by taxing the gains in the tax year of the original transfer, sub-sections (2) and (3) apply prospectively, taxing the income in the year the breach happens.",
+  "example": {
+    "assumptions": "All figures and dates are illustrative assumptions: Holding Company H holds 100% of the share capital of Subsidiary Company S. On 15 May 2026 (Tax Year 2026-27), Company H transferred a capital asset to Company S with an exempt capital gain of ₹40,00,000 under section 70(1)(c).",
+    "scenario": "On 20 January 2030 (Tax Year 2029-30), Company H divests 5% of its shareholding in Company S to a third party, meaning it no longer holds the whole of the share capital.",
+    "walkthrough": "Step 1: Identify the time elapsed since the initial transfer under section 71(1). The breach occurred in January 2030, which is before the expiry of eight years from 15 May 2026.\nStep 2: Apply section 71(1)(b), which triggers clawback if the parent company ceases to hold the whole of the share capital of the subsidiary company.\nStep 3: Determine the tax consequence under section 71(1). The gain of ₹40,00,000 is deemed to be income chargeable under 'Capital gains'.\nStep 4: Determine the tax year of chargeability. Section 71(1) specifies that the gain is deemed to be income of the tax year in which such transfer took place (Tax Year 2026-27), not the year of breach.",
+    "takeaway": "Failing to maintain 100% ownership within eight years of an exempt inter-company transfer revokes the exemption retrospectively to the year the transfer occurred."
+  },
+  "mcqs": [
+    {
+      "question": "Under section 71(1), within what timeframe from the date of transfer does a disqualifying event trigger the clawback of exemption?",
+      "options": [
+        "Before the expiry of three years",
+        "Before the expiry of five years",
+        "Before the expiry of eight years",
+        "Before the expiry of ten years"
+      ],
+      "answer": 2,
+      "explanation": "Section 71(1) specifically states that the clawback triggers if the disqualifying condition occurs 'at any time before the expiry of eight years from the date of such transfer'. The other time periods are not mentioned in the text."
+    },
+    {
+      "question": "If a transferee company converts a capital asset received under section 70(1)(c) into stock-in-trade within eight years, in which tax year is the deemed capital gain chargeable under section 71(1)?",
+      "options": [
+        "The tax year in which such transfer took place",
+        "The tax year in which the asset is converted into stock-in-trade",
+        "The tax year immediately succeeding the year of conversion",
+        "The tax year in which the eight-year period expires"
+      ],
+      "answer": 0,
+      "explanation": "Section 71(1) specifies that the profits or gains shall be deemed to be income chargeable under the head 'Capital gains' 'of the tax year in which such transfer took place'. The other options incorrectly assign the charge to the year of conversion or other years."
+    },
+    {
+      "question": "Under section 71(2), when conditions laid down in section 70(zd) or (zf) are breached, the deemed capital gains are taxable in the hands of which entity?",
+      "options": [
+        "The predecessor company",
+        "The successor company",
+        "The shareholders of the predecessor company",
+        "The transferee company's parent entity"
+      ],
+      "answer": 1,
+      "explanation": "Section 71(2) explicitly provides that the profits or gains 'shall be deemed to be the profits and gains chargeable to tax under the head \"Capital gains\" of the successor company'. The other parties are not specified under sub-section (2)."
+    },
+    {
+      "question": "When conditions under section 70(ze) are not complied with, section 71(3) deems the capital gains to be chargeable in the hands of:",
+      "options": [
+        "The predecessor company or its directors",
+        "The successor company or its holding entity",
+        "The predecessor firm or its partners",
+        "The successor limited liability partnership or the shareholder of the predecessor company"
+      ],
+      "answer": 3,
+      "explanation": "Section 71(3) specifies that the gains are deemed to be chargeable to tax under the head 'Capital gains' 'of the successor limited liability partnership or the shareholder of the predecessor company'. Options A, B, and C name entities not stated in sub-section (3)."
+    },
+    {
+      "question": "For which tax year are the deemed profits or gains chargeable to tax when conditions under section 70(zd) or (zf) are not complied with under section 71(2)?",
+      "options": [
+        "The tax year in which the initial transfer took place",
+        "The tax year in which such conditions are not complied with",
+        "The tax year immediately following the non-compliance",
+        "The tax year in which the successor company was formed"
+      ],
+      "answer": 1,
+      "explanation": "Section 71(2) states that the profits and gains are chargeable 'for the tax year in which such conditions are not complied with'. Unlike sub-section (1), it does not relate back to the tax year in which the transfer took place."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "CC",
+      "stands_for": [
+        {
+          "letter": "C",
+          "meaning": "Converts the capital asset into, or treats it as, stock-in-trade"
+        },
+        {
+          "letter": "C",
+          "meaning": "Ceases to hold the whole of the share capital of the subsidiary company"
+        }
+      ],
+      "tip": "Use CC to recall the two disqualifying events under section 71(1)(a) and (b) that revoke the exemption within eight years."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}
