@@ -1,0 +1,89 @@
+{
+  "id": "itax2025-s078",
+  "section": "78",
+  "title": "Section 78",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-31",
+  "commentary": "Section 78 governs the computation of the full value of consideration for the transfer of a capital asset being land, building, or both, for the purposes of section 72. Where the consideration received or accruing is less than the stamp duty value (SDV), the SDV is deemed to be the full value of consideration. However, under sub-section (1)(b), a tolerance margin applies: if the SDV does not exceed 110% of the consideration received or accruing, the actual consideration is adopted.\n\nSub-section (1)(a) provides that the SDV on the date of the agreement may be adopted instead of the SDV on the registration date, provided the agreement date and registration date differ, and part or full consideration was received on or before the agreement date via a specified banking or online mode.\n\nUnder sub-section (2), the Assessing Officer may refer the valuation to a Valuation Officer if the assessee claims the SDV exceeds the fair market value as of the transfer date, and the SDV has not been disputed in any appeal, revision, or reference. Under sub-section (3), if the Valuation Officer's valuation exceeds the SDV, the deemed consideration is capped at the SDV.\n\nInterpretation: The section protects taxpayers from market fluctuations between agreement and execution, and sub-section (3) ensures that a valuation reference cannot place the assessee in a worse position than the original stamp duty value.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions. Stated sale consideration: ₹1,00,00,000. Agreement date SDV: ₹1,08,00,000. Registration date SDV: ₹1,15,00,000. Advance received via specified banking or online mode on agreement date: ₹10,00,000. The asset transferred is land.",
+    "scenario": "An assessee enters into an agreement to sell a parcel of land for ₹1,00,00,000, receiving ₹10,00,000 through a specified online mode on the date of the agreement. At the time of registration, the SDV increases from ₹1,08,00,000 to ₹1,15,00,000.",
+    "walkthrough": "First, under sub-section (1)(a), because the agreement date and registration date are not the same and part consideration was received on or before the agreement date in a specified banking or online mode, the relevant stamp duty value to evaluate is the agreement date SDV (₹1,08,00,000) rather than the registration date SDV. Next, under sub-section (1)(b), 110% of the actual consideration is ₹1,10,00,000. Since the SDV of ₹1,08,00,000 does not exceed 110% of the actual consideration, the actual consideration of ₹1,00,00,000 is deemed to be the full value of consideration for section 72.",
+    "takeaway": "When advance payment is received via specified banking or online modes on or before the agreement date and the agreement-date SDV is within 110% of the agreed consideration, the actual consideration is accepted as the full value of consideration."
+  },
+  "mcqs": [
+    {
+      "question": "Under Section 78(1), the deeming provisions for stamp duty value apply to the transfer of which category of capital asset?",
+      "options": [
+        "Shares and securities",
+        "Land or building or both",
+        "Plant, machinery, and equipment",
+        "Any capital asset transferred below fair market value"
+      ],
+      "answer": 1,
+      "explanation": "Section 78(1) explicitly specifies that it applies to the transfer of a capital asset 'being land or building or both'. It does not apply to other assets such as shares or plant and machinery."
+    },
+    {
+      "question": "What is the permissible tolerance threshold under Section 78(1)(b) wherein the actual consideration is deemed to be the full value of consideration?",
+      "options": [
+        "SDV does not exceed 105% of consideration",
+        "SDV does not exceed 120% of consideration",
+        "SDV does not exceed 110% of consideration",
+        "SDV does not exceed 115% of consideration"
+      ],
+      "answer": 2,
+      "explanation": "Section 78(1)(b) states that if the stamp duty value does not exceed 110% of the consideration received or accruing, such consideration shall be deemed to be the full value of the consideration for section 72."
+    },
+    {
+      "question": "To adopt the stamp duty value on the date of agreement under Section 78(1)(a), which mode of payment must be used for part or full consideration on or before the agreement date?",
+      "options": [
+        "Any valid negotiable instrument or cash",
+        "Specified banking or online mode",
+        "Bearer cheque only",
+        "Cash payment up to statutory limits"
+      ],
+      "answer": 1,
+      "explanation": "Section 78(1)(a)(ii) requires that part or full consideration be received on or before the date of the agreement in 'specified banking or online mode' as defined in section 66(32)."
+    },
+    {
+      "question": "Which of the following is a mandatory condition under Section 78(2) for the Assessing Officer to refer property valuation to a Valuation Officer?",
+      "options": [
+        "The stamp duty value has already been challenged and upheld in an appeal",
+        "The assessee has paid at least 50% of the disputed tax amount",
+        "The stamp duty value has not been disputed in any appeal or revision or reference before any authority or court",
+        "The actual consideration is less than 50% of the stamp duty value"
+      ],
+      "answer": 2,
+      "explanation": "Section 78(2)(b) stipulates that a reference may be made where the stamp duty value has not been disputed in any appeal or revision or no reference has been made before any other authority, court, or the High Court."
+    },
+    {
+      "question": "If a reference is made to a Valuation Officer under Section 78(2) and the value determined by the Valuation Officer exceeds the stamp duty value, what is taken as the full value of consideration?",
+      "options": [
+        "The value determined by the Valuation Officer",
+        "The actual consideration received or accruing",
+        "The average of the stamp duty value and the Valuation Officer's value",
+        "The stamp duty value"
+      ],
+      "answer": 3,
+      "explanation": "Section 78(3) clearly provides that if the value determined by the Valuation Officer exceeds the stamp duty value, such stamp duty value shall be taken as the full value of consideration."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "D-B",
+      "stands_for": [
+        {
+          "letter": "D",
+          "meaning": "Dates of agreement and registration are not the same"
+        },
+        {
+          "letter": "B",
+          "meaning": "Banking or online mode used for consideration on or before agreement date"
+        }
+      ],
+      "tip": "Use 'D-B' to remember the two cumulative requirements under Section 78(1)(a) to lock in the agreement-date stamp duty value."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}

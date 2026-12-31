@@ -1,0 +1,52 @@
+{
+  "id": "itax2025-s075",
+  "section": "75",
+  "title": "Section 75",
+  "status": "ok",
+  "stale": false,
+  "generated": "2026-12-31",
+  "commentary": "Section 75 provides a specific modification for computing capital gains on capital assets for which depreciation has been claimed and allowed. Specifically, if depreciation has been obtained in respect of a capital asset under section 33(2) in any tax year, the standard rules for computing capital gains under sections 72 and 73 apply with a statutory adjustment.\n\nUnder this modification, the cost of acquisition of the asset is not taken as its original purchase price or historical cost; instead, the written down value of the asset (as defined in section 41), as adjusted, is taken as the cost of acquisition. By replacing historical cost with the adjusted written down value, the computation under sections 72 and 73 reflects the tax deductions already claimed by the taxpayer in earlier years on account of depreciation.\n\nInterpretation: Although the text contains a heading mentioning Market Linked Debentures, the operative rule in Section 75 strictly governs depreciable capital assets where relief was claimed under section 33(2), substituting adjusted written down value as the cost of acquisition.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions. An assessee sells a capital asset for a consideration of Rs. 10,00,000. Depreciation under section 33(2) was obtained for this asset in a preceding tax year. The written down value defined under section 41, as adjusted, is Rs. 6,00,000.",
+    "scenario": "A taxpayer transfers a commercial asset during the tax year. Because depreciation had previously been obtained on the asset under section 33(2), the taxpayer must determine the appropriate cost of acquisition to compute capital gains.",
+    "walkthrough": "Step 1: Verify whether depreciation under section 33(2) was obtained for the capital asset in any tax year. It was obtained. Step 2: Apply Section 75, which mandates that the provisions of sections 72 and 73 apply subject to a modification of the cost of acquisition. Step 3: Determine the cost of acquisition as the written down value under section 41, as adjusted (Rs. 6,00,000), rather than original cost. Step 4: Compute the resulting gain under sections 72 and 73 by deducting the adjusted written down value of Rs. 6,00,000 from the transfer consideration of Rs. 10,00,000, arriving at Rs. 4,00,000.",
+    "takeaway": "Where section 33(2) depreciation was obtained, the asset's adjusted written down value under section 41 replaces its original cost of acquisition."
+  },
+  "mcqs": [
+    {
+      "question": "Under Section 75, what triggers the modification of the cost of acquisition for a capital asset under sections 72 and 73?",
+      "options": [
+        "The asset being held for more than thirty-six months",
+        "Depreciation having been obtained under section 33(2) for the asset in any tax year",
+        "The asset being transferred without monetary consideration",
+        "The written down value exceeding the original cost of acquisition"
+      ],
+      "answer": 1,
+      "explanation": "Section 75 explicitly applies 'If depreciation has been obtained under section 33(2) for a capital asset in any tax year'. The other conditions are not mentioned in the section."
+    },
+    {
+      "question": "When Section 75 applies, what is taken as the cost of acquisition of the capital asset?",
+      "options": [
+        "The fair market value on the date of acquisition",
+        "The actual cost reduced by the salvage value",
+        "The written down value, as defined in section 41, of the asset, as adjusted",
+        "The stamp duty value of the asset as on the date of transfer"
+      ],
+      "answer": 2,
+      "explanation": "Section 75 provides that 'the written down value, as defined in section 41, of the asset, as adjusted, shall be taken as the cost of acquisition of the asset'. The other options are unsupported by the text."
+    },
+    {
+      "question": "Which provisions are applied subject to modification when Section 75 is triggered?",
+      "options": [
+        "The provisions of sections 72 and 73",
+        "The provisions of section 33(2) only",
+        "The provisions of section 41 only",
+        "The provisions of sections 41 and 75"
+      ],
+      "answer": 0,
+      "explanation": "Section 75 states that 'the provisions of sections 72 and 73 shall apply subject to the modification'. Section 33(2) and section 41 are referred to for the depreciation trigger and definition of written down value, respectively."
+    }
+  ],
+  "mnemonics": [],
+  "model": "gemini-3.8-flash"
+}
