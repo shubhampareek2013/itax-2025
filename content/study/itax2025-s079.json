@@ -1,0 +1,74 @@
+{
+  "id": "itax2025-s079",
+  "section": "79",
+  "title": "Section 79",
+  "status": "ok",
+  "stale": false,
+  "generated": "2027-01-01",
+  "commentary": "Section 79 establishes a statutory anti-abuse valuation mechanism for the transfer of unquoted shares held as capital assets. Under sub-section (1), where an assessee transfers a share of a company that is not a quoted share, and the actual consideration received or accruing is less than the prescribed fair market value (FMV), such FMV is deemed to be the full value of consideration for the purposes of computing capital gains under section 72.\n\nSub-section (2) carves out an exception, empowering the government to prescribe specific classes of persons and conditions to whom this deeming fiction will not apply.\n\nSub-section (3) defines a \"quoted share\". To qualify as a quoted share, the share must be quoted on a recognised stock exchange with regularity from time to time, and such quotation must arise from current transactions executed in the ordinary course of business. Shares failing to satisfy these cumulative conditions are treated as unquoted and fall within the scope of this section.\n\nInterpretation: The provision prevents the under-reporting of capital gains through off-market or private share transfers at artificial values, ensuring transactions reflect objective market values established under delegated rules.",
+  "example": {
+    "assumptions": "All figures and names are illustrative assumptions. Taxpayer A transfers 1,000 shares of an unquoted private company to B. Prescribed FMV per share under the rules is ₹500. Actual agreed consideration received is ₹300 per share. Taxpayer A does not belong to any exempt class prescribed under sub-section (2).",
+    "scenario": "A transfers unquoted equity shares to B for a total consideration of ₹3,00,000. However, the FMV computed in the prescribed manner amounts to ₹5,00,000.",
+    "walkthrough": "Step 1: Check the nature of the asset. The shares are unquoted and satisfy the criteria of shares other than quoted shares under sub-section (3).\nStep 2: Compare consideration with FMV under sub-section (1). The actual consideration of ₹3,00,000 is less than the prescribed FMV of ₹5,00,000.\nStep 3: Determine the full value of consideration. Since A is not covered by any prescribed exemption under sub-section (2), the prescribed FMV of ₹5,00,000 is deemed to be the full value of consideration for the purposes of section 72.",
+    "takeaway": "If an unquoted share is transferred for less than its prescribed fair market value, that fair market value automatically substitutes the stated consideration for capital gains computation unless an exemption applies."
+  },
+  "mcqs": [
+    {
+      "question": "Section 79 applies to the transfer of which specific capital asset?",
+      "options": [
+        "Any capital asset transferred below fair market value",
+        "Share of a company other than a quoted share",
+        "Immovable property being land or building",
+        "Quoted shares traded on an overseas exchange"
+      ],
+      "answer": 1,
+      "explanation": "Sub-section (1) specifically limits the scope of Section 79 to a 'capital asset, being share of a company other than a quoted share'. It does not apply to quoted shares, immovable property, or all capital assets generally."
+    },
+    {
+      "question": "Under Section 79(1), when is the fair market value deemed to be the full value of consideration?",
+      "options": [
+        "Only when the consideration received is zero",
+        "Whenever the consideration exceeds the fair market value",
+        "When the consideration received or accruing is less than the prescribed fair market value",
+        "Whenever the Assessing Officer chooses to invoke the section regardless of value"
+      ],
+      "answer": 2,
+      "explanation": "Section 79(1) triggers the deeming fiction only if the consideration received or accruing from the transfer is less than the fair market value determined in the prescribed manner."
+    },
+    {
+      "question": "For which specific statutory purpose is the deemed consideration under Section 79(1) applied?",
+      "options": [
+        "For the purposes of section 72",
+        "For determining dividend income",
+        "For calculating corporate minimum tax",
+        "For computing securities transaction levy"
+      ],
+      "answer": 0,
+      "explanation": "Section 79(1) explicitly states that the value so determined shall be deemed to be the full value of consideration received or accruing 'for the purposes of section 72'."
+    },
+    {
+      "question": "Which of the following is an essential condition for a share to be considered a 'quoted share' under Section 79(3)?",
+      "options": [
+        "It must be traded on any commodity exchange worldwide",
+        "The quotation must be based on current transaction made in the ordinary course of business",
+        "It must have a minimum paid-up capital of ten crore rupees",
+        "It must be held by more than one thousand public shareholders"
+      ],
+      "answer": 1,
+      "explanation": "Sub-section (3) defines a 'quoted share' as one quoted on any recognised stock exchange with regularity from time to time, where the quotation is based on current transaction made in the ordinary course of business."
+    },
+    {
+      "question": "Under Section 79(2), the provisions of sub-section (1) shall NOT apply to:",
+      "options": [
+        "Any transfer between closely held corporate entities",
+        "Transfers where the consideration is paid fully in convertible foreign exchange",
+        "Transfer by such class of persons and subject to such conditions as may be prescribed",
+        "Transfers executed by non-resident individuals unconditionally"
+      ],
+      "answer": 2,
+      "explanation": "Sub-section (2) provides that sub-section (1) shall not apply to any consideration received or accruing as a result of transfer by such class of persons and subject to such conditions, as may be prescribed."
+    }
+  ],
+  "mnemonics": [],
+  "model": "gemini-3.8-flash"
+}

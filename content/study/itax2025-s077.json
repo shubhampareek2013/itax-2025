@@ -1,0 +1,97 @@
+{
+  "id": "itax2025-s077",
+  "section": "77",
+  "title": "Section 77",
+  "status": "ok",
+  "stale": false,
+  "generated": "2027-01-01",
+  "commentary": "Section 77 establishes a specialized framework for computing capital gains arising from a slump sale of one or more undertakings or divisions. Under sub-section (1), the gains are generally deemed to be long-term capital gains taxable in the tax year of the transfer. However, under sub-section (2), if the transferred undertaking or division was owned and held by the assessee for thirty-six months or less immediately preceding the transfer, the resulting gain is treated as a short-term capital gain.\n\nSub-section (3) provides the computational mechanism: the prescribed fair market value of the capital assets on the transfer date is deemed to be the full value of consideration, while the 'net worth' of the undertaking or division is deemed to be the cost of acquisition and improvement under sections 72 and 73. Sub-section (4) mandates obtaining and furnishing an accountant's report certifying this net worth computation before the specified date under section 63. Finally, sub-section (5) defines net worth as the aggregate value of total assets (ignoring revaluation) minus liabilities appearing in the books, prescribing specific valuation rules for depreciable assets, goodwill, deductible assets, and other assets.\n\nInterpretation: The section deems the entire undertaking as a single capital asset for determining the period of holding, ignoring individual acquisition dates of constituent assets.",
+  "example": {
+    "assumptions": "All figures are illustrative assumptions: The prescribed Fair Market Value (FMV) under sub-section (3)(b) is ₹50,00,000. For the undertaking held for 48 months: WDV of depreciable assets is ₹15,00,000; self-generated goodwill book value is ₹5,00,000; other assets at book value are ₹10,00,000; liabilities are ₹8,00,000.",
+    "scenario": "Alpha Ltd. sells an entire industrial division by way of a slump sale after owning and operating it for 48 months.",
+    "walkthrough": "Under sub-section (1) and (2), because the undertaking was held for more than 36 months, the gains are long-term capital gains. Under sub-section (3)(b), the full value of consideration is deemed to be ₹50,00,000. Under sub-section (5)(b), total assets are calculated as: WDV of depreciable assets (₹15,00,000) plus self-generated goodwill taken at nil plus other assets at book value (₹10,00,000), totaling ₹25,00,000. Under sub-section (5)(a), net worth is ₹25,00,000 minus liabilities of ₹8,00,000, giving ₹17,00,000. Under sub-section (3)(a), this net worth of ₹17,00,000 serves as the cost of acquisition, resulting in capital gains of ₹33,00,000 (₹50,00,000 minus ₹17,00,000). Alpha Ltd. must furnish the accountant's report as required by sub-section (4).",
+    "takeaway": "In a slump sale, gains are computed by deducting the certified net worth from the prescribed fair market value, with asset holding period determining whether gains are long-term or short-term."
+  },
+  "mcqs": [
+    {
+      "question": "Under Section 77(2), a slump sale is treated as giving rise to short-term capital gains if the undertaking or division was owned and held by the assessee for what period immediately before transfer?",
+      "options": [
+        "Twelve months or less",
+        "Twenty-four months or less",
+        "Thirty-six months or less",
+        "Forty-eight months or less"
+      ],
+      "answer": 2,
+      "explanation": "Section 77(2) specifically states that profits and gains from a slump sale of an undertaking or division owned and held by an assessee for thirty-six months or less immediately before the date of transfer shall be treated as short-term capital gains. The other options list incorrect time periods."
+    },
+    {
+      "question": "What is deemed to be the cost of acquisition and cost of improvement under Section 77(3)(a) for computing capital gains in a slump sale?",
+      "options": [
+        "The book value of the fixed assets",
+        "The net worth of the undertaking or division",
+        "The fair market value of the undertaking",
+        "The historical cost of all individual assets"
+      ],
+      "answer": 1,
+      "explanation": "Section 77(3)(a) provides that the 'net worth' of the undertaking or division shall be deemed to be the cost of acquisition and the cost of improvement for sections 72 and 73. FMV is deemed to be the full value of consideration under clause (b), not cost."
+    },
+    {
+      "question": "How should the value of a self-generated capital asset being goodwill of a business (not acquired by purchase) be treated when computing the aggregate value of total assets under Section 77(5)(b)?",
+      "options": [
+        "At its original cost of registration",
+        "At its book value as per the balance sheet",
+        "At its replacement cost",
+        "At nil"
+      ],
+      "answer": 3,
+      "explanation": "Section 77(5)(b)(ii) explicitly provides that for a capital asset being goodwill of a business or profession that was not acquired by purchase from a previous owner, its value shall be nil."
+    },
+    {
+      "question": "According to Section 77(5)(a), what adjustment must be made regarding revaluation of assets when computing the net worth of an undertaking?",
+      "options": [
+        "Any change in the value of assets due to revaluation shall be ignored",
+        "Revaluation reserve must be added to liabilities",
+        "The upward revaluation must be substituted for historical cost",
+        "Only revaluation certified by an accountant within the last 12 months is included"
+      ],
+      "answer": 0,
+      "explanation": "Section 77(5)(a) mandates that for computing net worth, any change in the value of assets due to revaluation shall be ignored. The other choices contradict this explicit statutory instruction."
+    },
+    {
+      "question": "For the purpose of computing total assets under Section 77(5)(b)(i), depreciable assets are valued at:",
+      "options": [
+        "Fair market value on the date of transfer",
+        "Written down value of the block of assets determined under section 41(1)(c)",
+        "Historical cost less straight-line depreciation",
+        "Book value as appearing in the balance sheet"
+      ],
+      "answer": 1,
+      "explanation": "Section 77(5)(b)(i) provides that the aggregate value of total assets shall, for depreciable assets, be the written down value of the block of assets determined under section 41(1)(c)."
+    }
+  ],
+  "mnemonics": [
+    {
+      "device": "DWCO",
+      "stands_for": [
+        {
+          "letter": "D",
+          "meaning": "Depreciable assets (written down value of block)"
+        },
+        {
+          "letter": "W",
+          "meaning": "Without purchase goodwill (valued at nil)"
+        },
+        {
+          "letter": "C",
+          "meaning": "Capital assets with 100% deduction under section 46 (valued at nil)"
+        },
+        {
+          "letter": "O",
+          "meaning": "Other assets (book value)"
+        }
+      ],
+      "tip": "Use DWCO to remember the valuation order of the four asset classes under Section 77(5)(b) when computing aggregate value of total assets."
+    }
+  ],
+  "model": "gemini-3.8-flash"
+}
