@@ -1,0 +1,74 @@
+{
+  "id": "itax2025-s070",
+  "section": "70",
+  "title": "“Capital gains” arising to such shareholder or the holder of other specified",
+  "status": "ok",
+  "stale": false,
+  "generated": "2027-01-02",
+  "commentary": "Section 70 provides an exhaustive list of transactions that are excluded from the scope of section 67 (transfer of capital assets) and therefore do not trigger capital gains taxation. The section facilitates family settlements (such as HUF partitions, wills, and gifts), corporate reorganisations (amalgamations, demergers, and holding-subsidiary transfers involving Indian entities), and changes in business structure (succession of firms or sole proprietorships by companies, and conversion of small companies into limited liability partnerships). It also carves out exemptions for sovereign debt instruments, gold conversions, financial market lending arrangements, and relocation of qualifying offshore funds to the International Financial Services Centre (IFSC). Section 70(2) incorporates specific cross-references and definitions for terms employed throughout these clauses.\n\nInterpretation: While these transactions avoid immediate capital gains liability, the exemption operates conditionally. If any statutorily prescribed requirement—such as maintaining minimum shareholding thresholds or avoiding consideration other than allotment of shares—is breached, the tax shield ceases to apply.",
+  "example": {
+    "assumptions": "All figures and corporate details are illustrative assumptions. Alpha Pvt Ltd had gross receipts of Rs. 45 lakh and asset book value of Rs. 3 crore in each of the three preceding tax years. It converts into Alpha LLP under section 56 of the Limited Liability Partnership Act, 2008.",
+    "scenario": "Alpha Pvt Ltd converts into Alpha LLP, transferring all of its assets and liabilities. The two shareholders of the company become the sole partners of the LLP, receiving only their proportionate partnership interest and capital contribution.",
+    "walkthrough": "Under section 70(1)(ze)(i), all assets and liabilities of the company become assets and liabilities of the LLP. Under section 70(1)(ze)(ii) and (iii), the shareholders become partners with identical capital and profit-sharing ratios, receiving no consideration other than share in profit and capital contribution. Under section 70(1)(ze)(v) and (vi), Alpha Pvt Ltd's turnover (Rs. 45 lakh) does not exceed sixty lakh rupees and its asset book value (Rs. 3 crore) does not exceed five crore rupees in any of the three preceding tax years. Provided the partners maintain at least 50% profit-sharing ratio for five years and no accumulated profits are paid to them for three years, the conversion is not treated as a transfer under section 70(1)(ze).",
+    "takeaway": "Conversion of a private company into an LLP does not constitute a taxable transfer if statutory asset, turnover, consideration, and continuity thresholds are strictly satisfied."
+  },
+  "mcqs": [
+    {
+      "question": "Under section 70(1)(x), redemption of a Sovereign Gold Bond issued by the RBI is not regarded as a transfer if which of the following conditions is fulfilled?",
+      "options": [
+        "It is held by an individual from the date of original issue till maturity.",
+        "It is held by any person for at least five years from the date of original issue.",
+        "It is transferred by an individual on a recognised stock exchange before maturity.",
+        "It is redeemed by a banking company under an approved scheme of reorganisation."
+      ],
+      "answer": 0,
+      "explanation": "Section 70(1)(x) explicitly exempts transfer by way of redemption of a Sovereign Gold Bond if held by an individual from the date of original issue till maturity. The other options are not provided in clause (x)."
+    },
+    {
+      "question": "To qualify for exemption on the conversion of a private company into an LLP under section 70(1)(ze), what is the maximum permissible total sales, turnover, or gross receipts of the company in any of the three preceding tax years?",
+      "options": [
+        "Fifty lakh rupees",
+        "Sixty lakh rupees",
+        "One crore rupees",
+        "Five crore rupees"
+      ],
+      "answer": 1,
+      "explanation": "Section 70(1)(ze)(v) mandates that total sales, turnover or gross receipts in the business of the company in any of the three tax years preceding the tax year of conversion must not exceed sixty lakh rupees. Five crore rupees is the ceiling for total value of assets under sub-clause (vi)."
+    },
+    {
+      "question": "In a scheme of amalgamation of foreign companies involving shares held in an Indian company under section 70(1)(g), what minimum percentage of shareholders of the amalgamating foreign company must continue as shareholders of the amalgamated foreign company?",
+      "options": [
+        "At least 10% of the shareholders",
+        "At least 51% of the shareholders",
+        "At least 25% of the shareholders",
+        "At least 75% in value of the shares"
+      ],
+      "answer": 2,
+      "explanation": "Section 70(1)(g)(i) requires that at least 25% of the shareholders of the amalgamating foreign company continue to remain shareholders of the amalgamated foreign company. The 75% value threshold applies to demergers under clauses (l) and (m)."
+    },
+    {
+      "question": "According to the definition of 'relocation' in the Table under section 70(2) relating to clauses (t) and (u), by what date must the transfer of assets of the original fund to the resultant fund occur?",
+      "options": [
+        "On or before the 31st March, 2026",
+        "On or before the 31st March, 2028",
+        "On or before the 31st December, 2029",
+        "On or before the 31st March, 2030"
+      ],
+      "answer": 3,
+      "explanation": "Under Sl. No. 5(b) of the Table in section 70(2), 'relocation' means transfer of assets of the original fund, or its wholly owned SPV, to a resultant fund on or before the 31st March, 2030."
+    },
+    {
+      "question": "Under section 70(1)(c), a transfer of a capital asset by a company to its subsidiary company is excluded from section 67 if:",
+      "options": [
+        "The asset transferred is stock-in-trade and the subsidiary is an Indian company.",
+        "The parent company or its nominees hold the whole of the share capital of the subsidiary company and the subsidiary company is an Indian company.",
+        "The parent company holds not less than 50% of the voting power in the subsidiary company.",
+        "The subsidiary company holds 100% of the equity share capital of the parent company."
+      ],
+      "answer": 1,
+      "explanation": "Section 70(1)(c) applies to a capital asset (not being stock-in-trade) where the parent company or its nominees hold the whole of the share capital of the subsidiary company and the subsidiary company is an Indian company."
+    }
+  ],
+  "mnemonics": [],
+  "model": "gemini-3.8-flash"
+}
